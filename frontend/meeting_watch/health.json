@@ -1,0 +1,24 @@
+{
+ "sources": {
+  "angelina-commissioners-court-pdf": {
+   "ok": true,
+   "optional": false
+  },
+  "diboll-isd": {
+   "ok": true,
+   "optional": true
+  },
+  "huntington-isd": {
+   "ok": true,
+   "optional": true
+  },
+  "lufkin-city-council": {
+   "ok": true,
+   "optional": true
+  },
+  "pineywoods-gcd": {
+   "ok": true,
+   "optional": true
+  }
+ }
+}

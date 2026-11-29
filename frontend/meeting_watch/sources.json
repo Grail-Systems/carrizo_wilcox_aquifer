@@ -1,0 +1,38 @@
+{
+ "counties": {
+  "angelina": {
+   "sources": [
+    {
+     "body": "Angelina County Commissioners Court",
+     "enabled": true,
+     "id": "angelina-commissioners-court-pdf",
+     "optional": false
+    },
+    {
+     "body": "Lufkin City Council",
+     "enabled": true,
+     "id": "lufkin-city-council",
+     "optional": true
+    },
+    {
+     "body": "Pineywoods Groundwater Conservation District",
+     "enabled": true,
+     "id": "pineywoods-gcd",
+     "optional": true
+    },
+    {
+     "body": "Huntington ISD Board of Trustees",
+     "enabled": true,
+     "id": "huntington-isd",
+     "optional": true
+    },
+    {
+     "body": "Diboll ISD Board of Trustees",
+     "enabled": true,
+     "id": "diboll-isd",
+     "optional": true
+    }
+   ]
+  }
+ }
+}

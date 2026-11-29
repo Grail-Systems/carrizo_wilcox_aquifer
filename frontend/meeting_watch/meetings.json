@@ -1,0 +1,3465 @@
+{
+ "documents": {
+  "011213034083": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 15,
+      "counted": [
+       "2026-03-02",
+       "2026-03-03",
+       "2026-03-04",
+       "2026-03-05",
+       "2026-03-06",
+       "2026-03-09",
+       "2026-03-10",
+       "2026-03-11",
+       "2026-03-12",
+       "2026-03-13",
+       "2026-03-16",
+       "2026-03-17",
+       "2026-03-18",
+       "2026-03-19",
+       "2026-03-20"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-03-23",
+    "meeting_date_in_file_name": "2026-03-23",
+    "meeting_read": {
+     "date": "2025-11-03",
+     "note": true
+    },
+    "website_file_date": "2026-02-27T10:19-06:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/Agenda-3-23-2026.pdf"
+  },
+  "0128d9431dac": {
+   "body": "Huntington ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-05-12",
+    "meeting_read": {
+     "date": "2026-05-12",
+     "time": "17:00"
+    },
+    "session": "special"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=744518"
+  },
+  "01667cb762f9": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 6,
+      "counted": [
+       "2026-08-28",
+       "2026-08-31",
+       "2026-09-01",
+       "2026-09-02",
+       "2026-09-03",
+       "2026-09-04"
+      ],
+      "holidays_skipped": {
+       "2026-09-07": "Angelina County closed: Angelina County 2026 Holiday Schedule, approved by Commi"
+      }
+     }
+    },
+    "meeting_date_in_file_name": "2026-09-08",
+    "website_file_date": "2026-08-27T15:47-05:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN090826_2.pdf"
+  },
+  "06462f2eec90": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 3,
+      "counted": [
+       "2026-08-06",
+       "2026-08-07",
+       "2026-08-10"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 2,
+      "counted": [
+       "2026-08-07",
+       "2026-08-10"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "clerk_stamp": {
+     "date": "2026-08-05"
+    },
+    "meeting_date_in_file_name": "2026-08-11",
+    "meeting_printed": "2026-08-11T10:00:00-05:00",
+    "session": "regular",
+    "website_file_date": "2026-08-06T08:38-05:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN081126_1.pdf"
+  },
+  "08891480f680": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 7,
+      "counted": [
+       "2026-09-28",
+       "2026-09-29",
+       "2026-09-30",
+       "2026-10-01",
+       "2026-10-02",
+       "2026-10-05",
+       "2026-10-06"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-10-07",
+    "meeting_date_in_file_name": "2026-10-07",
+    "meeting_read": {
+     "date": "2026-09-21",
+     "note": true,
+     "time": "10:00"
+    },
+    "website_file_date": "2026-09-25T10:53-05:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/GMA-11-2026-October-7-Agenda.pdf"
+  },
+  "0964a49e8f75": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-05-06",
+       "2026-05-07",
+       "2026-05-08"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-05-11",
+    "meeting_date_in_file_name": "2026-05-11",
+    "meeting_read": {
+     "date": "2026-03-23",
+     "note": true
+    },
+    "website_file_date": "2026-05-05T16:19-05:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/Agenda-5-11-26.pdf"
+  },
+  "0a02de2ec4f1": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-07-09",
+       "2026-07-10",
+       "2026-07-13"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date_in_file_name": "2026-07-14",
+    "meeting_printed": "2026-07-14T10:00:00-05:00",
+    "session": "regular",
+    "website_file_date": "2026-07-08T10:01-05:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN071426.pdf"
+  },
+  "0a1fd4e892d7": {
+   "body": "Diboll ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-04-15",
+    "meeting_read": {
+     "date": "2026-04-15",
+     "time": "17:30"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=740432"
+  },
+  "0c4625adfa5e": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-03-12",
+       "2026-03-13",
+       "2026-03-16"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-03-17 11:41:05",
+    "meeting_date": "2026-03-17",
+    "meeting_date_in_file_name": "2026-03-17",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-03-17",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2026-03-11",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-10T17:01-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/03.17.26_Council Meeting Notice.pdf"
+  },
+  "0e2d4c791028": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-02-11",
+       "2026-02-12",
+       "2026-02-13"
+      ],
+      "holidays_skipped": {
+       "2026-02-16": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-02-17 14:50:56",
+    "meeting_date": "2026-02-17",
+    "meeting_date_in_file_name": "2026-02-17",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-02-17",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2026-02-10",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-10T17:00-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/gov/Agenda_2026-02-17.pdf"
+  },
+  "0ea4631a1518": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 2,
+      "counted": [
+       "2026-11-24",
+       "2026-11-30"
+      ],
+      "holidays_skipped": {
+       "2026-11-25": "City of Lufkin closed: City of Lufkin homepage calendar, 'City Holiday: November",
+       "2026-11-26": "Texas state holiday (state offices closed); this body's own closure list not yet",
+       "2026-11-27": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     },
+     "from_posting_certified": {
+      "count": 2,
+      "counted": [
+       "2026-11-24",
+       "2026-11-30"
+      ],
+      "holidays_skipped": {
+       "2026-11-25": "City of Lufkin closed: City of Lufkin homepage calendar, 'City Holiday: November",
+       "2026-11-26": "Texas state holiday (state offices closed); this body's own closure list not yet",
+       "2026-11-27": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     },
+     "from_website_file_date": {
+      "count": 2,
+      "counted": [
+       "2026-11-24",
+       "2026-11-30"
+      ],
+      "holidays_skipped": {
+       "2026-11-25": "City of Lufkin closed: City of Lufkin homepage calendar, 'City Holiday: November",
+       "2026-11-26": "Texas state holiday (state offices closed); this body's own closure list not yet",
+       "2026-11-27": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     }
+    },
+    "link_timestamp": "2026-11-23 19:24:39",
+    "meeting_date": "2026-12-01",
+    "meeting_date_in_file_name": "2026-12-01",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-12-01",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2026-11-23",
+     "time": "18:30"
+    },
+    "session": "regular",
+    "website_file_date": "2026-11-23T18:24-06:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Agendas/2026/Agenda 12.01.2026.pdf"
+  },
+  "121ed04c33b3": {
+   "body": "Diboll ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-03-23",
+    "meeting_read": {
+     "date": "2026-03-23",
+     "time": "17:30"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=735636"
+  },
+  "1390f879d3f2": {
+   "body": "Huntington ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-11-30",
+    "meeting_read": {
+     "date": "2026-11-30",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=779061"
+  },
+  "13ec590096ad": {
+   "body": "Diboll ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-08-12",
+    "meeting_read": {
+     "date": "2026-08-12",
+     "time": "17:30"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=760056"
+  },
+  "14483e70fc20": {
+   "body": "Huntington ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-02-23",
+    "meeting_read": {
+     "date": "2026-02-23",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=731698"
+  },
+  "150f05101dbe": {
+   "body": "Diboll ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-11-16",
+    "meeting_read": {
+     "date": "2026-11-16",
+     "time": "17:30"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=776340"
+  },
+  "177a9725912e": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 4,
+      "counted": [
+       "2026-11-03",
+       "2026-11-04",
+       "2026-11-05",
+       "2026-11-06"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-11-09",
+    "meeting_date_in_file_name": "2026-11-09",
+    "meeting_read": {
+     "date": "2026-08-24",
+     "note": true
+    },
+    "website_file_date": "2026-11-02T10:45-06:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/Agenda-11-9-2026.pdf"
+  },
+  "1946a43ab801": {
+   "body": "Diboll ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-05-07",
+    "meeting_read": {
+     "date": "2026-05-07",
+     "time": "17:00"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=744050"
+  },
+  "1982529c4bf5": {
+   "body": "Huntington ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-06-22",
+    "meeting_read": {
+     "date": "2026-06-22",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=747247"
+  },
+  "1a302436f9cc": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 3,
+      "counted": [
+       "2026-05-07",
+       "2026-05-08",
+       "2026-05-11"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-05-07",
+       "2026-05-08",
+       "2026-05-11"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "clerk_stamp": {
+     "date": "2026-05-06"
+    },
+    "meeting_date_in_file_name": "2026-05-12",
+    "meeting_printed": "2026-05-12T10:00:00-05:00",
+    "session": "regular",
+    "website_file_date": "2026-05-06T12:17-05:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN051226.pdf"
+  },
+  "1b4c8e492e26": {
+   "body": "Huntington ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-05-18",
+    "meeting_read": {
+     "date": "2026-05-18",
+     "time": "17:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=746015"
+  },
+  "1d1d6c6adfc7": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 8,
+      "counted": [
+       "2026-04-16",
+       "2026-04-17",
+       "2026-04-20",
+       "2026-04-21",
+       "2026-04-22",
+       "2026-04-23",
+       "2026-04-24",
+       "2026-04-27"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-04-28",
+    "meeting_date_in_file_name": "2026-04-28",
+    "meeting_read": {
+     "date": "2026-04-28",
+     "time": "10:00"
+    },
+    "website_file_date": "2026-04-15T08:09-05:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/2026-04-28-GMA-11-Agenda.pdf"
+  },
+  "1d3ef6c4cba7": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 2,
+      "counted": [
+       "2026-03-06",
+       "2026-03-09"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 2,
+      "counted": [
+       "2026-03-06",
+       "2026-03-09"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "clerk_stamp": {
+     "date": "2026-03-05"
+    },
+    "meeting_date_in_file_name": "2026-03-10",
+    "meeting_printed": "2026-03-10T10:00:00-05:00",
+    "session": "regular",
+    "website_file_date": "2026-03-05T15:56-06:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN031026.pdf"
+  },
+  "24d31c232d62": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 3,
+      "counted": [
+       "2025-11-06",
+       "2025-11-07",
+       "2025-11-10"
+      ],
+      "holidays_skipped": {
+       "2025-11-11": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2025-11-06",
+       "2025-11-07",
+       "2025-11-10"
+      ],
+      "holidays_skipped": {
+       "2025-11-11": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     }
+    },
+    "clerk_stamp": {
+     "date": "2025-11-05"
+    },
+    "meeting_date_in_file_name": "2025-11-12",
+    "meeting_printed": "2025-11-12T10:00:00-06:00",
+    "session": "regular",
+    "website_file_date": "2025-11-05T11:12-06:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN111225_1.pdf"
+  },
+  "299b8da1a740": {
+   "body": "Diboll ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-09-15",
+    "meeting_read": {
+     "date": "2026-09-15",
+     "time": "16:00"
+    },
+    "session": "special"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=766032"
+  },
+  "2c73e7e7dbad": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-04-16",
+       "2026-04-17",
+       "2026-04-20"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-04-21 11:16:50",
+    "meeting_date": "2026-04-21",
+    "meeting_date_in_file_name": "2026-04-21",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-04-21",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2026-04-15",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-10T17:00-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/gov/agenda_2026-04-21.pdf"
+  },
+  "2da1cd8a01a4": {
+   "body": "Diboll ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-05-18",
+    "meeting_read": {
+     "date": "2026-05-18",
+     "time": "17:30"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=744192"
+  },
+  "2f8be926a502": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 2,
+      "counted": [
+       "2026-11-12",
+       "2026-11-13"
+      ],
+      "holidays_skipped": {
+       "2026-11-11": "Angelina County closed: Angelina County 2026 Holiday Schedule, approved by Commi"
+      }
+     },
+     "from_website_file_date": {
+      "count": 2,
+      "counted": [
+       "2026-11-12",
+       "2026-11-13"
+      ],
+      "holidays_skipped": {
+       "2026-11-11": "Angelina County closed: Angelina County 2026 Holiday Schedule, approved by Commi"
+      }
+     }
+    },
+    "clerk_stamp": {
+     "date": "2026-11-10"
+    },
+    "meeting_date_in_file_name": "2026-11-16",
+    "session": "special",
+    "website_file_date": "2026-11-10T13:46-06:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN111626.pdf"
+  },
+  "316b9f7cbdff": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 4,
+      "counted": [
+       "2025-11-05",
+       "2025-11-06",
+       "2025-11-07",
+       "2025-11-10"
+      ],
+      "holidays_skipped": {
+       "2025-11-11": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     }
+    },
+    "meeting_date_in_file_name": "2025-11-12",
+    "website_file_date": "2025-11-04T07:55-06:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN111225.pdf"
+  },
+  "351a4902a996": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 3,
+      "counted": [
+       "2026-07-02",
+       "2026-07-03",
+       "2026-07-06"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-07-02",
+       "2026-07-03",
+       "2026-07-06"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-07-02",
+       "2026-07-03",
+       "2026-07-06"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-07-01 17:11:02",
+    "meeting_date": "2026-07-07",
+    "meeting_date_in_file_name": "2026-07-07",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-07-07",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2026-07-01",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-07-01T16:11-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Agendas/2026/07.07.26_Council Meeting Notice.pdf"
+  },
+  "355271a45a78": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-05-28",
+       "2026-05-29",
+       "2026-06-01"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-06-02 15:07:01",
+    "meeting_date": "2026-06-02",
+    "meeting_date_in_file_name": "2026-06-02",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-06-02",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2026-05-27",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-10T17:01-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Agendas/2026/06.02.26_Council Meeting Notice.pdf"
+  },
+  "37894383badf": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 6,
+      "counted": [
+       "2025-11-20",
+       "2025-11-21",
+       "2025-11-24",
+       "2025-11-25",
+       "2025-11-26",
+       "2025-12-01"
+      ],
+      "holidays_skipped": {
+       "2025-11-27": "Texas state holiday (state offices closed); this body's own closure list not yet",
+       "2025-11-28": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2025-12-02 16:30:41",
+    "meeting_date": "2025-12-02",
+    "meeting_date_in_file_name": "2025-12-02",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2025-12-02",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2025-11-19",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-10T17:01-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/gov/council-agenda_2025-12-02.pdf"
+  },
+  "3824cdab65b3": {
+   "body": "Huntington ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-09-28",
+    "meeting_read": {
+     "date": "2026-09-28",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=761945"
+  },
+  "387b710375d2": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 2,
+      "counted": [
+       "2026-02-06",
+       "2026-02-09"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date_in_file_name": "2026-02-10",
+    "meeting_printed": "2026-02-10T10:00:00-06:00",
+    "session": "regular",
+    "website_file_date": "2026-02-05T10:27-06:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN021026.pdf"
+  },
+  "398d79b6da88": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 3,
+      "counted": [
+       "2026-01-09",
+       "2026-01-12",
+       "2026-01-13"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-01-09",
+       "2026-01-12",
+       "2026-01-13"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "clerk_stamp": {
+     "date": "2026-01-08"
+    },
+    "meeting_date_in_file_name": "2026-01-14",
+    "meeting_printed": "2026-01-14T12:00:00-06:00",
+    "session": "special",
+    "website_file_date": "2026-01-08T11:51-06:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN011426.pdf"
+  },
+  "3a41fbb1dab0": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-11-09 11:42:09",
+    "meeting_date": "2026-11-09",
+    "meeting_date_in_file_name": "2026-11-09",
+    "meeting_listed": {
+     "time": "15:00"
+    },
+    "meeting_read": {
+     "date": "2026-11-09",
+     "time": "15:00"
+    },
+    "session": "special",
+    "website_file_date": "2026-11-09T10:43-06:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Agendas/Agenda 11.09.2026 (Special Called).pdf"
+  },
+  "3b381d85699a": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 3,
+      "counted": [
+       "2026-10-15",
+       "2026-10-16",
+       "2026-10-19"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-10-15",
+       "2026-10-16",
+       "2026-10-19"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-10-15",
+       "2026-10-16",
+       "2026-10-19"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-10-14 18:06:18",
+    "meeting_date": "2026-10-20",
+    "meeting_date_in_file_name": "2026-10-20",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-10-20",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2026-10-14",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-10-14T17:06-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Agendas/2026/10.20.2026_Council Meeting Notice.pdf"
+  },
+  "3bdb36ebbabc": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-03-03 10:21:35",
+    "meeting_date": "2016-03-03",
+    "meeting_date_in_file_name": "2026-03-03",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-03-03",
+     "note": true,
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-10T17:01-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Agendas/2026/03.03.26_Council Meeting Notice.pdf"
+  },
+  "3c46108271cb": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-11-16 11:56:31",
+    "meeting_date": "2026-11-16",
+    "meeting_date_in_file_name": "2026-11-16",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-11-16",
+     "time": "17:00"
+    },
+    "session": "special",
+    "website_file_date": "2026-11-16T10:58-06:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Agendas/2026/Agenda 11.16.2026 (Special Called).pdf"
+  },
+  "3e308cab1ed3": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "emergency_cited": true,
+    "meeting_date_in_file_name": "2026-11-02",
+    "meeting_printed": "2026-11-02T10:00:00-06:00",
+    "session": "special",
+    "website_file_date": "2026-11-02T08:44-06:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN110226.pdf"
+  },
+  "4711231ab17c": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 3,
+      "counted": [
+       "2026-09-17",
+       "2026-09-18",
+       "2026-09-21"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-09-17",
+       "2026-09-18",
+       "2026-09-21"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "clerk_stamp": {
+     "date": "2026-09-16"
+    },
+    "meeting_date_in_file_name": "2026-09-22",
+    "meeting_printed": "2026-09-22T10:00:00-05:00",
+    "session": "regular",
+    "website_file_date": "2026-09-16T15:35-05:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN092226.pdf"
+  },
+  "48a029f1d874": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 2,
+      "counted": [
+       "2026-05-21",
+       "2026-05-22"
+      ],
+      "holidays_skipped": {
+       "2026-05-25": "Angelina County closed: Angelina County 2026 Holiday Schedule, approved by Commi"
+      }
+     },
+     "from_website_file_date": {
+      "count": 2,
+      "counted": [
+       "2026-05-21",
+       "2026-05-22"
+      ],
+      "holidays_skipped": {
+       "2026-05-25": "Angelina County closed: Angelina County 2026 Holiday Schedule, approved by Commi"
+      }
+     }
+    },
+    "clerk_stamp": {
+     "date": "2026-05-20"
+    },
+    "meeting_date_in_file_name": "2026-05-26",
+    "meeting_printed": "2026-05-26T10:00:00-05:00",
+    "session": "regular",
+    "website_file_date": "2026-05-20T10:07-05:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN052626.pdf"
+  },
+  "49a284235f6d": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-09-16",
+       "2026-09-17",
+       "2026-09-18"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-09-18 16:34:25",
+    "meeting_date": "2026-09-21",
+    "meeting_date_in_file_name": "2026-09-21",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-09-21",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2026-09-15",
+     "time": "17:00"
+    },
+    "session": "special",
+    "website_file_date": "2026-09-18T15:38-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Agendas/2026/09.21.26 (Special Called) Council Meeting Notice.pdf"
+  },
+  "49e80ce7c2db": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-06-04",
+       "2026-06-05",
+       "2026-06-08"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date_in_file_name": "2026-06-09",
+    "meeting_printed": "2026-06-09T10:00:00-05:00",
+    "session": "regular",
+    "website_file_date": "2026-06-03T12:23-05:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN060926.pdf"
+  },
+  "4ebdc3ef0d9f": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 2,
+      "counted": [
+       "2026-10-19",
+       "2026-10-20"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 2,
+      "counted": [
+       "2026-10-19",
+       "2026-10-20"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "clerk_stamp": {
+     "date": "2026-10-16"
+    },
+    "emergency_cited": true,
+    "meeting_date_in_file_name": "2026-10-21",
+    "meeting_printed": "2026-10-21T10:00:00-05:00",
+    "session": "special",
+    "website_file_date": "2026-10-16T09:21-05:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN102126.pdf"
+  },
+  "5125e7c9f362": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 3,
+      "counted": [
+       "2026-02-19",
+       "2026-02-20",
+       "2026-02-23"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-02-19",
+       "2026-02-20",
+       "2026-02-23"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "clerk_stamp": {
+     "date": "2026-02-18"
+    },
+    "meeting_date_in_file_name": "2026-02-24",
+    "meeting_printed": "2026-02-24T10:00:00-06:00",
+    "session": "regular",
+    "website_file_date": "2026-02-18T15:46-06:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN022426.pdf"
+  },
+  "5134a6deafb2": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-10-01",
+       "2026-10-02",
+       "2026-10-05"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-10-06 12:37:34",
+    "meeting_date": "2026-10-06",
+    "meeting_date_in_file_name": "2026-10-06",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-10-06",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2026-09-30",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-10-06T11:40-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Agendas/2026/10.06.2026_Council Meeting Notice.pdf"
+  },
+  "5336e2527a7b": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 6,
+      "counted": [
+       "2026-03-02",
+       "2026-03-03",
+       "2026-03-04",
+       "2026-03-05",
+       "2026-03-06",
+       "2026-03-09"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-03-10",
+    "meeting_date_in_file_name": "2026-03-10",
+    "meeting_read": {
+     "date": "2026-03-10",
+     "time": "10:00"
+    },
+    "website_file_date": "2026-02-27T10:16-06:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/2026-03-10-GMA-11-Meeting-Agenda.pdf"
+  },
+  "593e606a1fd3": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-04-30",
+       "2026-05-01",
+       "2026-05-04"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-05-05 12:59:21",
+    "meeting_date": "2026-05-05",
+    "meeting_date_in_file_name": "2026-05-05",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-05-05",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2026-04-29",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-10T17:01-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Agendas/2026/05.05.26_Council Meeting Notice.pdf"
+  },
+  "5a576464fa86": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-01-14",
+       "2026-01-15",
+       "2026-01-16"
+      ],
+      "holidays_skipped": {
+       "2026-01-19": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-01-20 13:57:58",
+    "meeting_date": "2026-01-20",
+    "meeting_date_in_file_name": "2026-01-20",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-01-20",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2026-01-13",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-10T17:01-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/gov/Council-Agenda_2026-01-20.pdf"
+  },
+  "5b581999997e": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 2,
+      "counted": [
+       "2026-03-20",
+       "2026-03-23"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date_in_file_name": "2026-03-24",
+    "meeting_printed": "2026-03-24T10:00:00-05:00",
+    "session": "regular",
+    "website_file_date": "2026-03-19T11:38-05:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN032426.pdf"
+  },
+  "5bbae623bbdd": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 4,
+      "counted": [
+       "2026-04-01",
+       "2026-04-02",
+       "2026-04-03",
+       "2026-04-06"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 4,
+      "counted": [
+       "2026-04-01",
+       "2026-04-02",
+       "2026-04-03",
+       "2026-04-06"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-03-31 17:51:07",
+    "meeting_date": "2026-04-07",
+    "meeting_date_in_file_name": "2026-04-07",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-04-07",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2026-03-31",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-10T17:01-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Agendas/2026/04.07.26_Council Meeting Notice.pdf"
+  },
+  "5cac3e0eddf6": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "emergency_cited": true,
+    "meeting_date_in_file_name": "2026-08-13",
+    "meeting_printed": "2026-08-13T14:00:00-05:00",
+    "session": "special",
+    "website_file_date": "2026-08-12T13:51-05:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN081326.pdf"
+  },
+  "6323a621adcb": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 2,
+      "counted": [
+       "2026-01-20",
+       "2026-01-21"
+      ],
+      "holidays_skipped": {
+       "2026-01-19": "Angelina County closed: Angelina County 2026 Holiday Schedule, approved by Commi"
+      }
+     }
+    },
+    "meeting_date_in_file_name": "2026-01-22",
+    "meeting_printed": "2026-01-22T12:00:00-06:00",
+    "session": "special",
+    "website_file_date": "2026-01-16T12:11-06:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN012226.pdf"
+  },
+  "65c1c3aa2eac": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-08-06",
+       "2026-08-07",
+       "2026-08-10"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date_in_file_name": "2026-08-11",
+    "meeting_printed": "2026-08-11T10:00:00-05:00",
+    "session": "regular",
+    "website_file_date": "2026-08-05T14:19-05:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN081126.pdf"
+  },
+  "67f4e39626ae": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2025-07-30",
+       "2025-07-31",
+       "2025-08-01"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2025-08-04",
+    "meeting_date_in_file_name": "2025-08-04",
+    "meeting_read": {
+     "date": "2025-05-05",
+     "note": true
+    },
+    "website_file_date": "2025-07-29T14:59-05:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/Agenda-8-04-2025.pdf"
+  },
+  "69884c2f9614": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-09-02",
+       "2026-09-03",
+       "2026-09-04"
+      ],
+      "holidays_skipped": {
+       "2026-09-07": "Angelina County closed: Angelina County 2026 Holiday Schedule, approved by Commi"
+      }
+     }
+    },
+    "meeting_date_in_file_name": "2026-09-08",
+    "meeting_printed": "2026-09-08T10:00:00-05:00",
+    "session": "regular",
+    "website_file_date": "2026-09-01T14:28-05:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN090826.pdf"
+  },
+  "6e8d0e1efadc": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 2,
+      "counted": [
+       "2026-04-10",
+       "2026-04-13"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 2,
+      "counted": [
+       "2026-04-10",
+       "2026-04-13"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "clerk_stamp": {
+     "date": "2026-04-09"
+    },
+    "meeting_date_in_file_name": "2026-04-14",
+    "meeting_printed": "2026-04-14T10:00:00-05:00",
+    "session": "regular",
+    "website_file_date": "2026-04-09T12:34-05:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN041426.pdf"
+  },
+  "70635bbb3a63": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 2,
+      "counted": [
+       "2026-04-24",
+       "2026-04-27"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 2,
+      "counted": [
+       "2026-04-24",
+       "2026-04-27"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "clerk_stamp": {
+     "date": "2026-04-23"
+    },
+    "meeting_date_in_file_name": "2026-04-28",
+    "meeting_printed": "2026-04-28T10:00:00-05:00",
+    "session": "regular",
+    "website_file_date": "2026-04-23T12:41-05:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN042826.pdf"
+  },
+  "74aeaae28b7a": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 3,
+      "counted": [
+       "2025-12-09",
+       "2025-12-10",
+       "2025-12-11"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2025-12-09",
+       "2025-12-10",
+       "2025-12-11"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "clerk_stamp": {
+     "date": "2025-12-08"
+    },
+    "meeting_date_in_file_name": "2025-12-12",
+    "meeting_printed": "2025-12-12T10:00:00-06:00",
+    "session": "special",
+    "website_file_date": "2025-12-08T14:43-06:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN121225.pdf"
+  },
+  "7aa7681a0640": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2025-03-20",
+       "2025-03-21",
+       "2025-03-24"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2025-03-25",
+    "meeting_date_in_file_name": "2025-03-25",
+    "website_file_date": "2025-03-19T10:40-05:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/Agenda-3-25-2025.pdf"
+  },
+  "7cff7b6d4517": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 3,
+      "counted": [
+       "2026-06-25",
+       "2026-06-26",
+       "2026-06-29"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-06-25",
+       "2026-06-26",
+       "2026-06-29"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-06-25",
+       "2026-06-26",
+       "2026-06-29"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-06-24 17:52:14",
+    "meeting_date": "2026-06-30",
+    "meeting_date_in_file_name": "2026-06-30",
+    "meeting_listed": {
+     "time": "08:30"
+    },
+    "meeting_read": {
+     "date": "2026-06-30",
+     "time": "08:30"
+    },
+    "posting_certified": {
+     "date": "2026-06-24",
+     "time": "17:00"
+    },
+    "session": "special",
+    "website_file_date": "2026-06-24T16:52-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/06.30.26_Special Called Council Meeting Notice.pdf"
+  },
+  "7d36741d1936": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 2,
+      "counted": [
+       "2026-10-08",
+       "2026-10-09"
+      ],
+      "holidays_skipped": {
+       "2026-10-12": "Angelina County closed: Angelina County 2026 Holiday Schedule, approved by Commi"
+      }
+     },
+     "from_website_file_date": {
+      "count": 2,
+      "counted": [
+       "2026-10-08",
+       "2026-10-09"
+      ],
+      "holidays_skipped": {
+       "2026-10-12": "Angelina County closed: Angelina County 2026 Holiday Schedule, approved by Commi"
+      }
+     }
+    },
+    "clerk_stamp": {
+     "date": "2026-10-07"
+    },
+    "meeting_date_in_file_name": "2026-10-13",
+    "session": "regular",
+    "website_file_date": "2026-10-07T10:22-05:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN101326.pdf"
+  },
+  "7ff044f26e94": {
+   "body": "Diboll ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-08-31",
+    "meeting_read": {
+     "date": "2026-08-31",
+     "time": "17:30"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=760265"
+  },
+  "85f3d46dd2c0": {
+   "body": "Huntington ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-09-28",
+    "meeting_read": {
+     "date": "2026-09-28",
+     "time": "17:15"
+    },
+    "session": "special"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=762522"
+  },
+  "871bfb08517e": {
+   "body": "Huntington ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-10-26",
+    "meeting_read": {
+     "date": "2026-10-26",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=768945"
+  },
+  "880edef470ad": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 3,
+      "counted": [
+       "2025-10-23",
+       "2025-10-24",
+       "2025-10-27"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2025-10-23",
+       "2025-10-24",
+       "2025-10-27"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "clerk_stamp": {
+     "date": "2025-10-22"
+    },
+    "meeting_date_in_file_name": "2025-10-28",
+    "meeting_printed": "2025-10-28T10:00:00-05:00",
+    "session": "regular",
+    "website_file_date": "2025-10-22T10:19-05:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN102825.pdf"
+  },
+  "8a2895bf5353": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 2,
+      "counted": [
+       "2026-08-20",
+       "2026-08-21"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-08-24",
+    "meeting_date_in_file_name": "2026-08-24",
+    "meeting_read": {
+     "date": "2026-05-11",
+     "note": true
+    },
+    "website_file_date": "2026-08-19T16:01-05:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/Agenda-8-24-26.pdf"
+  },
+  "8bcd78a7025e": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 7,
+      "counted": [
+       "2024-05-17",
+       "2024-05-20",
+       "2024-05-21",
+       "2024-05-22",
+       "2024-05-23",
+       "2024-05-24",
+       "2024-05-27"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2024-05-28",
+    "meeting_date_in_file_name": "2024-05-28",
+    "meeting_read": {
+     "date": "2024-05-20",
+     "note": true,
+     "time": "17:00"
+    },
+    "website_file_date": "2024-05-16T11:21-05:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/Agenda-5-28-2024.pdf"
+  },
+  "8bcedfc517b7": {
+   "body": "Diboll ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-09-28",
+    "meeting_read": {
+     "date": "2026-09-28",
+     "time": "17:30"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=766635"
+  },
+  "8de5ea87699b": {
+   "body": "Huntington ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-04-27",
+    "meeting_read": {
+     "date": "2026-04-27",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=741468"
+  },
+  "928c430c5bc4": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 3,
+      "counted": [
+       "2025-11-12",
+       "2025-11-13",
+       "2025-11-14"
+      ],
+      "holidays_skipped": {
+       "2025-11-11": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2025-11-12",
+       "2025-11-13",
+       "2025-11-14"
+      ],
+      "holidays_skipped": {
+       "2025-11-11": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     }
+    },
+    "clerk_stamp": {
+     "date": "2025-11-10"
+    },
+    "meeting_date_in_file_name": "2025-11-17",
+    "meeting_printed": "2025-11-17T10:00:00-06:00",
+    "session": "special",
+    "website_file_date": "2025-11-10T12:29-06:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN111725.pdf"
+  },
+  "935e6225ebdc": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-05-14",
+       "2026-05-15",
+       "2026-05-18"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-05-19 15:16:17",
+    "meeting_date": "2026-05-19",
+    "meeting_date_in_file_name": "2026-05-19",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-05-19",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2026-05-13",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-10T17:00-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Agendas/2026/05.19.26_Council Meeting Notice.pdf"
+  },
+  "945980f6e3c8": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-06-17",
+       "2026-06-18",
+       "2026-06-22"
+      ],
+      "holidays_skipped": {
+       "2026-06-19": "Angelina County closed: Angelina County 2026 Holiday Schedule, approved by Commi"
+      }
+     }
+    },
+    "meeting_date_in_file_name": "2026-06-23",
+    "meeting_printed": "2026-06-23T10:00:00-05:00",
+    "session": "regular",
+    "website_file_date": "2026-06-16T12:21-05:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN062326.pdf"
+  },
+  "99425539ab0d": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-09-10",
+       "2026-09-11",
+       "2026-09-14"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-09-15 15:03:16",
+    "meeting_date": "2026-09-15",
+    "meeting_date_in_file_name": "2026-09-15",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-09-15",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2026-09-09",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-09-15T14:07-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Agendas/2026/09.15.26_Council Meeting Notice.pdf"
+  },
+  "9b4a7cf313a5": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-11-13",
+       "2026-11-16",
+       "2026-11-17"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-11-18",
+    "meeting_date_in_file_name": "2026-11-18",
+    "meeting_read": {
+     "date": "2026-11-18",
+     "time": "10:00"
+    },
+    "website_file_date": "2026-11-12T16:10-06:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/2026-11-18-Agenda.pdf"
+  },
+  "9d52a515c9c5": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 3,
+      "counted": [
+       "2025-12-04",
+       "2025-12-05",
+       "2025-12-08"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2025-12-04",
+       "2025-12-05",
+       "2025-12-08"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "clerk_stamp": {
+     "date": "2025-12-03"
+    },
+    "meeting_date_in_file_name": "2025-12-09",
+    "meeting_printed": "2025-12-09T10:00:00-06:00",
+    "session": "regular",
+    "website_file_date": "2025-12-03T12:39-06:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN120925.pdf"
+  },
+  "9fe2706a38bb": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 3,
+      "counted": [
+       "2026-10-22",
+       "2026-10-23",
+       "2026-10-26"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-10-22",
+       "2026-10-23",
+       "2026-10-26"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "clerk_stamp": {
+     "date": "2026-10-21"
+    },
+    "meeting_date_in_file_name": "2026-10-27",
+    "meeting_printed": "2026-10-27T10:00:00-05:00",
+    "session": "regular",
+    "website_file_date": "2026-10-21T10:11-05:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN102726.pdf"
+  },
+  "a16caaae08b3": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2025-11-24",
+       "2025-11-25",
+       "2025-11-26"
+      ],
+      "holidays_skipped": {
+       "2025-11-27": "Texas state holiday (state offices closed); this body's own closure list not yet",
+       "2025-11-28": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     }
+    },
+    "meeting_date": "2025-12-01",
+    "meeting_date_in_file_name": "2025-12-01",
+    "session": "special",
+    "website_file_date": "2025-11-21T15:33-06:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/Agenda-12-01-2025.pdf"
+  },
+  "a40392755d2a": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2024-11-18",
+    "meeting_date_in_file_name": "2024-11-18",
+    "website_file_date": "2024-11-15T08:02-06:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/Agenda-11-18-2024.pdf"
+  },
+  "a45f7cf5ef03": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 8,
+      "counted": [
+       "2025-01-29",
+       "2025-01-30",
+       "2025-01-31",
+       "2025-02-03",
+       "2025-02-04",
+       "2025-02-05",
+       "2025-02-06",
+       "2025-02-07"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2025-02-10",
+    "meeting_date_in_file_name": "2025-02-10",
+    "meeting_read": {
+     "date": "2024-02-07",
+     "note": true,
+     "time": "17:00"
+    },
+    "website_file_date": "2025-01-28T14:03-06:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/Agenda-2-10-2025.pdf"
+  },
+  "a4e6e22ea210": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 6,
+      "counted": [
+       "2026-08-28",
+       "2026-08-31",
+       "2026-09-01",
+       "2026-09-02",
+       "2026-09-03",
+       "2026-09-04"
+      ],
+      "holidays_skipped": {
+       "2026-09-07": "Angelina County closed: Angelina County 2026 Holiday Schedule, approved by Commi"
+      }
+     }
+    },
+    "meeting_date_in_file_name": "2026-09-08",
+    "website_file_date": "2026-08-27T15:30-05:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN090826_1.pdf"
+  },
+  "a6cf04d8e195": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 4,
+      "counted": [
+       "2026-08-25",
+       "2026-08-26",
+       "2026-08-27",
+       "2026-08-28"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 4,
+      "counted": [
+       "2026-08-25",
+       "2026-08-26",
+       "2026-08-27",
+       "2026-08-28"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "clerk_stamp": {
+     "date": "2026-08-24"
+    },
+    "meeting_date_in_file_name": "2026-08-31",
+    "meeting_printed": "2026-08-31T10:00:00-05:00",
+    "session": "special",
+    "website_file_date": "2026-08-24T12:35-05:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN083126.pdf"
+  },
+  "aa0c8baac57b": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 5,
+      "counted": [
+       "2024-07-29",
+       "2024-07-30",
+       "2024-07-31",
+       "2024-08-01",
+       "2024-08-02"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2024-08-05",
+    "meeting_date_in_file_name": "2024-08-05",
+    "meeting_read": {
+     "date": "2024-08-02",
+     "note": true,
+     "time": "17:00"
+    },
+    "website_file_date": "2024-07-26T09:15-05:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/Agenda-8-05-2024.pdf"
+  },
+  "aa5f3b64a073": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 6,
+      "counted": [
+       "2026-10-07",
+       "2026-10-08",
+       "2026-10-09",
+       "2026-10-12",
+       "2026-10-13",
+       "2026-10-14"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 6,
+      "counted": [
+       "2026-10-07",
+       "2026-10-08",
+       "2026-10-09",
+       "2026-10-12",
+       "2026-10-13",
+       "2026-10-14"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 6,
+      "counted": [
+       "2026-10-07",
+       "2026-10-08",
+       "2026-10-09",
+       "2026-10-12",
+       "2026-10-13",
+       "2026-10-14"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-10-06 14:16:27",
+    "meeting_date": "2026-10-15",
+    "meeting_date_in_file_name": "2026-10-15",
+    "meeting_listed": {
+     "time": "17:30"
+    },
+    "meeting_read": {
+     "date": "2026-10-15",
+     "time": "17:30"
+    },
+    "posting_certified": {
+     "date": "2026-10-06",
+     "time": "12:00"
+    },
+    "website_file_date": "2026-10-06T13:16-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Notice of Potential Quorums/Notice of Potential Quorum _10.15.2026 (capa).pdf"
+  },
+  "ad2b84264be1": {
+   "body": "Diboll ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-05-18",
+    "meeting_read": {
+     "date": "2026-05-18",
+     "time": "17:00"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=745549"
+  },
+  "ade25a645b3d": {
+   "body": "Diboll ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-08-31",
+    "meeting_read": {
+     "date": "2026-08-31",
+     "time": "17:15"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=762483"
+  },
+  "b401e1c9e275": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2025-12-11",
+       "2025-12-12",
+       "2025-12-15"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2025-12-15 10:44:51",
+    "meeting_date": "2025-12-16",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2025-12-16",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2025-12-10",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-10T17:01-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Agendas/Notice of Council Meeting 121625.pdf"
+  },
+  "b609c49e0a34": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 2,
+      "counted": [
+       "2026-04-16",
+       "2026-04-17"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 2,
+      "counted": [
+       "2026-04-16",
+       "2026-04-17"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "clerk_stamp": {
+     "date": "2026-04-15"
+    },
+    "meeting_date_in_file_name": "2026-04-20",
+    "meeting_printed": "2026-04-20T10:00:00-05:00",
+    "session": "special",
+    "website_file_date": "2026-04-15T12:43-05:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN042026.pdf"
+  },
+  "b66a11c5031f": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-11-19",
+       "2026-11-20",
+       "2026-11-23"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date_in_file_name": "2026-11-24",
+    "meeting_printed": "2026-11-24T10:00:00-06:00",
+    "session": "regular",
+    "website_file_date": "2026-11-18T15:45-06:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN112426.pdf"
+  },
+  "b8c11aba6b98": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-01-29",
+       "2026-01-30",
+       "2026-02-02"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-02-03 16:42:09",
+    "meeting_date": "2026-02-03",
+    "meeting_date_in_file_name": "2026-02-03",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-02-03",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2026-01-28",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-10T17:01-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Agendas/2026/02.03.26_Council Meeting Notice.pdf"
+  },
+  "b9ca50a660ea": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-10-29",
+       "2026-10-30",
+       "2026-11-02"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-11-03 14:55:24",
+    "meeting_date": "2026-11-03",
+    "meeting_date_in_file_name": "2026-11-03",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-11-03",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2026-10-28",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-11-03T13:57-06:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Agendas/11.03.2026_Council Meeting Notice.pdf"
+  },
+  "ba9c6d1b7c09": {
+   "body": "Diboll ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-04-27",
+    "meeting_read": {
+     "date": "2026-04-27",
+     "time": "17:30"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=738320"
+  },
+  "bd1a337622a1": {
+   "body": "Diboll ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-07-28",
+    "meeting_read": {
+     "date": "2026-07-28",
+     "time": "17:00"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=755940"
+  },
+  "bdf2aba30ee3": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2025-05-20",
+       "2025-05-21",
+       "2025-05-22"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2025-05-23",
+    "meeting_date_in_file_name": "2025-05-23",
+    "website_file_date": "2025-05-19T16:47-05:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/Agenda-5-23-2025.pdf"
+  },
+  "be98790224e8": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-08-27",
+       "2026-08-28",
+       "2026-08-31"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-09-01 09:56:20",
+    "meeting_date": "2026-09-01",
+    "meeting_date_in_file_name": "2026-09-01",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-09-01",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2026-08-26",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-09-01T08:57-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Agendas/2026/09.01.26_Council Meeting Notice.pdf"
+  },
+  "bf0cacec523d": {
+   "body": "Huntington ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-03-23",
+    "meeting_read": {
+     "date": "2026-03-23",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=735049"
+  },
+  "bf414d87a04a": {
+   "body": "Diboll ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-06-22",
+    "meeting_read": {
+     "date": "2026-06-22",
+     "time": "17:30"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=745854"
+  },
+  "c0223a0760b5": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-08-20",
+       "2026-08-21",
+       "2026-08-24"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date_in_file_name": "2026-08-25",
+    "meeting_printed": "2026-08-25T10:00:00-05:00",
+    "session": "regular",
+    "website_file_date": "2026-08-19T15:02-05:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN082526.pdf"
+  },
+  "c1e0ecd5de16": {
+   "body": "Huntington ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-01-20",
+    "meeting_read": {
+     "date": "2026-01-20",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=723575"
+  },
+  "c82b4eec2b95": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 2,
+      "counted": [
+       "2026-01-23",
+       "2026-01-26"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 2,
+      "counted": [
+       "2026-01-23",
+       "2026-01-26"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "clerk_stamp": {
+     "date": "2026-01-22"
+    },
+    "meeting_date_in_file_name": "2026-01-27",
+    "meeting_printed": "2026-01-27T10:00:00-06:00",
+    "session": "regular",
+    "website_file_date": "2026-01-22T10:03-06:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN012726.pdf"
+  },
+  "cb36aa43ebf1": {
+   "body": "Huntington ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2025-12-15",
+    "meeting_read": {
+     "date": "2025-12-15",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=718604"
+  },
+  "d0c744025f68": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 3,
+      "counted": [
+       "2025-11-20",
+       "2025-11-21",
+       "2025-11-24"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2025-11-20",
+       "2025-11-21",
+       "2025-11-24"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "clerk_stamp": {
+     "date": "2025-11-19"
+    },
+    "meeting_date_in_file_name": "2025-11-25",
+    "meeting_printed": "2025-11-25T10:00:00-06:00",
+    "session": "regular",
+    "website_file_date": "2025-11-19T12:35-06:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN112525.pdf"
+  },
+  "d6082757eeec": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 3,
+      "counted": [
+       "2026-06-24",
+       "2026-06-25",
+       "2026-06-26"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-06-24",
+       "2026-06-25",
+       "2026-06-26"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "clerk_stamp": {
+     "date": "2026-06-23"
+    },
+    "meeting_date_in_file_name": "2026-06-29",
+    "meeting_printed": "2026-06-29T09:00:00-05:00",
+    "session": "special",
+    "website_file_date": "2026-06-23T09:36-05:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN062926.pdf"
+  },
+  "d763fd8100dc": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2025-10-29",
+       "2025-10-30",
+       "2025-10-31"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2025-11-03",
+    "meeting_date_in_file_name": "2025-11-03",
+    "meeting_read": {
+     "date": "2025-08-04",
+     "note": true
+    },
+    "website_file_date": "2025-10-28T15:18-05:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/Agenda-11-03-2025.pdf"
+  },
+  "dacdae2005f9": {
+   "body": "Huntington ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-08-24",
+    "meeting_read": {
+     "date": "2026-08-24",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=761345"
+  },
+  "de640a0a3e25": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 3,
+      "counted": [
+       "2026-01-08",
+       "2026-01-09",
+       "2026-01-12"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-01-08",
+       "2026-01-09",
+       "2026-01-12"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "clerk_stamp": {
+     "date": "2026-01-07"
+    },
+    "meeting_date_in_file_name": "2026-01-13",
+    "meeting_printed": "2026-01-13T10:00:00-06:00",
+    "session": "regular",
+    "website_file_date": "2026-01-07T13:18-06:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN011326.pdf"
+  },
+  "e039a4d2eab5": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 5,
+      "counted": [
+       "2025-12-29",
+       "2025-12-30",
+       "2025-12-31",
+       "2026-01-02",
+       "2026-01-05"
+      ],
+      "holidays_skipped": {
+       "2026-01-01": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     },
+     "from_posting_certified": {
+      "count": 5,
+      "counted": [
+       "2025-12-29",
+       "2025-12-30",
+       "2025-12-31",
+       "2026-01-02",
+       "2026-01-05"
+      ],
+      "holidays_skipped": {
+       "2026-01-01": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2025-12-26 12:16:56",
+    "meeting_date": "2026-01-06",
+    "meeting_date_in_file_name": "2026-01-06",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-01-06",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2025-12-26",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-10T17:01-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/01.06.2026_Council Meeting Notice.pdf"
+  },
+  "e3a6248e5d20": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 4,
+      "counted": [
+       "2026-09-29",
+       "2026-09-30",
+       "2026-10-01",
+       "2026-10-02"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 4,
+      "counted": [
+       "2026-09-29",
+       "2026-09-30",
+       "2026-10-01",
+       "2026-10-02"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 4,
+      "counted": [
+       "2026-09-29",
+       "2026-09-30",
+       "2026-10-01",
+       "2026-10-02"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-09-28 11:08:54",
+    "meeting_date": "2026-10-03",
+    "meeting_date_in_file_name": "2026-10-03",
+    "meeting_listed": {
+     "time": "18:00"
+    },
+    "meeting_read": {
+     "date": "2026-10-03",
+     "time": "18:00"
+    },
+    "posting_certified": {
+     "date": "2026-09-28",
+     "time": "17:00"
+    },
+    "website_file_date": "2026-09-28T10:09-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Notice of Potential Quorums/Notice of Potential Quorum _10.03.2026.pdf"
+  },
+  "eaca59723509": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-07-30",
+       "2026-07-31",
+       "2026-08-03"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-08-12 18:18:27",
+    "meeting_date": "2026-08-04",
+    "meeting_date_in_file_name": "2026-08-04",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-08-04",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2026-07-29",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-08-12T17:18-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Agendas/2026/08.04.26_Council Meeting Notice.pdf"
+  },
+  "eadc4e1dad55": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 3,
+      "counted": [
+       "2026-11-05",
+       "2026-11-06",
+       "2026-11-09"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-11-05",
+       "2026-11-06",
+       "2026-11-09"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "clerk_stamp": {
+     "date": "2026-11-04"
+    },
+    "meeting_date_in_file_name": "2026-11-10",
+    "meeting_printed": "2026-11-10T10:00:00-06:00",
+    "session": "regular",
+    "website_file_date": "2026-11-04T13:39-06:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN111026.pdf"
+  },
+  "eb1c6c03c4a1": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "emergency_cited": true,
+    "meeting_date_in_file_name": "2025-11-21",
+    "website_file_date": "2025-11-21T09:35-06:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN112125.pdf"
+  },
+  "ec0c0a7ceb3a": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 3,
+      "counted": [
+       "2026-06-11",
+       "2026-06-12",
+       "2026-06-15"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-06-11",
+       "2026-06-12",
+       "2026-06-15"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-06-11",
+       "2026-06-12",
+       "2026-06-15"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-06-10 18:00:42",
+    "meeting_date": "2026-06-16",
+    "meeting_date_in_file_name": "2026-06-16",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-06-16",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2026-06-10",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-10T17:00-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Agendas/2026/06.16.26_Council Meeting Notice.pdf"
+  },
+  "ec6f561e814e": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 6,
+      "counted": [
+       "2025-04-25",
+       "2025-04-28",
+       "2025-04-29",
+       "2025-04-30",
+       "2025-05-01",
+       "2025-05-02"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2025-05-05",
+    "meeting_date_in_file_name": "2025-05-05",
+    "meeting_read": {
+     "date": "2025-05-02",
+     "note": true,
+     "time": "17:00"
+    },
+    "website_file_date": "2025-04-24T10:30-05:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/Agenda-5-5-2025.pdf"
+  },
+  "eed09ff27bea": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 3,
+      "counted": [
+       "2025-12-18",
+       "2025-12-19",
+       "2025-12-22"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2025-12-18",
+       "2025-12-19",
+       "2025-12-22"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "clerk_stamp": {
+     "date": "2025-12-17"
+    },
+    "meeting_date_in_file_name": "2025-12-23",
+    "meeting_printed": "2025-12-23T10:00:00-06:00",
+    "session": "regular",
+    "website_file_date": "2025-12-17T15:52-06:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN122325.pdf"
+  },
+  "efe465708594": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2025-10-14",
+    "meeting_date_in_file_name": "2025-10-14",
+    "meeting_read": {
+     "date": "2025-10-14",
+     "time": "10:00"
+    },
+    "website_file_date": "2025-10-13T10:11-05:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/GMA-11-October-14-2025-Agenda.pdf"
+  },
+  "f0891577435c": {
+   "body": "Huntington ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-07-27",
+    "meeting_read": {
+     "date": "2026-07-27",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=756228"
+  },
+  "f0d5cb26c41f": {
+   "body": "Huntington ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-11-16",
+    "meeting_read": {
+     "date": "2026-11-16",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=777118"
+  },
+  "f2098e6346f2": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 3,
+      "counted": [
+       "2026-07-16",
+       "2026-07-17",
+       "2026-07-20"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-07-16",
+       "2026-07-17",
+       "2026-07-20"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-07-16",
+       "2026-07-17",
+       "2026-07-20"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-07-15 17:14:25",
+    "meeting_date": "2026-07-21",
+    "meeting_date_in_file_name": "2026-07-21",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-07-21",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2026-07-15",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-07-15T16:14-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Agendas/2026/07.21.26_Council Meeting Notice.pdf"
+  },
+  "f93d5fdde6ac": {
+   "body": "Diboll ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-10-26",
+    "meeting_read": {
+     "date": "2026-10-26",
+     "time": "19:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=771244"
+  },
+  "fb235da4ffe0": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 3,
+      "counted": [
+       "2026-07-23",
+       "2026-07-24",
+       "2026-07-27"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 2,
+      "counted": [
+       "2026-07-24",
+       "2026-07-27"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "clerk_stamp": {
+     "date": "2026-07-22"
+    },
+    "meeting_date_in_file_name": "2026-07-28",
+    "meeting_printed": "2026-07-28T10:00:00-05:00",
+    "session": "regular",
+    "website_file_date": "2026-07-23T07:58-05:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN072826.pdf"
+  },
+  "fbc2cce9eeab": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2024-08-05",
+    "meeting_date_in_file_name": "2024-08-05",
+    "meeting_read": {
+     "date": "2024-08-02",
+     "note": true,
+     "time": "17:00"
+    },
+    "website_file_date": "2024-08-02T10:39-05:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/Agenda-8-05-2024a.pdf"
+  },
+  "fd0f461d7dbc": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-02-18",
+       "2026-02-19",
+       "2026-02-20"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date_in_file_name": "2026-02-23",
+    "meeting_printed": "2026-02-23T11:00:00-06:00",
+    "session": "special",
+    "website_file_date": "2026-02-17T14:11-06:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN022326.pdf"
+  },
+  "ffaf293e5ced": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-08-13",
+       "2026-08-14",
+       "2026-08-17"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-08-18 17:13:00",
+    "meeting_date": "2026-08-18",
+    "meeting_date_in_file_name": "2026-08-18",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-08-18",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2026-08-12",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-08-18T16:14-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/Agenda 08.18.26.pdf"
+  }
+ },
+ "updated": "2026-11-29T07:36:59"
+}
