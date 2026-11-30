@@ -52,6 +52,10 @@
    "ok": true,
    "optional": true
   },
+  "city-of-zavalla": {
+   "ok": true,
+   "optional": true
+  },
   "cushing-isd": {
    "ok": true,
    "optional": true

@@ -3046,6 +3046,30 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN071426.pdf"
   },
+  "54b1b1d47e5a": {
+   "body": "Zavalla City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 3,
+      "counted": [
+       "2026-08-05",
+       "2026-08-06",
+       "2026-08-07"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-08-04 13:58:13",
+    "meeting_date": "2026-08-10",
+    "meeting_read": {
+     "date": "2026-08-10",
+     "time": "18:30"
+    },
+    "session": "regular"
+   },
+   "url": "https://www.cityofzavalla.com/post/regular-city-council-meeting"
+  },
   "5685342c793a": {
    "body": "Nacogdoches County Commissioners Court",
    "facts": {
@@ -4377,6 +4401,43 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1280?meeting=759229"
+  },
+  "7e00b80b0f78": {
+   "body": "Zavalla City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 3,
+      "counted": [
+       "2026-09-15",
+       "2026-09-16",
+       "2026-09-17"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-09-15",
+       "2026-09-16",
+       "2026-09-17"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-09-14 19:02:00",
+    "meeting_date": "2026-09-18",
+    "meeting_date_in_file_name": "2026-09-18",
+    "meeting_read": {
+     "date": "2026-09-18",
+     "time": "11:00"
+    },
+    "posting_certified": {
+     "date": "2026-09-14",
+     "time": "18:50"
+    }
+   },
+   "url": "https://www.cityofzavalla.com/post/special-called-council-meeting-11-00-am-september-18-2026"
   },
   "7f63635cc036": {
    "body": "Pineywoods Community Academy Board",
@@ -6109,6 +6170,29 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1672?meeting=738912"
   },
+  "ac715b2a91c8": {
+   "body": "Zavalla City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 2,
+      "counted": [
+       "2026-09-01",
+       "2026-09-02"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-08-31 12:37:41",
+    "meeting_date": "2026-09-03",
+    "meeting_read": {
+     "date": "2026-09-03",
+     "time": "18:30"
+    },
+    "session": "special"
+   },
+   "url": "https://www.cityofzavalla.com/post/special-called-meeting-1"
+  },
   "ad2ac323b7cb": {
    "body": "Diboll City Council",
    "facts": {
@@ -7093,6 +7177,30 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN012726.pdf"
   },
+  "c95885417c5a": {
+   "body": "Zavalla City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 3,
+      "counted": [
+       "2026-07-16",
+       "2026-07-17",
+       "2026-07-20"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-07-15 11:51:35",
+    "meeting_date": "2026-07-21",
+    "meeting_read": {
+     "date": "2026-07-21",
+     "time": "18:30"
+    },
+    "session": "special"
+   },
+   "url": "https://www.cityofzavalla.com/post/special-called-meeting"
+  },
   "ca4b4f80e9be": {
    "body": "Pineywoods Groundwater Conservation District",
    "facts": {
@@ -7786,6 +7894,28 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2291?meeting=734959"
+  },
+  "deb5258a06cc": {
+   "body": "Zavalla City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 2,
+      "counted": [
+       "2026-09-01",
+       "2026-09-02"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-08-31 12:34:29",
+    "meeting_date": "2026-09-03",
+    "meeting_read": {
+     "date": "2026-09-03",
+     "time": "18:00"
+    }
+   },
+   "url": "https://www.cityofzavalla.com/post/public-hearing"
   },
   "df22a0a7f76d": {
    "body": "Hudson ISD Board of Trustees",
@@ -8868,7 +8998,64 @@
     "website_file_date": "2026-08-18T16:14-05:00"
    },
    "url": "https://www.cityoflufkin.com/Agenda 08.18.26.pdf"
+  },
+  "ffd0743f57a4": {
+   "body": "Zavalla City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 3,
+      "counted": [
+       "2026-07-08",
+       "2026-07-09",
+       "2026-07-10"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 24,
+      "counted": [
+       "2026-06-09",
+       "2026-06-10",
+       "2026-06-11",
+       "2026-06-12",
+       "2026-06-15",
+       "2026-06-16",
+       "2026-06-17",
+       "2026-06-18",
+       "2026-06-19",
+       "2026-06-22",
+       "2026-06-23",
+       "2026-06-24",
+       "2026-06-25",
+       "2026-06-26",
+       "2026-06-29",
+       "2026-06-30",
+       "2026-07-01",
+       "2026-07-02",
+       "2026-07-03",
+       "2026-07-06",
+       "2026-07-07",
+       "2026-07-08",
+       "2026-07-09",
+       "2026-07-10"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-07-07 12:00:52",
+    "meeting_date": "2026-07-13",
+    "meeting_date_in_file_name": "2026-07-13",
+    "meeting_read": {
+     "date": "2026-07-13"
+    },
+    "posting_certified": {
+     "date": "2026-06-08"
+    },
+    "session": "regular"
+   },
+   "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-11-30T01:03:24"
+ "updated": "2026-11-30T01:18:44"
 }

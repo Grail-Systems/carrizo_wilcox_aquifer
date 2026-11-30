@@ -175,6 +175,12 @@
      "enabled": true,
      "id": "chireno-isd",
      "optional": true
+    },
+    {
+     "body": "Zavalla City Council",
+     "enabled": true,
+     "id": "city-of-zavalla",
+     "optional": true
     }
    ]
   }
