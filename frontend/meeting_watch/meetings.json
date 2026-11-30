@@ -812,18 +812,6 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1280?meeting=746854"
   },
-  "1390f879d3f2": {
-   "body": "Huntington ISD Board of Trustees",
-   "facts": {
-    "meeting_date": "2026-11-30",
-    "meeting_read": {
-     "date": "2026-11-30",
-     "time": "18:00"
-    },
-    "session": "regular"
-   },
-   "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=779061"
-  },
   "13c55d7c9f47": {
    "body": "Douglass ISD Board of Trustees",
    "facts": {
@@ -1241,6 +1229,18 @@
     "website_file_date": "2026-06-16T15:37-05:00"
    },
    "url": "https://www.cityoflufkin.com/pz/PZ-Agenda_2026-01-12.pdf"
+  },
+  "1f50e7572c89": {
+   "body": "Huntington ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-11-30",
+    "meeting_read": {
+     "date": "2026-11-30",
+     "time": "18:00"
+    },
+    "session": "special"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=779061"
   },
   "1f7843e63f29": {
    "body": "Diboll City Council",
@@ -9083,5 +9083,5 @@
    "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-11-30T14:07:53"
+ "updated": "2026-11-30T15:07:49"
 }
