@@ -1634,6 +1634,40 @@
    },
    "url": "https://www.cityoflufkin.com/Government/Agendas/2026/06.02.26_Council Meeting Notice.pdf"
   },
+  "364eb607c759": {
+   "body": "Nacogdoches City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-11-24",
+       "2026-11-25",
+       "2026-11-30"
+      ],
+      "holidays_skipped": {
+       "2026-11-26": "City of Nacogdoches closed: City of Nacogdoches Holiday Schedule 2026 (city webs",
+       "2026-11-27": "City of Nacogdoches closed: City of Nacogdoches Holiday Schedule 2026 (city webs"
+      }
+     }
+    },
+    "flags": [
+     "Ch. 380/381 deal"
+    ],
+    "meeting_date": "2026-12-01",
+    "meeting_listed": {
+     "time": "17:30"
+    },
+    "meeting_read": {
+     "date": "2026-12-01"
+    },
+    "posting_certified": {
+     "date": "2026-11-23"
+    },
+    "session": "regular"
+   },
+   "url": "https://nacogdochestx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1685,plainText=false)"
+  },
   "36599d96718a": {
    "body": "Pineywoods Community Academy Board",
    "facts": {
@@ -6065,41 +6099,6 @@
    },
    "url": "https://hudsontx.com/documents/45/20250710_City_of_Hudson_Regular_Council_Meeting__2_.pdf"
   },
-  "ba97095ecd57": {
-   "body": "City of Nacogdoches Development Corporation (Type B)",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_posting_certified": {
-      "count": 3,
-      "counted": [
-       "2026-11-30",
-       "2026-12-01",
-       "2026-12-02"
-      ],
-      "holidays_skipped": {
-       "2026-11-26": "Texas state holiday (state offices closed); this body's own closure list not yet",
-       "2026-11-27": "Texas state holiday (state offices closed); this body's own closure list not yet"
-      }
-     }
-    },
-    "flags": [
-     "Ch. 380/381 deal"
-    ],
-    "meeting_date": "2026-12-03",
-    "meeting_listed": {
-     "time": "17:00"
-    },
-    "meeting_read": {
-     "date": "2026-12-03"
-    },
-    "posting_certified": {
-     "date": "2026-11-25",
-     "time": "17:00"
-    },
-    "session": "regular"
-   },
-   "url": "https://nacogdochestx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1688,plainText=false)"
-  },
   "ba9c6d1b7c09": {
    "body": "Diboll ISD Board of Trustees",
    "facts": {
@@ -6462,40 +6461,6 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/3043?meeting=689883"
-  },
-  "c73b79853874": {
-   "body": "Nacogdoches City Council",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_posting_certified": {
-      "count": 3,
-      "counted": [
-       "2026-11-24",
-       "2026-11-25",
-       "2026-11-30"
-      ],
-      "holidays_skipped": {
-       "2026-11-26": "Texas state holiday (state offices closed); this body's own closure list not yet",
-       "2026-11-27": "Texas state holiday (state offices closed); this body's own closure list not yet"
-      }
-     }
-    },
-    "flags": [
-     "Ch. 380/381 deal"
-    ],
-    "meeting_date": "2026-12-01",
-    "meeting_listed": {
-     "time": "17:30"
-    },
-    "meeting_read": {
-     "date": "2026-12-01"
-    },
-    "posting_certified": {
-     "date": "2026-11-23"
-    },
-    "session": "regular"
-   },
-   "url": "https://nacogdochestx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1685,plainText=false)"
   },
   "c82b4eec2b95": {
    "body": "Angelina County Commissioners Court",
@@ -7071,6 +7036,41 @@
     "website_file_date": "2025-11-10T16:32-06:00"
    },
    "url": "https://hudsontx.com/documents/45/20251113_City_of_Hudson_Regular_Council_Meeting.pdf"
+  },
+  "dcb903d1901e": {
+   "body": "City of Nacogdoches Development Corporation (Type B)",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-11-30",
+       "2026-12-01",
+       "2026-12-02"
+      ],
+      "holidays_skipped": {
+       "2026-11-26": "City of Nacogdoches closed: City of Nacogdoches Holiday Schedule 2026 (city webs",
+       "2026-11-27": "City of Nacogdoches closed: City of Nacogdoches Holiday Schedule 2026 (city webs"
+      }
+     }
+    },
+    "flags": [
+     "Ch. 380/381 deal"
+    ],
+    "meeting_date": "2026-12-03",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-12-03"
+    },
+    "posting_certified": {
+     "date": "2026-11-25",
+     "time": "17:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://nacogdochestx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1688,plainText=false)"
   },
   "dd5f9a53b6b8": {
    "body": "Angelina College Board of Trustees",
@@ -8173,5 +8173,5 @@
    "url": "https://www.cityoflufkin.com/Agenda 08.18.26.pdf"
   }
  },
- "updated": "2026-11-30T00:04:44"
+ "updated": "2026-11-30T00:19:19"
 }

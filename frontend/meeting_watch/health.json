@@ -72,6 +72,10 @@
    "ok": true,
    "optional": true
   },
+  "lufkin-edc": {
+   "ok": false,
+   "optional": true
+  },
   "martinsville-isd": {
    "ok": true,
    "optional": true

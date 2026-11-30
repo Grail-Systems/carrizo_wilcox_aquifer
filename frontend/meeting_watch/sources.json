@@ -151,6 +151,12 @@
      "enabled": true,
      "id": "cushing-isd",
      "optional": true
+    },
+    {
+     "body": "Lufkin Economic Development / 4B Corporation",
+     "enabled": true,
+     "id": "lufkin-edc",
+     "optional": true
     }
    ]
   }
