@@ -48,6 +48,10 @@
    "ok": true,
    "optional": true
   },
+  "cushing-isd": {
+   "ok": true,
+   "optional": true
+  },
   "diboll-isd": {
    "ok": true,
    "optional": true
@@ -77,6 +81,14 @@
    "optional": true
   },
   "nacogdoches-isd": {
+   "ok": true,
+   "optional": true
+  },
+  "nacogdoches-pz": {
+   "ok": true,
+   "optional": true
+  },
+  "nacogdoches-type-b": {
    "ok": true,
    "optional": true
   },

@@ -1,41 +1,5 @@
 {
  "documents": {
-  "011213034083": {
-   "body": "Pineywoods Groundwater Conservation District",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_website_file_date": {
-      "count": 15,
-      "counted": [
-       "2026-03-02",
-       "2026-03-03",
-       "2026-03-04",
-       "2026-03-05",
-       "2026-03-06",
-       "2026-03-09",
-       "2026-03-10",
-       "2026-03-11",
-       "2026-03-12",
-       "2026-03-13",
-       "2026-03-16",
-       "2026-03-17",
-       "2026-03-18",
-       "2026-03-19",
-       "2026-03-20"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date": "2026-03-23",
-    "meeting_date_in_file_name": "2026-03-23",
-    "meeting_read": {
-     "date": "2025-11-03",
-     "note": true
-    },
-    "website_file_date": "2026-02-27T10:19-06:00"
-   },
-   "url": "https://www.pgcd.org/uploads/media/Agenda-3-23-2026.pdf"
-  },
   "0128d9431dac": {
    "body": "Huntington ISD Board of Trustees",
    "facts": {
@@ -151,39 +115,6 @@
    },
    "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_09222026-39"
   },
-  "06de7d9cb79e": {
-   "body": "Diboll City Council",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_posting_certified": {
-      "count": 3,
-      "counted": [
-       "2026-03-05",
-       "2026-03-06",
-       "2026-03-09"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_website_file_date": {
-      "count": 0,
-      "counted": [],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date": "2026-03-10",
-    "meeting_date_in_file_name": "2026-03-10",
-    "meeting_read": {
-     "date": "2026-03-10",
-     "time": "17:15"
-    },
-    "posting_certified": {
-     "date": "2026-03-04"
-    },
-    "session": "regular",
-    "website_file_date": "2026-03-12T16:08-05:00"
-   },
-   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/March_10_2026_Agenda_Packet(1).pdf"
-  },
   "08294b2d5f37": {
    "body": "Hudson City Council",
    "facts": {
@@ -221,34 +152,44 @@
    },
    "url": "https://hudsontx.com/documents/45/10-8-2026_CITY_COUNCIL_AGENDA_1.pdf"
   },
-  "08891480f680": {
+  "0864330192c9": {
    "body": "Pineywoods Groundwater Conservation District",
    "facts": {
     "business_days_before_meeting": {
      "from_website_file_date": {
-      "count": 7,
+      "count": 15,
       "counted": [
-       "2026-09-28",
-       "2026-09-29",
-       "2026-09-30",
-       "2026-10-01",
-       "2026-10-02",
-       "2026-10-05",
-       "2026-10-06"
+       "2026-03-02",
+       "2026-03-03",
+       "2026-03-04",
+       "2026-03-05",
+       "2026-03-06",
+       "2026-03-09",
+       "2026-03-10",
+       "2026-03-11",
+       "2026-03-12",
+       "2026-03-13",
+       "2026-03-16",
+       "2026-03-17",
+       "2026-03-18",
+       "2026-03-19",
+       "2026-03-20"
       ],
       "holidays_skipped": {}
      }
     },
-    "meeting_date": "2026-10-07",
-    "meeting_date_in_file_name": "2026-10-07",
+    "flags": [
+     "Water, wells or wastewater"
+    ],
+    "meeting_date": "2026-03-23",
+    "meeting_date_in_file_name": "2026-03-23",
     "meeting_read": {
-     "date": "2026-09-21",
-     "note": true,
-     "time": "10:00"
+     "date": "2025-11-03",
+     "note": true
     },
-    "website_file_date": "2026-09-25T10:53-05:00"
+    "website_file_date": "2026-02-27T10:19-06:00"
    },
-   "url": "https://www.pgcd.org/uploads/media/GMA-11-2026-October-7-Agenda.pdf"
+   "url": "https://www.pgcd.org/uploads/media/Agenda-3-23-2026.pdf"
   },
   "08a74abc751a": {
    "body": "Hudson City Council",
@@ -335,51 +276,6 @@
     "website_file_date": "2025-08-11T15:38-05:00"
    },
    "url": "https://hudsontx.com/documents/45/20250814_City_of_Hudson_Regular_Council_Meeting.pdf"
-  },
-  "0964a49e8f75": {
-   "body": "Pineywoods Groundwater Conservation District",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_website_file_date": {
-      "count": 3,
-      "counted": [
-       "2026-05-06",
-       "2026-05-07",
-       "2026-05-08"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date": "2026-05-11",
-    "meeting_date_in_file_name": "2026-05-11",
-    "meeting_read": {
-     "date": "2026-03-23",
-     "note": true
-    },
-    "website_file_date": "2026-05-05T16:19-05:00"
-   },
-   "url": "https://www.pgcd.org/uploads/media/Agenda-5-11-26.pdf"
-  },
-  "0a02de2ec4f1": {
-   "body": "Angelina County Commissioners Court",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_website_file_date": {
-      "count": 3,
-      "counted": [
-       "2026-07-09",
-       "2026-07-10",
-       "2026-07-13"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date_in_file_name": "2026-07-14",
-    "meeting_printed": "2026-07-14T10:00:00-05:00",
-    "session": "regular",
-    "website_file_date": "2026-07-08T10:01-05:00"
-   },
-   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN071426.pdf"
   },
   "0a1fd4e892d7": {
    "body": "Diboll ISD Board of Trustees",
@@ -694,66 +590,6 @@
    },
    "url": "https://hudsontx.com/documents/45/09-23-2024_SPECIAL_CALLED_MEETING.pdf"
   },
-  "0ea4631a1518": {
-   "body": "Lufkin City Council",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_link_timestamp": {
-      "count": 2,
-      "counted": [
-       "2026-11-24",
-       "2026-11-30"
-      ],
-      "holidays_skipped": {
-       "2026-11-25": "City of Lufkin closed: City of Lufkin homepage calendar, 'City Holiday: November",
-       "2026-11-26": "Texas state holiday (state offices closed); this body's own closure list not yet",
-       "2026-11-27": "Texas state holiday (state offices closed); this body's own closure list not yet"
-      }
-     },
-     "from_posting_certified": {
-      "count": 2,
-      "counted": [
-       "2026-11-24",
-       "2026-11-30"
-      ],
-      "holidays_skipped": {
-       "2026-11-25": "City of Lufkin closed: City of Lufkin homepage calendar, 'City Holiday: November",
-       "2026-11-26": "Texas state holiday (state offices closed); this body's own closure list not yet",
-       "2026-11-27": "Texas state holiday (state offices closed); this body's own closure list not yet"
-      }
-     },
-     "from_website_file_date": {
-      "count": 2,
-      "counted": [
-       "2026-11-24",
-       "2026-11-30"
-      ],
-      "holidays_skipped": {
-       "2026-11-25": "City of Lufkin closed: City of Lufkin homepage calendar, 'City Holiday: November",
-       "2026-11-26": "Texas state holiday (state offices closed); this body's own closure list not yet",
-       "2026-11-27": "Texas state holiday (state offices closed); this body's own closure list not yet"
-      }
-     }
-    },
-    "link_timestamp": "2026-11-23 19:24:39",
-    "meeting_date": "2026-12-01",
-    "meeting_date_in_file_name": "2026-12-01",
-    "meeting_listed": {
-     "time": "17:00"
-    },
-    "meeting_read": {
-     "date": "2026-12-01",
-     "time": "17:00"
-    },
-    "posting_certified": {
-     "date": "2026-11-23",
-     "time": "18:30"
-    },
-    "session": "regular",
-    "website_file_date": "2026-11-23T18:24-06:00"
-   },
-   "url": "https://www.cityoflufkin.com/Government/Agendas/2026/Agenda 12.01.2026.pdf"
-  },
   "0f1a15d167da": {
    "body": "Angelina College Board of Trustees",
    "facts": {
@@ -786,6 +622,53 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/3043?meeting=689885"
+  },
+  "0f4547fd4afd": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-10-29",
+       "2026-10-30",
+       "2026-11-02"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Water, wells or wastewater",
+     "Public records rules"
+    ],
+    "link_timestamp": "2026-11-03 14:55:24",
+    "meeting_date": "2026-11-03",
+    "meeting_date_in_file_name": "2026-11-03",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-11-03",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2026-10-28",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-11-03T13:57-06:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Agendas/11.03.2026_Council Meeting Notice.pdf"
   },
   "10076e5476ce": {
    "body": "Central Heights ISD Board of Trustees",
@@ -992,31 +875,6 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=752005"
   },
-  "177a9725912e": {
-   "body": "Pineywoods Groundwater Conservation District",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_website_file_date": {
-      "count": 4,
-      "counted": [
-       "2026-11-03",
-       "2026-11-04",
-       "2026-11-05",
-       "2026-11-06"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date": "2026-11-09",
-    "meeting_date_in_file_name": "2026-11-09",
-    "meeting_read": {
-     "date": "2026-08-24",
-     "note": true
-    },
-    "website_file_date": "2026-11-02T10:45-06:00"
-   },
-   "url": "https://www.pgcd.org/uploads/media/Agenda-11-9-2026.pdf"
-  },
   "1946a43ab801": {
    "body": "Diboll ISD Board of Trustees",
    "facts": {
@@ -1129,35 +987,6 @@
    },
    "url": "https://www.angelina.edu/wp-content/uploads/2026/01/2025-12-10-Agenda-Regular-Mtg.pdf"
   },
-  "1d1d6c6adfc7": {
-   "body": "Pineywoods Groundwater Conservation District",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_website_file_date": {
-      "count": 8,
-      "counted": [
-       "2026-04-16",
-       "2026-04-17",
-       "2026-04-20",
-       "2026-04-21",
-       "2026-04-22",
-       "2026-04-23",
-       "2026-04-24",
-       "2026-04-27"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date": "2026-04-28",
-    "meeting_date_in_file_name": "2026-04-28",
-    "meeting_read": {
-     "date": "2026-04-28",
-     "time": "10:00"
-    },
-    "website_file_date": "2026-04-15T08:09-05:00"
-   },
-   "url": "https://www.pgcd.org/uploads/media/2026-04-28-GMA-11-Agenda.pdf"
-  },
   "1d3ef6c4cba7": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -1201,6 +1030,88 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1517?meeting=722689"
   },
+  "1f03af457a79": {
+   "body": "Diboll City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 2,
+      "counted": [
+       "2026-09-03",
+       "2026-09-04"
+      ],
+      "holidays_skipped": {
+       "2026-09-07": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {
+       "2026-09-07": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     }
+    },
+    "flags": [
+     "Tax abatement",
+     "Water, wells or wastewater",
+     "Zoning or land use",
+     "Power lines or substations",
+     "New debt"
+    ],
+    "meeting_date": "2026-09-08",
+    "meeting_date_in_file_name": "2026-09-08",
+    "meeting_read": {
+     "date": "2026-09-08",
+     "time": "17:15"
+    },
+    "posting_certified": {
+     "date": "2026-09-02"
+    },
+    "session": "regular",
+    "website_file_date": "2026-09-04T16:13-05:00"
+   },
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/SEPTEMBER_08_2026_AGENDA_PACKET.pdf"
+  },
+  "1f7843e63f29": {
+   "body": "Diboll City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-07-09",
+       "2026-07-10",
+       "2026-07-13"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 1,
+      "counted": [
+       "2026-07-13"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Tax abatement",
+     "Water, wells or wastewater",
+     "Zoning or land use",
+     "New debt"
+    ],
+    "meeting_date": "2026-07-14",
+    "meeting_read": {
+     "date": "2026-07-14",
+     "time": "10:00"
+    },
+    "posting_certified": {
+     "date": "2026-07-08"
+    },
+    "website_file_date": "2026-07-10T14:36-05:00"
+   },
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/2026_Budget_Workshop_AGENDA_Packet.pdf"
+  },
   "2170a40756c7": {
    "body": "Hudson ISD Board of Trustees",
    "facts": {
@@ -1224,6 +1135,29 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1280?meeting=722368"
+  },
+  "242c291f8823": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Water, wells or wastewater"
+    ],
+    "meeting_date": "2025-10-14",
+    "meeting_date_in_file_name": "2025-10-14",
+    "meeting_read": {
+     "date": "2025-10-14",
+     "time": "10:00"
+    },
+    "website_file_date": "2025-10-13T10:11-05:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/GMA-11-October-14-2025-Agenda.pdf"
   },
   "24d31c232d62": {
    "body": "Angelina County Commissioners Court",
@@ -1273,41 +1207,6 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1672?meeting=734684"
-  },
-  "2801160e78fe": {
-   "body": "Diboll City Council",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_posting_certified": {
-      "count": 3,
-      "counted": [
-       "2026-11-05",
-       "2026-11-06",
-       "2026-11-09"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_website_file_date": {
-      "count": 1,
-      "counted": [
-       "2026-11-09"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date": "2026-11-10",
-    "meeting_date_in_file_name": "2026-11-10",
-    "meeting_read": {
-     "date": "2026-11-10",
-     "time": "17:15"
-    },
-    "posting_certified": {
-     "date": "2026-11-04"
-    },
-    "session": "regular",
-    "website_file_date": "2026-11-06T14:18-06:00"
-   },
-   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/NOVEMBER_10_2026_AGENDA_PACKET.pdf"
   },
   "295406b74586": {
    "body": "Diboll City Council",
@@ -1512,6 +1411,58 @@
     "website_file_date": "2025-11-04T07:55-06:00"
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN111225.pdf"
+  },
+  "3280eab69062": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 6,
+      "counted": [
+       "2025-11-20",
+       "2025-11-21",
+       "2025-11-24",
+       "2025-11-25",
+       "2025-11-26",
+       "2025-12-01"
+      ],
+      "holidays_skipped": {
+       "2025-11-27": "Texas state holiday (state offices closed); this body's own closure list not yet",
+       "2025-11-28": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Water, wells or wastewater"
+    ],
+    "link_timestamp": "2025-12-02 16:30:41",
+    "meeting_date": "2025-12-02",
+    "meeting_date_in_file_name": "2025-12-02",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2025-12-02",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2025-11-19",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-10T17:01-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/gov/council-agenda_2025-12-02.pdf"
   },
   "33459afc05cb": {
    "body": "Nacogdoches County Commissioners Court",
@@ -1726,54 +1677,28 @@
    },
    "url": "https://hudsontx.com/documents/45/CANCELLED__1._20260108_City_of_Hudson_Council_Meeting.pdf"
   },
-  "37894383badf": {
-   "body": "Lufkin City Council",
+  "36d1daa39221": {
+   "body": "Pineywoods Groundwater Conservation District",
    "facts": {
     "business_days_before_meeting": {
-     "from_link_timestamp": {
-      "count": 0,
-      "counted": [],
-      "holidays_skipped": {}
-     },
-     "from_posting_certified": {
-      "count": 6,
-      "counted": [
-       "2025-11-20",
-       "2025-11-21",
-       "2025-11-24",
-       "2025-11-25",
-       "2025-11-26",
-       "2025-12-01"
-      ],
-      "holidays_skipped": {
-       "2025-11-27": "Texas state holiday (state offices closed); this body's own closure list not yet",
-       "2025-11-28": "Texas state holiday (state offices closed); this body's own closure list not yet"
-      }
-     },
      "from_website_file_date": {
-      "count": 0,
-      "counted": [],
+      "count": 3,
+      "counted": [
+       "2025-03-20",
+       "2025-03-21",
+       "2025-03-24"
+      ],
       "holidays_skipped": {}
      }
     },
-    "link_timestamp": "2025-12-02 16:30:41",
-    "meeting_date": "2025-12-02",
-    "meeting_date_in_file_name": "2025-12-02",
-    "meeting_listed": {
-     "time": "17:00"
-    },
-    "meeting_read": {
-     "date": "2025-12-02",
-     "time": "17:00"
-    },
-    "posting_certified": {
-     "date": "2025-11-19",
-     "time": "17:00"
-    },
-    "session": "regular",
-    "website_file_date": "2026-06-10T17:01-05:00"
+    "flags": [
+     "Water, wells or wastewater"
+    ],
+    "meeting_date": "2025-03-25",
+    "meeting_date_in_file_name": "2025-03-25",
+    "website_file_date": "2025-03-19T10:40-05:00"
    },
-   "url": "https://www.cityoflufkin.com/gov/council-agenda_2025-12-02.pdf"
+   "url": "https://www.pgcd.org/uploads/media/Agenda-3-25-2025.pdf"
   },
   "37e204e7e69f": {
    "body": "Angelina College Board of Trustees",
@@ -1962,57 +1887,6 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1672?meeting=743142"
   },
-  "3b381d85699a": {
-   "body": "Lufkin City Council",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_link_timestamp": {
-      "count": 3,
-      "counted": [
-       "2026-10-15",
-       "2026-10-16",
-       "2026-10-19"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_posting_certified": {
-      "count": 3,
-      "counted": [
-       "2026-10-15",
-       "2026-10-16",
-       "2026-10-19"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_website_file_date": {
-      "count": 3,
-      "counted": [
-       "2026-10-15",
-       "2026-10-16",
-       "2026-10-19"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "link_timestamp": "2026-10-14 18:06:18",
-    "meeting_date": "2026-10-20",
-    "meeting_date_in_file_name": "2026-10-20",
-    "meeting_listed": {
-     "time": "17:00"
-    },
-    "meeting_read": {
-     "date": "2026-10-20",
-     "time": "17:00"
-    },
-    "posting_certified": {
-     "date": "2026-10-14",
-     "time": "17:00"
-    },
-    "session": "regular",
-    "website_file_date": "2026-10-14T17:06-05:00"
-   },
-   "url": "https://www.cityoflufkin.com/Government/Agendas/2026/10.20.2026_Council Meeting Notice.pdf"
-  },
   "3b40edf6e16e": {
    "body": "Hudson City Council",
    "facts": {
@@ -2165,6 +2039,54 @@
    },
    "url": "https://hudsontx.com/documents/45/BUDGET_WORKSHOP_20250902_1.pdf"
   },
+  "3d0b8a37c39e": {
+   "body": "Cushing ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-07-20",
+    "meeting_read": {
+     "date": "2026-07-20",
+     "time": "18:00"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/3932?meeting=750982"
+  },
+  "3ddcb76a3c31": {
+   "body": "Hudson City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 2,
+      "counted": [
+       "2026-03-10",
+       "2026-03-11"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 2,
+      "counted": [
+       "2026-03-10",
+       "2026-03-11"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Zoning or land use"
+    ],
+    "meeting_date": "2026-03-12",
+    "meeting_read": {
+     "date": "2026-03-12",
+     "time": "15:00"
+    },
+    "posting_certified": {
+     "date": "2026-03-09"
+    },
+    "session": "regular",
+    "website_file_date": "2026-03-09T15:01-05:00"
+   },
+   "url": "https://hudsontx.com/documents/45/20260312_City_of_Hudson_Council_Meeting.pdf"
+  },
   "3e08d7156d4b": {
    "body": "Martinsville ISD Board of Trustees",
    "facts": {
@@ -2219,6 +2141,43 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=741386"
   },
+  "41761eb4a9d6": {
+   "body": "Diboll City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-05-07",
+       "2026-05-08",
+       "2026-05-11"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Water, wells or wastewater",
+     "Zoning or land use"
+    ],
+    "meeting_date": "2026-05-12",
+    "meeting_date_in_file_name": "2026-05-12",
+    "meeting_read": {
+     "date": "2026-05-12",
+     "time": "17:15"
+    },
+    "posting_certified": {
+     "date": "2026-05-06"
+    },
+    "session": "regular",
+    "website_file_date": "2026-05-12T09:13-05:00"
+   },
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/May_12_2026_Agenda_Packet(1).pdf"
+  },
   "424e1cbc9f4c": {
    "body": "Central Heights ISD Board of Trustees",
    "facts": {
@@ -2255,6 +2214,34 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1280?meeting=736974"
+  },
+  "42ec1dfb24fb": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 4,
+      "counted": [
+       "2026-11-03",
+       "2026-11-04",
+       "2026-11-05",
+       "2026-11-06"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Water, wells or wastewater"
+    ],
+    "meeting_date": "2026-11-09",
+    "meeting_date_in_file_name": "2026-11-09",
+    "meeting_read": {
+     "date": "2026-08-24",
+     "note": true
+    },
+    "website_file_date": "2026-11-02T10:45-06:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/Agenda-11-9-2026.pdf"
   },
   "447090d3baaa": {
    "body": "Hudson City Council",
@@ -2464,40 +2451,6 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN052626.pdf"
   },
-  "48de3359afa9": {
-   "body": "Hudson City Council",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_posting_certified": {
-      "count": 2,
-      "counted": [
-       "2026-03-10",
-       "2026-03-11"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_website_file_date": {
-      "count": 2,
-      "counted": [
-       "2026-03-10",
-       "2026-03-11"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date": "2026-03-12",
-    "meeting_read": {
-     "date": "2026-03-12",
-     "time": "15:00"
-    },
-    "posting_certified": {
-     "date": "2026-03-09"
-    },
-    "session": "regular",
-    "website_file_date": "2026-03-09T15:01-05:00"
-   },
-   "url": "https://hudsontx.com/documents/45/20260312_City_of_Hudson_Council_Meeting.pdf"
-  },
   "48de8d48bd6c": {
    "body": "Central Heights ISD Board of Trustees",
    "facts": {
@@ -2553,27 +2506,6 @@
    },
    "url": "https://www.cityoflufkin.com/Government/Agendas/2026/09.21.26 (Special Called) Council Meeting Notice.pdf"
   },
-  "49e80ce7c2db": {
-   "body": "Angelina County Commissioners Court",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_website_file_date": {
-      "count": 3,
-      "counted": [
-       "2026-06-04",
-       "2026-06-05",
-       "2026-06-08"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date_in_file_name": "2026-06-09",
-    "meeting_printed": "2026-06-09T10:00:00-05:00",
-    "session": "regular",
-    "website_file_date": "2026-06-03T12:23-05:00"
-   },
-   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN060926.pdf"
-  },
   "4ba0cfa4752e": {
    "body": "Hudson City Council",
    "facts": {
@@ -2607,6 +2539,33 @@
     "website_file_date": "2026-04-06T16:46-05:00"
    },
    "url": "https://hudsontx.com/documents/45/20260409_CIty_of_Hudson_Council_Meeting.pdf"
+  },
+  "4bfe50ec1289": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2025-10-29",
+       "2025-10-30",
+       "2025-10-31"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Water, wells or wastewater"
+    ],
+    "meeting_date": "2025-11-03",
+    "meeting_date_in_file_name": "2025-11-03",
+    "meeting_read": {
+     "date": "2025-08-04",
+     "note": true
+    },
+    "website_file_date": "2025-10-28T15:18-05:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/Agenda-11-03-2025.pdf"
   },
   "4ebdc3ef0d9f": {
    "body": "Angelina County Commissioners Court",
@@ -2728,32 +2687,29 @@
    },
    "url": "https://www.cityoflufkin.com/Government/Agendas/2026/10.06.2026_Council Meeting Notice.pdf"
   },
-  "5336e2527a7b": {
-   "body": "Pineywoods Groundwater Conservation District",
+  "532fd14ba27c": {
+   "body": "Angelina County Commissioners Court",
    "facts": {
     "business_days_before_meeting": {
      "from_website_file_date": {
-      "count": 6,
+      "count": 3,
       "counted": [
-       "2026-03-02",
-       "2026-03-03",
-       "2026-03-04",
-       "2026-03-05",
-       "2026-03-06",
-       "2026-03-09"
+       "2026-07-09",
+       "2026-07-10",
+       "2026-07-13"
       ],
       "holidays_skipped": {}
      }
     },
-    "meeting_date": "2026-03-10",
-    "meeting_date_in_file_name": "2026-03-10",
-    "meeting_read": {
-     "date": "2026-03-10",
-     "time": "10:00"
-    },
-    "website_file_date": "2026-02-27T10:16-06:00"
+    "flags": [
+     "Data centers or crypto mining"
+    ],
+    "meeting_date_in_file_name": "2026-07-14",
+    "meeting_printed": "2026-07-14T10:00:00-05:00",
+    "session": "regular",
+    "website_file_date": "2026-07-08T10:01-05:00"
    },
-   "url": "https://www.pgcd.org/uploads/media/2026-03-10-GMA-11-Meeting-Agenda.pdf"
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN071426.pdf"
   },
   "5685342c793a": {
    "body": "Nacogdoches County Commissioners Court",
@@ -2798,29 +2754,6 @@
     "website_file_date": "2026-05-11T16:50-05:00"
    },
    "url": "https://hudsontx.com/documents/45/20260514_City_of_Hudson_Council_Meeting.pdf"
-  },
-  "593c8496f3a3": {
-   "body": "Hudson City Council",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_website_file_date": {
-      "count": 2,
-      "counted": [
-       "2026-02-09",
-       "2026-02-10"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date": "2026-02-11",
-    "meeting_read": {
-     "date": "2026-02-11",
-     "time": "17:00"
-    },
-    "session": "regular",
-    "website_file_date": "2026-02-06T15:26-06:00"
-   },
-   "url": "https://hudsontx.com/documents/45/20260211_City_of_Hudson_Council_Meeting_Agenda.pdf"
   },
   "593e606a1fd3": {
    "body": "Lufkin City Council",
@@ -2899,51 +2832,6 @@
     "website_file_date": "2026-07-06T15:24-05:00"
    },
    "url": "https://hudsontx.com/documents/45/COUNCIL_AGENDA_7.9.26.pdf"
-  },
-  "5a576464fa86": {
-   "body": "Lufkin City Council",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_link_timestamp": {
-      "count": 0,
-      "counted": [],
-      "holidays_skipped": {}
-     },
-     "from_posting_certified": {
-      "count": 3,
-      "counted": [
-       "2026-01-14",
-       "2026-01-15",
-       "2026-01-16"
-      ],
-      "holidays_skipped": {
-       "2026-01-19": "Texas state holiday (state offices closed); this body's own closure list not yet"
-      }
-     },
-     "from_website_file_date": {
-      "count": 0,
-      "counted": [],
-      "holidays_skipped": {}
-     }
-    },
-    "link_timestamp": "2026-01-20 13:57:58",
-    "meeting_date": "2026-01-20",
-    "meeting_date_in_file_name": "2026-01-20",
-    "meeting_listed": {
-     "time": "17:00"
-    },
-    "meeting_read": {
-     "date": "2026-01-20",
-     "time": "17:00"
-    },
-    "posting_certified": {
-     "date": "2026-01-13",
-     "time": "17:00"
-    },
-    "session": "regular",
-    "website_file_date": "2026-06-10T17:01-05:00"
-   },
-   "url": "https://www.cityoflufkin.com/gov/Council-Agenda_2026-01-20.pdf"
   },
   "5ac4dd453e9b": {
    "body": "Nacogdoches County Commissioners Court",
@@ -3045,37 +2933,6 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN081326.pdf"
   },
-  "5d7766991819": {
-   "body": "Nacogdoches City Council",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_posting_certified": {
-      "count": 3,
-      "counted": [
-       "2026-11-24",
-       "2026-11-25",
-       "2026-11-30"
-      ],
-      "holidays_skipped": {
-       "2026-11-26": "Texas state holiday (state offices closed); this body's own closure list not yet",
-       "2026-11-27": "Texas state holiday (state offices closed); this body's own closure list not yet"
-      }
-     }
-    },
-    "meeting_date": "2026-12-01",
-    "meeting_listed": {
-     "time": "17:30"
-    },
-    "meeting_read": {
-     "date": "2026-12-01"
-    },
-    "posting_certified": {
-     "date": "2026-11-23"
-    },
-    "session": "regular"
-   },
-   "url": "https://nacogdochestx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1685,plainText=false)"
-  },
   "5f2ca6ad5336": {
    "body": "Nacogdoches City Council",
    "facts": {
@@ -3157,6 +3014,32 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2252?meeting=740952"
+  },
+  "61a531fc51c1": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 2,
+      "counted": [
+       "2026-08-20",
+       "2026-08-21"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Water, wells or wastewater"
+    ],
+    "meeting_date": "2026-08-24",
+    "meeting_date_in_file_name": "2026-08-24",
+    "meeting_read": {
+     "date": "2026-05-11",
+     "note": true
+    },
+    "website_file_date": "2026-08-19T16:01-05:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/Agenda-8-24-26.pdf"
   },
   "624b82ca93fa": {
    "body": "Pineywoods Community Academy Board",
@@ -3317,30 +3200,6 @@
    },
    "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_11242026-59"
   },
-  "67f4e39626ae": {
-   "body": "Pineywoods Groundwater Conservation District",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_website_file_date": {
-      "count": 3,
-      "counted": [
-       "2025-07-30",
-       "2025-07-31",
-       "2025-08-01"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date": "2025-08-04",
-    "meeting_date_in_file_name": "2025-08-04",
-    "meeting_read": {
-     "date": "2025-05-05",
-     "note": true
-    },
-    "website_file_date": "2025-07-29T14:59-05:00"
-   },
-   "url": "https://www.pgcd.org/uploads/media/Agenda-8-04-2025.pdf"
-  },
   "68bcdf805075": {
    "body": "Nacogdoches ISD Board of Trustees",
    "facts": {
@@ -3352,6 +3211,25 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=733836"
+  },
+  "696893a79da0": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Water, wells or wastewater"
+    ],
+    "meeting_date": "2024-11-18",
+    "meeting_date_in_file_name": "2024-11-18",
+    "website_file_date": "2024-11-15T08:02-06:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/Agenda-11-18-2024.pdf"
   },
   "69884c2f9614": {
    "body": "Angelina County Commissioners Court",
@@ -3546,6 +3424,30 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN041426.pdf"
   },
+  "6ed89a950389": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Water, wells or wastewater"
+    ],
+    "meeting_date": "2024-08-05",
+    "meeting_date_in_file_name": "2024-08-05",
+    "meeting_read": {
+     "date": "2024-08-02",
+     "note": true,
+     "time": "17:00"
+    },
+    "website_file_date": "2024-08-02T10:39-05:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/Agenda-8-05-2024a.pdf"
+  },
   "6f97b9440d4f": {
    "body": "Nacogdoches ISD Board of Trustees",
    "facts": {
@@ -3558,38 +3460,46 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=747011"
   },
-  "7052f33f31fa": {
+  "6ff5552a8f0b": {
    "body": "Diboll City Council",
    "facts": {
     "business_days_before_meeting": {
      "from_posting_certified": {
-      "count": 3,
+      "count": 4,
       "counted": [
-       "2026-07-09",
-       "2026-07-10",
-       "2026-07-13"
+       "2026-04-08",
+       "2026-04-09",
+       "2026-04-10",
+       "2026-04-13"
       ],
       "holidays_skipped": {}
      },
      "from_website_file_date": {
       "count": 1,
       "counted": [
-       "2026-07-13"
+       "2026-04-13"
       ],
       "holidays_skipped": {}
      }
     },
-    "meeting_date": "2026-07-14",
+    "flags": [
+     "Water, wells or wastewater",
+     "Zoning or land use",
+     "New debt"
+    ],
+    "meeting_date": "2026-04-14",
+    "meeting_date_in_file_name": "2026-04-14",
     "meeting_read": {
-     "date": "2026-07-14",
-     "time": "10:00"
+     "date": "2026-04-14",
+     "time": "17:15"
     },
     "posting_certified": {
-     "date": "2026-07-08"
+     "date": "2026-04-07"
     },
-    "website_file_date": "2026-07-10T14:36-05:00"
+    "session": "regular",
+    "website_file_date": "2026-04-10T13:02-05:00"
    },
-   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/2026_Budget_Workshop_AGENDA_Packet.pdf"
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/April_14_2026_Agenda_Packet.pdf"
   },
   "70635bbb3a63": {
    "body": "Angelina County Commissioners Court",
@@ -3634,6 +3544,54 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2291?meeting=757010"
   },
+  "714a07bc8f4c": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-01-14",
+       "2026-01-15",
+       "2026-01-16"
+      ],
+      "holidays_skipped": {
+       "2026-01-19": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Power lines or substations"
+    ],
+    "link_timestamp": "2026-01-20 13:57:58",
+    "meeting_date": "2026-01-20",
+    "meeting_date_in_file_name": "2026-01-20",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-01-20",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2026-01-13",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-10T17:01-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/gov/Council-Agenda_2026-01-20.pdf"
+  },
   "71f449a53867": {
    "body": "Hudson City Council",
    "facts": {
@@ -3663,54 +3621,44 @@
    },
    "url": "https://hudsontx.com/documents/45/08-19-2024_SPECIAL_CALLED_MEETING.pdf"
   },
-  "72362a3ab55f": {
-   "body": "Nacogdoches County Commissioners Court",
-   "facts": {
-    "meeting_date": "2026-10-27",
-    "meeting_date_in_file_name": "2026-10-27",
-    "meeting_read": {
-     "date": "2026-10-13",
-     "note": true
-    },
-    "session": "regular"
-   },
-   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_10272026-48"
-  },
-  "729a2afaeec4": {
+  "728df969afc5": {
    "body": "Diboll City Council",
    "facts": {
     "business_days_before_meeting": {
      "from_posting_certified": {
-      "count": 4,
+      "count": 3,
       "counted": [
-       "2026-04-08",
-       "2026-04-09",
-       "2026-04-10",
-       "2026-04-13"
+       "2026-02-05",
+       "2026-02-06",
+       "2026-02-09"
       ],
       "holidays_skipped": {}
      },
      "from_website_file_date": {
       "count": 1,
       "counted": [
-       "2026-04-13"
+       "2026-02-09"
       ],
       "holidays_skipped": {}
      }
     },
-    "meeting_date": "2026-04-14",
-    "meeting_date_in_file_name": "2026-04-14",
+    "flags": [
+     "Water, wells or wastewater",
+     "Public records rules"
+    ],
+    "meeting_date": "2026-02-10",
+    "meeting_date_in_file_name": "2026-02-10",
     "meeting_read": {
-     "date": "2026-04-14",
+     "date": "2026-02-10",
      "time": "17:15"
     },
     "posting_certified": {
-     "date": "2026-04-07"
+     "date": "2026-02-04"
     },
     "session": "regular",
-    "website_file_date": "2026-04-10T13:02-05:00"
+    "website_file_date": "2026-02-06T13:19-06:00"
    },
-   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/April_14_2026_Agenda_Packet.pdf"
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/February_10_2026_Agenda_Packet.pdf"
   },
   "73584a0789f9": {
    "body": "Hudson City Council",
@@ -3858,25 +3806,77 @@
    },
    "url": "https://hudsontx.com/documents/45/06-25-2024_SPECIAL_CALLED_MEETING.pdf"
   },
-  "7aa7681a0640": {
-   "body": "Pineywoods Groundwater Conservation District",
+  "79a64d49a1bf": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-01-29",
+       "2026-01-30",
+       "2026-02-02"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Power lines or substations"
+    ],
+    "link_timestamp": "2026-02-03 16:42:09",
+    "meeting_date": "2026-02-03",
+    "meeting_date_in_file_name": "2026-02-03",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-02-03",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2026-01-28",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-10T17:01-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Agendas/2026/02.03.26_Council Meeting Notice.pdf"
+  },
+  "7aa99f73296b": {
+   "body": "Hudson City Council",
    "facts": {
     "business_days_before_meeting": {
      "from_website_file_date": {
-      "count": 3,
+      "count": 2,
       "counted": [
-       "2025-03-20",
-       "2025-03-21",
-       "2025-03-24"
+       "2026-02-09",
+       "2026-02-10"
       ],
       "holidays_skipped": {}
      }
     },
-    "meeting_date": "2025-03-25",
-    "meeting_date_in_file_name": "2025-03-25",
-    "website_file_date": "2025-03-19T10:40-05:00"
+    "flags": [
+     "Zoning or land use"
+    ],
+    "meeting_date": "2026-02-11",
+    "meeting_read": {
+     "date": "2026-02-11",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-02-06T15:26-06:00"
    },
-   "url": "https://www.pgcd.org/uploads/media/Agenda-3-25-2025.pdf"
+   "url": "https://hudsontx.com/documents/45/20260211_City_of_Hudson_Council_Meeting_Agenda.pdf"
   },
   "7adf69e1100e": {
    "body": "Hudson City Council",
@@ -3981,91 +3981,6 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1672?meeting=726483"
-  },
-  "7cff7b6d4517": {
-   "body": "Lufkin City Council",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_link_timestamp": {
-      "count": 3,
-      "counted": [
-       "2026-06-25",
-       "2026-06-26",
-       "2026-06-29"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_posting_certified": {
-      "count": 3,
-      "counted": [
-       "2026-06-25",
-       "2026-06-26",
-       "2026-06-29"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_website_file_date": {
-      "count": 3,
-      "counted": [
-       "2026-06-25",
-       "2026-06-26",
-       "2026-06-29"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "link_timestamp": "2026-06-24 17:52:14",
-    "meeting_date": "2026-06-30",
-    "meeting_date_in_file_name": "2026-06-30",
-    "meeting_listed": {
-     "time": "08:30"
-    },
-    "meeting_read": {
-     "date": "2026-06-30",
-     "time": "08:30"
-    },
-    "posting_certified": {
-     "date": "2026-06-24",
-     "time": "17:00"
-    },
-    "session": "special",
-    "website_file_date": "2026-06-24T16:52-05:00"
-   },
-   "url": "https://www.cityoflufkin.com/06.30.26_Special Called Council Meeting Notice.pdf"
-  },
-  "7d36741d1936": {
-   "body": "Angelina County Commissioners Court",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_clerk_stamp": {
-      "count": 2,
-      "counted": [
-       "2026-10-08",
-       "2026-10-09"
-      ],
-      "holidays_skipped": {
-       "2026-10-12": "Angelina County closed: Angelina County 2026 Holiday Schedule, approved by Commi"
-      }
-     },
-     "from_website_file_date": {
-      "count": 2,
-      "counted": [
-       "2026-10-08",
-       "2026-10-09"
-      ],
-      "holidays_skipped": {
-       "2026-10-12": "Angelina County closed: Angelina County 2026 Holiday Schedule, approved by Commi"
-      }
-     }
-    },
-    "clerk_stamp": {
-     "date": "2026-10-07"
-    },
-    "meeting_date_in_file_name": "2026-10-13",
-    "session": "regular",
-    "website_file_date": "2026-10-07T10:22-05:00"
-   },
-   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN101326.pdf"
   },
   "7dbc7b9bae03": {
    "body": "Martinsville ISD Board of Trustees",
@@ -4191,6 +4106,29 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1280?meeting=731362"
   },
+  "837f1662e73b": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2025-05-20",
+       "2025-05-21",
+       "2025-05-22"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Water, wells or wastewater"
+    ],
+    "meeting_date": "2025-05-23",
+    "meeting_date_in_file_name": "2025-05-23",
+    "website_file_date": "2025-05-19T16:47-05:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/Agenda-5-23-2025.pdf"
+  },
   "83b9d8c7d7f8": {
    "body": "Nacogdoches ISD Board of Trustees",
    "facts": {
@@ -4234,6 +4172,69 @@
     }
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/3043?meeting=689884"
+  },
+  "85271363aaf8": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 2,
+      "counted": [
+       "2026-11-24",
+       "2026-11-30"
+      ],
+      "holidays_skipped": {
+       "2026-11-25": "City of Lufkin closed: City of Lufkin homepage calendar, 'City Holiday: November",
+       "2026-11-26": "Texas state holiday (state offices closed); this body's own closure list not yet",
+       "2026-11-27": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     },
+     "from_posting_certified": {
+      "count": 2,
+      "counted": [
+       "2026-11-24",
+       "2026-11-30"
+      ],
+      "holidays_skipped": {
+       "2026-11-25": "City of Lufkin closed: City of Lufkin homepage calendar, 'City Holiday: November",
+       "2026-11-26": "Texas state holiday (state offices closed); this body's own closure list not yet",
+       "2026-11-27": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     },
+     "from_website_file_date": {
+      "count": 2,
+      "counted": [
+       "2026-11-24",
+       "2026-11-30"
+      ],
+      "holidays_skipped": {
+       "2026-11-25": "City of Lufkin closed: City of Lufkin homepage calendar, 'City Holiday: November",
+       "2026-11-26": "Texas state holiday (state offices closed); this body's own closure list not yet",
+       "2026-11-27": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     }
+    },
+    "flags": [
+     "Public records rules"
+    ],
+    "link_timestamp": "2026-11-23 19:24:39",
+    "meeting_date": "2026-12-01",
+    "meeting_date_in_file_name": "2026-12-01",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2026-12-01",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2026-11-23",
+     "time": "18:30"
+    },
+    "session": "regular",
+    "website_file_date": "2026-11-23T18:24-06:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Agendas/2026/Agenda 12.01.2026.pdf"
   },
   "85f3d46dd2c0": {
    "body": "Huntington ISD Board of Trustees",
@@ -4328,82 +4329,7 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=742043"
   },
-  "8a2895bf5353": {
-   "body": "Pineywoods Groundwater Conservation District",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_website_file_date": {
-      "count": 2,
-      "counted": [
-       "2026-08-20",
-       "2026-08-21"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date": "2026-08-24",
-    "meeting_date_in_file_name": "2026-08-24",
-    "meeting_read": {
-     "date": "2026-05-11",
-     "note": true
-    },
-    "website_file_date": "2026-08-19T16:01-05:00"
-   },
-   "url": "https://www.pgcd.org/uploads/media/Agenda-8-24-26.pdf"
-  },
-  "8ab90cc1fcad": {
-   "body": "Pineywoods Community Academy Board",
-   "facts": {
-    "meeting_date": "2026-10-26",
-    "meeting_read": {
-     "date": "2026-10-26",
-     "time": "18:00"
-    },
-    "session": "regular"
-   },
-   "url": "https://meetings.boardbook.org/Public/Agenda/3043?meeting=751993"
-  },
-  "8bcd78a7025e": {
-   "body": "Pineywoods Groundwater Conservation District",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_website_file_date": {
-      "count": 7,
-      "counted": [
-       "2024-05-17",
-       "2024-05-20",
-       "2024-05-21",
-       "2024-05-22",
-       "2024-05-23",
-       "2024-05-24",
-       "2024-05-27"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date": "2024-05-28",
-    "meeting_date_in_file_name": "2024-05-28",
-    "meeting_read": {
-     "date": "2024-05-20",
-     "note": true,
-     "time": "17:00"
-    },
-    "website_file_date": "2024-05-16T11:21-05:00"
-   },
-   "url": "https://www.pgcd.org/uploads/media/Agenda-5-28-2024.pdf"
-  },
-  "8bcedfc517b7": {
-   "body": "Diboll ISD Board of Trustees",
-   "facts": {
-    "meeting_date": "2026-09-28",
-    "meeting_read": {
-     "date": "2026-09-28",
-     "time": "17:30"
-    }
-   },
-   "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=766635"
-  },
-  "8c635419efbb": {
+  "8a6ee8645788": {
    "body": "Diboll City Council",
    "facts": {
     "business_days_before_meeting": {
@@ -4424,6 +4350,10 @@
       "holidays_skipped": {}
      }
     },
+    "flags": [
+     "Water, wells or wastewater",
+     "Zoning or land use"
+    ],
     "meeting_date": "2026-06-09",
     "meeting_date_in_file_name": "2026-06-09",
     "meeting_read": {
@@ -4437,6 +4367,29 @@
     "website_file_date": "2026-06-05T14:19-05:00"
    },
    "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/June_9_2026_Agenda_Packet.pdf"
+  },
+  "8ab90cc1fcad": {
+   "body": "Pineywoods Community Academy Board",
+   "facts": {
+    "meeting_date": "2026-10-26",
+    "meeting_read": {
+     "date": "2026-10-26",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/3043?meeting=751993"
+  },
+  "8bcedfc517b7": {
+   "body": "Diboll ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-09-28",
+    "meeting_read": {
+     "date": "2026-09-28",
+     "time": "17:30"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=766635"
   },
   "8d6c87fb8e1a": {
    "body": "Hudson City Council",
@@ -4756,6 +4709,33 @@
    },
    "url": "https://hudsontx.com/documents/45/20251009_City_of_Hudson_Regular_Council_Meeting.pdf"
   },
+  "95fe4a55e31a": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-11-13",
+       "2026-11-16",
+       "2026-11-17"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Water, wells or wastewater"
+    ],
+    "meeting_date": "2026-11-18",
+    "meeting_date_in_file_name": "2026-11-18",
+    "meeting_read": {
+     "date": "2026-11-18",
+     "time": "10:00"
+    },
+    "website_file_date": "2026-11-12T16:10-06:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/2026-11-18-Agenda.pdf"
+  },
   "966d6c9304ba": {
    "body": "Hudson City Council",
    "facts": {
@@ -4791,41 +4771,59 @@
    },
    "url": "https://hudsontx.com/documents/45/20241710_City_of_Hudson_Regular_Council_Meeting.pdf"
   },
-  "971d111bf55a": {
-   "body": "Diboll City Council",
+  "99423b718209": {
+   "body": "Lufkin City Council",
    "facts": {
     "business_days_before_meeting": {
-     "from_posting_certified": {
-      "count": 2,
+     "from_link_timestamp": {
+      "count": 3,
       "counted": [
-       "2026-09-03",
-       "2026-09-04"
+       "2026-10-15",
+       "2026-10-16",
+       "2026-10-19"
       ],
-      "holidays_skipped": {
-       "2026-09-07": "Texas state holiday (state offices closed); this body's own closure list not yet"
-      }
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-10-15",
+       "2026-10-16",
+       "2026-10-19"
+      ],
+      "holidays_skipped": {}
      },
      "from_website_file_date": {
-      "count": 0,
-      "counted": [],
-      "holidays_skipped": {
-       "2026-09-07": "Texas state holiday (state offices closed); this body's own closure list not yet"
-      }
+      "count": 3,
+      "counted": [
+       "2026-10-15",
+       "2026-10-16",
+       "2026-10-19"
+      ],
+      "holidays_skipped": {}
      }
     },
-    "meeting_date": "2026-09-08",
-    "meeting_date_in_file_name": "2026-09-08",
+    "flags": [
+     "Water, wells or wastewater"
+    ],
+    "link_timestamp": "2026-10-14 18:06:18",
+    "meeting_date": "2026-10-20",
+    "meeting_date_in_file_name": "2026-10-20",
+    "meeting_listed": {
+     "time": "17:00"
+    },
     "meeting_read": {
-     "date": "2026-09-08",
-     "time": "17:15"
+     "date": "2026-10-20",
+     "time": "17:00"
     },
     "posting_certified": {
-     "date": "2026-09-02"
+     "date": "2026-10-14",
+     "time": "17:00"
     },
     "session": "regular",
-    "website_file_date": "2026-09-04T16:13-05:00"
+    "website_file_date": "2026-10-14T17:06-05:00"
    },
-   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/SEPTEMBER_08_2026_AGENDA_PACKET.pdf"
+   "url": "https://www.cityoflufkin.com/Government/Agendas/2026/10.20.2026_Council Meeting Notice.pdf"
   },
   "99425539ab0d": {
    "body": "Lufkin City Council",
@@ -4907,29 +4905,49 @@
    },
    "url": "https://hudsontx.com/documents/45/20260529_SPECIAL_CALLED_MEETING.pdf"
   },
-  "9b4a7cf313a5": {
+  "9ae1bd6e3704": {
+   "body": "Cushing ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-11-09",
+    "meeting_read": {
+     "date": "2026-11-09",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/3932?meeting=775111"
+  },
+  "9c398a16b399": {
    "body": "Pineywoods Groundwater Conservation District",
    "facts": {
     "business_days_before_meeting": {
      "from_website_file_date": {
-      "count": 3,
+      "count": 8,
       "counted": [
-       "2026-11-13",
-       "2026-11-16",
-       "2026-11-17"
+       "2026-04-16",
+       "2026-04-17",
+       "2026-04-20",
+       "2026-04-21",
+       "2026-04-22",
+       "2026-04-23",
+       "2026-04-24",
+       "2026-04-27"
       ],
       "holidays_skipped": {}
      }
     },
-    "meeting_date": "2026-11-18",
-    "meeting_date_in_file_name": "2026-11-18",
+    "flags": [
+     "Water, wells or wastewater"
+    ],
+    "meeting_date": "2026-04-28",
+    "meeting_date_in_file_name": "2026-04-28",
     "meeting_read": {
-     "date": "2026-11-18",
+     "date": "2026-04-28",
      "time": "10:00"
     },
-    "website_file_date": "2026-11-12T16:10-06:00"
+    "website_file_date": "2026-04-15T08:09-05:00"
    },
-   "url": "https://www.pgcd.org/uploads/media/2026-11-18-Agenda.pdf"
+   "url": "https://www.pgcd.org/uploads/media/2026-04-28-GMA-11-Agenda.pdf"
   },
   "9caff84da92a": {
    "body": "Pineywoods Community Academy Board",
@@ -4988,40 +5006,17 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1672?meeting=765447"
   },
-  "9e4f0894be91": {
-   "body": "Diboll City Council",
+  "9fdae57146c3": {
+   "body": "Cushing ISD Board of Trustees",
    "facts": {
-    "business_days_before_meeting": {
-     "from_posting_certified": {
-      "count": 3,
-      "counted": [
-       "2026-10-08",
-       "2026-10-09",
-       "2026-10-12"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_website_file_date": {
-      "count": 1,
-      "counted": [
-       "2026-10-12"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date": "2026-10-13",
-    "meeting_date_in_file_name": "2026-10-13",
+    "meeting_date": "2026-10-20",
     "meeting_read": {
-     "date": "2026-10-13",
-     "time": "17:15"
+     "date": "2026-10-20",
+     "time": "18:30"
     },
-    "posting_certified": {
-     "date": "2026-10-07"
-    },
-    "session": "regular",
-    "website_file_date": "2026-10-09T14:41-05:00"
+    "session": "special"
    },
-   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/OCTOBER_13_2026_AGENDA_PACKET.pdf"
+   "url": "https://meetings.boardbook.org/Public/Agenda/3932?meeting=767453"
   },
   "9fe2706a38bb": {
    "body": "Angelina County Commissioners Court",
@@ -5056,29 +5051,32 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN102726.pdf"
   },
-  "a16caaae08b3": {
+  "a14af329b669": {
    "body": "Pineywoods Groundwater Conservation District",
    "facts": {
     "business_days_before_meeting": {
      "from_website_file_date": {
       "count": 3,
       "counted": [
-       "2025-11-24",
-       "2025-11-25",
-       "2025-11-26"
+       "2025-07-30",
+       "2025-07-31",
+       "2025-08-01"
       ],
-      "holidays_skipped": {
-       "2025-11-27": "Texas state holiday (state offices closed); this body's own closure list not yet",
-       "2025-11-28": "Texas state holiday (state offices closed); this body's own closure list not yet"
-      }
+      "holidays_skipped": {}
      }
     },
-    "meeting_date": "2025-12-01",
-    "meeting_date_in_file_name": "2025-12-01",
-    "session": "special",
-    "website_file_date": "2025-11-21T15:33-06:00"
+    "flags": [
+     "Water, wells or wastewater"
+    ],
+    "meeting_date": "2025-08-04",
+    "meeting_date_in_file_name": "2025-08-04",
+    "meeting_read": {
+     "date": "2025-05-05",
+     "note": true
+    },
+    "website_file_date": "2025-07-29T14:59-05:00"
    },
-   "url": "https://www.pgcd.org/uploads/media/Agenda-12-01-2025.pdf"
+   "url": "https://www.pgcd.org/uploads/media/Agenda-8-04-2025.pdf"
   },
   "a18a4d4e6851": {
    "body": "Central Heights ISD Board of Trustees",
@@ -5212,51 +5210,35 @@
    },
    "url": "https://www.angelina.edu/wp-content/uploads/2026/04/2026-04-30-Agenda-Special-Mtg.pdf"
   },
-  "a40392755d2a": {
+  "a44d3db4be0b": {
    "body": "Pineywoods Groundwater Conservation District",
    "facts": {
     "business_days_before_meeting": {
      "from_website_file_date": {
-      "count": 0,
-      "counted": [],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date": "2024-11-18",
-    "meeting_date_in_file_name": "2024-11-18",
-    "website_file_date": "2024-11-15T08:02-06:00"
-   },
-   "url": "https://www.pgcd.org/uploads/media/Agenda-11-18-2024.pdf"
-  },
-  "a45f7cf5ef03": {
-   "body": "Pineywoods Groundwater Conservation District",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_website_file_date": {
-      "count": 8,
+      "count": 5,
       "counted": [
-       "2025-01-29",
-       "2025-01-30",
-       "2025-01-31",
-       "2025-02-03",
-       "2025-02-04",
-       "2025-02-05",
-       "2025-02-06",
-       "2025-02-07"
+       "2024-07-29",
+       "2024-07-30",
+       "2024-07-31",
+       "2024-08-01",
+       "2024-08-02"
       ],
       "holidays_skipped": {}
      }
     },
-    "meeting_date": "2025-02-10",
-    "meeting_date_in_file_name": "2025-02-10",
+    "flags": [
+     "Water, wells or wastewater"
+    ],
+    "meeting_date": "2024-08-05",
+    "meeting_date_in_file_name": "2024-08-05",
     "meeting_read": {
-     "date": "2024-02-07",
+     "date": "2024-08-02",
      "note": true,
      "time": "17:00"
     },
-    "website_file_date": "2025-01-28T14:03-06:00"
+    "website_file_date": "2024-07-26T09:15-05:00"
    },
-   "url": "https://www.pgcd.org/uploads/media/Agenda-2-10-2025.pdf"
+   "url": "https://www.pgcd.org/uploads/media/Agenda-8-05-2024.pdf"
   },
   "a4e6e22ea210": {
    "body": "Angelina County Commissioners Court",
@@ -5348,41 +5330,6 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN083126.pdf"
   },
-  "a8a4b707ec11": {
-   "body": "Diboll City Council",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_posting_certified": {
-      "count": 3,
-      "counted": [
-       "2026-01-08",
-       "2026-01-09",
-       "2026-01-12"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_website_file_date": {
-      "count": 1,
-      "counted": [
-       "2026-01-12"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date": "2026-01-13",
-    "meeting_date_in_file_name": "2026-01-13",
-    "meeting_read": {
-     "date": "2026-01-13",
-     "time": "17:15"
-    },
-    "posting_certified": {
-     "date": "2026-01-07"
-    },
-    "session": "regular",
-    "website_file_date": "2026-01-09T14:23-06:00"
-   },
-   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/January_13_2026_Agenda_Packet.pdf"
-  },
   "a976c1665e67": {
    "body": "Hudson City Council",
    "facts": {
@@ -5417,32 +5364,77 @@
    },
    "url": "https://hudsontx.com/documents/45/05_._20251302_City_of_Hudson_Regular_Council_Meeting.pdf"
   },
-  "aa0c8baac57b": {
+  "a9a4c5a1105c": {
    "body": "Pineywoods Groundwater Conservation District",
    "facts": {
     "business_days_before_meeting": {
      "from_website_file_date": {
-      "count": 5,
+      "count": 6,
       "counted": [
-       "2024-07-29",
-       "2024-07-30",
-       "2024-07-31",
-       "2024-08-01",
-       "2024-08-02"
+       "2025-04-25",
+       "2025-04-28",
+       "2025-04-29",
+       "2025-04-30",
+       "2025-05-01",
+       "2025-05-02"
       ],
       "holidays_skipped": {}
      }
     },
-    "meeting_date": "2024-08-05",
-    "meeting_date_in_file_name": "2024-08-05",
+    "flags": [
+     "Water, wells or wastewater"
+    ],
+    "meeting_date": "2025-05-05",
+    "meeting_date_in_file_name": "2025-05-05",
     "meeting_read": {
-     "date": "2024-08-02",
+     "date": "2025-05-02",
      "note": true,
      "time": "17:00"
     },
-    "website_file_date": "2024-07-26T09:15-05:00"
+    "website_file_date": "2025-04-24T10:30-05:00"
    },
-   "url": "https://www.pgcd.org/uploads/media/Agenda-8-05-2024.pdf"
+   "url": "https://www.pgcd.org/uploads/media/Agenda-5-5-2025.pdf"
+  },
+  "aa5b6f858e67": {
+   "body": "Diboll City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-11-05",
+       "2026-11-06",
+       "2026-11-09"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 1,
+      "counted": [
+       "2026-11-09"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Water, wells or wastewater",
+     "Public records rules",
+     "Zoning or land use",
+     "New debt"
+    ],
+    "meeting_date": "2026-11-10",
+    "meeting_date_in_file_name": "2026-11-10",
+    "meeting_read": {
+     "date": "2026-11-10",
+     "time": "17:15"
+    },
+    "posting_certified": {
+     "date": "2026-11-04"
+    },
+    "session": "regular",
+    "website_file_date": "2026-11-06T14:18-06:00"
+   },
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/NOVEMBER_10_2026_AGENDA_PACKET.pdf"
   },
   "aa5f3b64a073": {
    "body": "Lufkin City Council",
@@ -5515,6 +5507,46 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2252?meeting=749004"
   },
+  "aa6fa67091fd": {
+   "body": "Diboll City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-10-08",
+       "2026-10-09",
+       "2026-10-12"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 1,
+      "counted": [
+       "2026-10-12"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Water, wells or wastewater",
+     "Zoning or land use",
+     "New debt"
+    ],
+    "meeting_date": "2026-10-13",
+    "meeting_date_in_file_name": "2026-10-13",
+    "meeting_read": {
+     "date": "2026-10-13",
+     "time": "17:15"
+    },
+    "posting_certified": {
+     "date": "2026-10-07"
+    },
+    "session": "regular",
+    "website_file_date": "2026-10-09T14:41-05:00"
+   },
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/OCTOBER_13_2026_AGENDA_PACKET.pdf"
+  },
   "ab2af7cf52b0": {
    "body": "Douglass ISD Board of Trustees",
    "facts": {
@@ -5538,6 +5570,45 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1672?meeting=738912"
+  },
+  "ad2ac323b7cb": {
+   "body": "Diboll City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-01-08",
+       "2026-01-09",
+       "2026-01-12"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 1,
+      "counted": [
+       "2026-01-12"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Water, wells or wastewater",
+     "Zoning or land use"
+    ],
+    "meeting_date": "2026-01-13",
+    "meeting_date_in_file_name": "2026-01-13",
+    "meeting_read": {
+     "date": "2026-01-13",
+     "time": "17:15"
+    },
+    "posting_certified": {
+     "date": "2026-01-07"
+    },
+    "session": "regular",
+    "website_file_date": "2026-01-09T14:23-06:00"
+   },
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/January_13_2026_Agenda_Packet.pdf"
   },
   "ad2b84264be1": {
    "body": "Diboll ISD Board of Trustees",
@@ -5640,6 +5711,22 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1517?meeting=716318"
+  },
+  "afb6fa8558ab": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "flags": [
+     "Water, wells or wastewater"
+    ],
+    "meeting_date": "2026-10-27",
+    "meeting_date_in_file_name": "2026-10-27",
+    "meeting_read": {
+     "date": "2026-10-13",
+     "note": true
+    },
+    "session": "regular"
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_10272026-48"
   },
   "b0e94031948f": {
    "body": "Hudson City Council",
@@ -5793,47 +5880,46 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1517?meeting=741575"
   },
-  "b401e1c9e275": {
-   "body": "Lufkin City Council",
+  "b3a065bb97c4": {
+   "body": "Diboll City Council",
    "facts": {
     "business_days_before_meeting": {
-     "from_link_timestamp": {
-      "count": 0,
-      "counted": [],
-      "holidays_skipped": {}
-     },
      "from_posting_certified": {
       "count": 3,
       "counted": [
-       "2025-12-11",
-       "2025-12-12",
-       "2025-12-15"
+       "2026-08-06",
+       "2026-08-07",
+       "2026-08-10"
       ],
       "holidays_skipped": {}
      },
      "from_website_file_date": {
-      "count": 0,
-      "counted": [],
+      "count": 1,
+      "counted": [
+       "2026-08-10"
+      ],
       "holidays_skipped": {}
      }
     },
-    "link_timestamp": "2025-12-15 10:44:51",
-    "meeting_date": "2025-12-16",
-    "meeting_listed": {
-     "time": "17:00"
-    },
+    "flags": [
+     "Tax abatement",
+     "Water, wells or wastewater",
+     "Zoning or land use",
+     "New debt"
+    ],
+    "meeting_date": "2026-08-11",
+    "meeting_date_in_file_name": "2026-08-11",
     "meeting_read": {
-     "date": "2025-12-16",
-     "time": "17:00"
+     "date": "2026-08-11",
+     "time": "17:15"
     },
     "posting_certified": {
-     "date": "2025-12-10",
-     "time": "17:00"
+     "date": "2026-08-05"
     },
     "session": "regular",
-    "website_file_date": "2026-06-10T17:01-05:00"
+    "website_file_date": "2026-08-07T15:00-05:00"
    },
-   "url": "https://www.cityoflufkin.com/Government/Agendas/Notice of Council Meeting 121625.pdf"
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/AUGUST_11_2026_AGENDA_PACKET.pdf"
   },
   "b554403495eb": {
    "body": "Martinsville ISD Board of Trustees",
@@ -5933,71 +6019,6 @@
    },
    "url": "https://hudsontx.com/documents/45/20250617_CITY_OF_HUDSON_SPECIAL_CALLED_MEETING_AGENDA.pdf"
   },
-  "b8c11aba6b98": {
-   "body": "Lufkin City Council",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_link_timestamp": {
-      "count": 0,
-      "counted": [],
-      "holidays_skipped": {}
-     },
-     "from_posting_certified": {
-      "count": 3,
-      "counted": [
-       "2026-01-29",
-       "2026-01-30",
-       "2026-02-02"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_website_file_date": {
-      "count": 0,
-      "counted": [],
-      "holidays_skipped": {}
-     }
-    },
-    "link_timestamp": "2026-02-03 16:42:09",
-    "meeting_date": "2026-02-03",
-    "meeting_date_in_file_name": "2026-02-03",
-    "meeting_listed": {
-     "time": "17:00"
-    },
-    "meeting_read": {
-     "date": "2026-02-03",
-     "time": "17:00"
-    },
-    "posting_certified": {
-     "date": "2026-01-28",
-     "time": "17:00"
-    },
-    "session": "regular",
-    "website_file_date": "2026-06-10T17:01-05:00"
-   },
-   "url": "https://www.cityoflufkin.com/Government/Agendas/2026/02.03.26_Council Meeting Notice.pdf"
-  },
-  "b8e06faea4a1": {
-   "body": "Diboll City Council",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_website_file_date": {
-      "count": 0,
-      "counted": [],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date": "2006-09-19",
-    "meeting_date_in_file_name": "2006-09-19",
-    "meeting_read": {
-     "date": "2026-05-19",
-     "note": true,
-     "time": "17:15"
-    },
-    "session": "special",
-    "website_file_date": "2026-05-15T10:08-05:00"
-   },
-   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/Agenda_Packet_09-19-2006__SPECIAL_CALLED_MEETING.pdf"
-  },
   "b92ab9b8ce1f": {
    "body": "Pineywoods Community Academy Board",
    "facts": {
@@ -6044,48 +6065,40 @@
    },
    "url": "https://hudsontx.com/documents/45/20250710_City_of_Hudson_Regular_Council_Meeting__2_.pdf"
   },
-  "b9ca50a660ea": {
-   "body": "Lufkin City Council",
+  "ba97095ecd57": {
+   "body": "City of Nacogdoches Development Corporation (Type B)",
    "facts": {
     "business_days_before_meeting": {
-     "from_link_timestamp": {
-      "count": 0,
-      "counted": [],
-      "holidays_skipped": {}
-     },
      "from_posting_certified": {
       "count": 3,
       "counted": [
-       "2026-10-29",
-       "2026-10-30",
-       "2026-11-02"
+       "2026-11-30",
+       "2026-12-01",
+       "2026-12-02"
       ],
-      "holidays_skipped": {}
-     },
-     "from_website_file_date": {
-      "count": 0,
-      "counted": [],
-      "holidays_skipped": {}
+      "holidays_skipped": {
+       "2026-11-26": "Texas state holiday (state offices closed); this body's own closure list not yet",
+       "2026-11-27": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
      }
     },
-    "link_timestamp": "2026-11-03 14:55:24",
-    "meeting_date": "2026-11-03",
-    "meeting_date_in_file_name": "2026-11-03",
+    "flags": [
+     "Ch. 380/381 deal"
+    ],
+    "meeting_date": "2026-12-03",
     "meeting_listed": {
      "time": "17:00"
     },
     "meeting_read": {
-     "date": "2026-11-03",
-     "time": "17:00"
+     "date": "2026-12-03"
     },
     "posting_certified": {
-     "date": "2026-10-28",
+     "date": "2026-11-25",
      "time": "17:00"
     },
-    "session": "regular",
-    "website_file_date": "2026-11-03T13:57-06:00"
+    "session": "regular"
    },
-   "url": "https://www.cityoflufkin.com/Government/Agendas/11.03.2026_Council Meeting Notice.pdf"
+   "url": "https://nacogdochestx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1688,plainText=false)"
   },
   "ba9c6d1b7c09": {
    "body": "Diboll ISD Board of Trustees",
@@ -6129,6 +6142,104 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1280?meeting=714798"
+  },
+  "bb570ee811bd": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 2,
+      "counted": [
+       "2026-10-08",
+       "2026-10-09"
+      ],
+      "holidays_skipped": {
+       "2026-10-12": "Angelina County closed: Angelina County 2026 Holiday Schedule, approved by Commi"
+      }
+     },
+     "from_website_file_date": {
+      "count": 2,
+      "counted": [
+       "2026-10-08",
+       "2026-10-09"
+      ],
+      "holidays_skipped": {
+       "2026-10-12": "Angelina County closed: Angelina County 2026 Holiday Schedule, approved by Commi"
+      }
+     }
+    },
+    "clerk_stamp": {
+     "date": "2026-10-07"
+    },
+    "flags": [
+     "Data centers or crypto mining"
+    ],
+    "meeting_date_in_file_name": "2026-10-13",
+    "session": "regular",
+    "website_file_date": "2026-10-07T10:22-05:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN101326.pdf"
+  },
+  "bbb4e4a68dc2": {
+   "body": "Diboll City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-03-05",
+       "2026-03-06",
+       "2026-03-09"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Water, wells or wastewater",
+     "Zoning or land use"
+    ],
+    "meeting_date": "2026-03-10",
+    "meeting_date_in_file_name": "2026-03-10",
+    "meeting_read": {
+     "date": "2026-03-10",
+     "time": "17:15"
+    },
+    "posting_certified": {
+     "date": "2026-03-04"
+    },
+    "session": "regular",
+    "website_file_date": "2026-03-12T16:08-05:00"
+   },
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/March_10_2026_Agenda_Packet(1).pdf"
+  },
+  "bbdb38f5fe59": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-08-20",
+       "2026-08-21",
+       "2026-08-24"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Tax abatement"
+    ],
+    "meeting_date_in_file_name": "2026-08-25",
+    "meeting_printed": "2026-08-25T10:00:00-05:00",
+    "session": "regular",
+    "website_file_date": "2026-08-19T15:02-05:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN082526.pdf"
   },
   "bca9c49e1fce": {
    "body": "Pineywoods Community Academy Board",
@@ -6176,26 +6287,6 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=723965"
-  },
-  "bdf2aba30ee3": {
-   "body": "Pineywoods Groundwater Conservation District",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_website_file_date": {
-      "count": 3,
-      "counted": [
-       "2025-05-20",
-       "2025-05-21",
-       "2025-05-22"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date": "2025-05-23",
-    "meeting_date_in_file_name": "2025-05-23",
-    "website_file_date": "2025-05-19T16:47-05:00"
-   },
-   "url": "https://www.pgcd.org/uploads/media/Agenda-5-23-2025.pdf"
   },
   "be98790224e8": {
    "body": "Lufkin City Council",
@@ -6276,61 +6367,30 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=745854"
   },
-  "bfc4c8f2dd85": {
+  "c05db4a098eb": {
    "body": "Diboll City Council",
    "facts": {
     "business_days_before_meeting": {
-     "from_posting_certified": {
-      "count": 3,
-      "counted": [
-       "2026-07-09",
-       "2026-07-10",
-       "2026-07-13"
-      ],
-      "holidays_skipped": {}
-     },
      "from_website_file_date": {
-      "count": 1,
-      "counted": [
-       "2026-07-13"
-      ],
+      "count": 0,
+      "counted": [],
       "holidays_skipped": {}
      }
     },
-    "meeting_date": "2026-07-14",
-    "meeting_date_in_file_name": "2026-07-14",
+    "flags": [
+     "Zoning or land use"
+    ],
+    "meeting_date": "2006-09-19",
+    "meeting_date_in_file_name": "2006-09-19",
     "meeting_read": {
-     "date": "2026-07-14",
+     "date": "2026-05-19",
+     "note": true,
      "time": "17:15"
     },
-    "posting_certified": {
-     "date": "2026-07-08"
-    },
-    "session": "regular",
-    "website_file_date": "2026-07-10T15:56-05:00"
+    "session": "special",
+    "website_file_date": "2026-05-15T10:08-05:00"
    },
-   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/July_14_2026_Agenda_Packet.pdf"
-  },
-  "c0223a0760b5": {
-   "body": "Angelina County Commissioners Court",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_website_file_date": {
-      "count": 3,
-      "counted": [
-       "2026-08-20",
-       "2026-08-21",
-       "2026-08-24"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date_in_file_name": "2026-08-25",
-    "meeting_printed": "2026-08-25T10:00:00-05:00",
-    "session": "regular",
-    "website_file_date": "2026-08-19T15:02-05:00"
-   },
-   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN082526.pdf"
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/Agenda_Packet_09-19-2006__SPECIAL_CALLED_MEETING.pdf"
   },
   "c085573fdaec": {
    "body": "Martinsville ISD Board of Trustees",
@@ -6343,6 +6403,17 @@
     "session": "special"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1280?meeting=761934"
+  },
+  "c101ffaaa818": {
+   "body": "Cushing ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-10-20",
+    "meeting_read": {
+     "date": "2026-10-20",
+     "time": "18:00"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/3932?meeting=767452"
   },
   "c1e0ecd5de16": {
    "body": "Huntington ISD Board of Trustees",
@@ -6392,6 +6463,40 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/3043?meeting=689883"
   },
+  "c73b79853874": {
+   "body": "Nacogdoches City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-11-24",
+       "2026-11-25",
+       "2026-11-30"
+      ],
+      "holidays_skipped": {
+       "2026-11-26": "Texas state holiday (state offices closed); this body's own closure list not yet",
+       "2026-11-27": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     }
+    },
+    "flags": [
+     "Ch. 380/381 deal"
+    ],
+    "meeting_date": "2026-12-01",
+    "meeting_listed": {
+     "time": "17:30"
+    },
+    "meeting_read": {
+     "date": "2026-12-01"
+    },
+    "posting_certified": {
+     "date": "2026-11-23"
+    },
+    "session": "regular"
+   },
+   "url": "https://nacogdochestx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1685,plainText=false)"
+  },
   "c82b4eec2b95": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -6422,6 +6527,38 @@
     "website_file_date": "2026-01-22T10:03-06:00"
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN012726.pdf"
+  },
+  "ca4b4f80e9be": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 7,
+      "counted": [
+       "2026-09-28",
+       "2026-09-29",
+       "2026-09-30",
+       "2026-10-01",
+       "2026-10-02",
+       "2026-10-05",
+       "2026-10-06"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Water, wells or wastewater"
+    ],
+    "meeting_date": "2026-10-07",
+    "meeting_date_in_file_name": "2026-10-07",
+    "meeting_read": {
+     "date": "2026-09-21",
+     "note": true,
+     "time": "10:00"
+    },
+    "website_file_date": "2026-09-25T10:53-05:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/GMA-11-2026-October-7-Agenda.pdf"
   },
   "cb33f2c51518": {
    "body": "Angelina College Board of Trustees",
@@ -6499,6 +6636,33 @@
     "website_file_date": "2024-04-19T08:21-05:00"
    },
    "url": "https://hudsontx.com/documents/45/04-18-2024_SPECIAL_CALLED_MEETING.pdf"
+  },
+  "ceb45800eb5c": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-05-06",
+       "2026-05-07",
+       "2026-05-08"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Water, wells or wastewater"
+    ],
+    "meeting_date": "2026-05-11",
+    "meeting_date_in_file_name": "2026-05-11",
+    "meeting_read": {
+     "date": "2026-03-23",
+     "note": true
+    },
+    "website_file_date": "2026-05-05T16:19-05:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/Agenda-5-11-26.pdf"
   },
   "d019a2791f92": {
    "body": "Douglass ISD Board of Trustees",
@@ -6582,6 +6746,43 @@
    },
    "url": "https://hudsontx.com/documents/45/8-25-2026_City_of_Hudson_Special_Called_Meeting.pdf"
   },
+  "d1afe7864fb6": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 3,
+      "counted": [
+       "2026-11-05",
+       "2026-11-06",
+       "2026-11-09"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-11-05",
+       "2026-11-06",
+       "2026-11-09"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "clerk_stamp": {
+     "date": "2026-11-04"
+    },
+    "flags": [
+     "Tax abatement",
+     "Ch. 380/381 deal"
+    ],
+    "meeting_date_in_file_name": "2026-11-10",
+    "meeting_printed": "2026-11-10T10:00:00-06:00",
+    "session": "regular",
+    "website_file_date": "2026-11-04T13:39-06:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN111026.pdf"
+  },
   "d1ef9ffeeece": {
    "body": "Central ISD Board of Trustees (Pollok)",
    "facts": {
@@ -6594,39 +6795,6 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2291?meeting=717418"
   },
-  "d2154a11ace8": {
-   "body": "Diboll City Council",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_posting_certified": {
-      "count": 3,
-      "counted": [
-       "2026-05-07",
-       "2026-05-08",
-       "2026-05-11"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_website_file_date": {
-      "count": 0,
-      "counted": [],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date": "2026-05-12",
-    "meeting_date_in_file_name": "2026-05-12",
-    "meeting_read": {
-     "date": "2026-05-12",
-     "time": "17:15"
-    },
-    "posting_certified": {
-     "date": "2026-05-06"
-    },
-    "session": "regular",
-    "website_file_date": "2026-05-12T09:13-05:00"
-   },
-   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/May_12_2026_Agenda_Packet(1).pdf"
-  },
   "d261a09f0858": {
    "body": "Martinsville ISD Board of Trustees",
    "facts": {
@@ -6638,6 +6806,33 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1280?meeting=726703"
+  },
+  "d2a5b802b577": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2025-11-24",
+       "2025-11-25",
+       "2025-11-26"
+      ],
+      "holidays_skipped": {
+       "2025-11-27": "Texas state holiday (state offices closed); this body's own closure list not yet",
+       "2025-11-28": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     }
+    },
+    "flags": [
+     "Water, wells or wastewater"
+    ],
+    "meeting_date": "2025-12-01",
+    "meeting_date_in_file_name": "2025-12-01",
+    "session": "special",
+    "website_file_date": "2025-11-21T15:33-06:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/Agenda-12-01-2025.pdf"
   },
   "d486a3c510e9": {
    "body": "Central ISD Board of Trustees (Pollok)",
@@ -6696,29 +6891,49 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN062926.pdf"
   },
-  "d763fd8100dc": {
+  "d62403870e5d": {
+   "body": "Cushing ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-11-12",
+    "meeting_read": {
+     "date": "2026-11-12",
+     "time": "07:30"
+    },
+    "session": "special"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/3932?meeting=777017"
+  },
+  "d77ddb10fa52": {
    "body": "Pineywoods Groundwater Conservation District",
    "facts": {
     "business_days_before_meeting": {
      "from_website_file_date": {
-      "count": 3,
+      "count": 7,
       "counted": [
-       "2025-10-29",
-       "2025-10-30",
-       "2025-10-31"
+       "2024-05-17",
+       "2024-05-20",
+       "2024-05-21",
+       "2024-05-22",
+       "2024-05-23",
+       "2024-05-24",
+       "2024-05-27"
       ],
       "holidays_skipped": {}
      }
     },
-    "meeting_date": "2025-11-03",
-    "meeting_date_in_file_name": "2025-11-03",
+    "flags": [
+     "Water, wells or wastewater"
+    ],
+    "meeting_date": "2024-05-28",
+    "meeting_date_in_file_name": "2024-05-28",
     "meeting_read": {
-     "date": "2025-08-04",
-     "note": true
+     "date": "2024-05-20",
+     "note": true,
+     "time": "17:00"
     },
-    "website_file_date": "2025-10-28T15:18-05:00"
+    "website_file_date": "2024-05-16T11:21-05:00"
    },
-   "url": "https://www.pgcd.org/uploads/media/Agenda-11-03-2025.pdf"
+   "url": "https://www.pgcd.org/uploads/media/Agenda-5-28-2024.pdf"
   },
   "d7bf6b0f3bc4": {
    "body": "Nacogdoches ISD Board of Trustees",
@@ -7092,41 +7307,6 @@
    },
    "url": "https://www.cityoflufkin.com/Government/Notice of Potential Quorums/Notice of Potential Quorum _10.03.2026.pdf"
   },
-  "e4317d70fa30": {
-   "body": "Diboll City Council",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_posting_certified": {
-      "count": 3,
-      "counted": [
-       "2026-02-05",
-       "2026-02-06",
-       "2026-02-09"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_website_file_date": {
-      "count": 1,
-      "counted": [
-       "2026-02-09"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date": "2026-02-10",
-    "meeting_date_in_file_name": "2026-02-10",
-    "meeting_read": {
-     "date": "2026-02-10",
-     "time": "17:15"
-    },
-    "posting_certified": {
-     "date": "2026-02-04"
-    },
-    "session": "regular",
-    "website_file_date": "2026-02-06T13:19-06:00"
-   },
-   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/February_10_2026_Agenda_Packet.pdf"
-  },
   "e509efc0fca0": {
    "body": "Central Heights ISD Board of Trustees",
    "facts": {
@@ -7163,6 +7343,51 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1672?meeting=762263"
   },
+  "e5b3f7d67e66": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2025-12-11",
+       "2025-12-12",
+       "2025-12-15"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Water, wells or wastewater"
+    ],
+    "link_timestamp": "2025-12-15 10:44:51",
+    "meeting_date": "2025-12-16",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2025-12-16",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2025-12-10",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-10T17:01-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Agendas/Notice of Council Meeting 121625.pdf"
+  },
   "e60096301a05": {
    "body": "Nacogdoches County Commissioners Court",
    "facts": {
@@ -7183,6 +7408,36 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1517?meeting=732159"
+  },
+  "ea6ab0e0268c": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 6,
+      "counted": [
+       "2026-03-02",
+       "2026-03-03",
+       "2026-03-04",
+       "2026-03-05",
+       "2026-03-06",
+       "2026-03-09"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Water, wells or wastewater"
+    ],
+    "meeting_date": "2026-03-10",
+    "meeting_date_in_file_name": "2026-03-10",
+    "meeting_read": {
+     "date": "2026-03-10",
+     "time": "10:00"
+    },
+    "website_file_date": "2026-02-27T10:16-06:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/2026-03-10-GMA-11-Meeting-Agenda.pdf"
   },
   "eaca59723509": {
    "body": "Lufkin City Council",
@@ -7227,39 +7482,6 @@
    },
    "url": "https://www.cityoflufkin.com/Government/Agendas/2026/08.04.26_Council Meeting Notice.pdf"
   },
-  "eadc4e1dad55": {
-   "body": "Angelina County Commissioners Court",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_clerk_stamp": {
-      "count": 3,
-      "counted": [
-       "2026-11-05",
-       "2026-11-06",
-       "2026-11-09"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_website_file_date": {
-      "count": 3,
-      "counted": [
-       "2026-11-05",
-       "2026-11-06",
-       "2026-11-09"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "clerk_stamp": {
-     "date": "2026-11-04"
-    },
-    "meeting_date_in_file_name": "2026-11-10",
-    "meeting_printed": "2026-11-10T10:00:00-06:00",
-    "session": "regular",
-    "website_file_date": "2026-11-04T13:39-06:00"
-   },
-   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN111026.pdf"
-  },
   "eb1c6c03c4a1": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -7287,6 +7509,45 @@
     "session": "special"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/3043?meeting=728639"
+  },
+  "eb7527f54be6": {
+   "body": "Diboll City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-07-09",
+       "2026-07-10",
+       "2026-07-13"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 1,
+      "counted": [
+       "2026-07-13"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Water, wells or wastewater",
+     "Zoning or land use"
+    ],
+    "meeting_date": "2026-07-14",
+    "meeting_date_in_file_name": "2026-07-14",
+    "meeting_read": {
+     "date": "2026-07-14",
+     "time": "17:15"
+    },
+    "posting_certified": {
+     "date": "2026-07-08"
+    },
+    "session": "regular",
+    "website_file_date": "2026-07-10T15:56-05:00"
+   },
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/July_14_2026_Agenda_Packet.pdf"
   },
   "ec0c0a7ceb3a": {
    "body": "Lufkin City Council",
@@ -7338,34 +7599,6 @@
     "website_file_date": "2026-06-10T17:00-05:00"
    },
    "url": "https://www.cityoflufkin.com/Government/Agendas/2026/06.16.26_Council Meeting Notice.pdf"
-  },
-  "ec6f561e814e": {
-   "body": "Pineywoods Groundwater Conservation District",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_website_file_date": {
-      "count": 6,
-      "counted": [
-       "2025-04-25",
-       "2025-04-28",
-       "2025-04-29",
-       "2025-04-30",
-       "2025-05-01",
-       "2025-05-02"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date": "2025-05-05",
-    "meeting_date_in_file_name": "2025-05-05",
-    "meeting_read": {
-     "date": "2025-05-02",
-     "note": true,
-     "time": "17:00"
-    },
-    "website_file_date": "2025-04-24T10:30-05:00"
-   },
-   "url": "https://www.pgcd.org/uploads/media/Agenda-5-5-2025.pdf"
   },
   "ecd3d1b561ad": {
    "body": "Hudson City Council",
@@ -7472,25 +7705,17 @@
    },
    "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_10272026-49"
   },
-  "efe465708594": {
-   "body": "Pineywoods Groundwater Conservation District",
+  "ef5bd4cb3d9d": {
+   "body": "Cushing ISD Board of Trustees",
    "facts": {
-    "business_days_before_meeting": {
-     "from_website_file_date": {
-      "count": 0,
-      "counted": [],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date": "2025-10-14",
-    "meeting_date_in_file_name": "2025-10-14",
+    "meeting_date": "2026-08-17",
     "meeting_read": {
-     "date": "2025-10-14",
-     "time": "10:00"
+     "date": "2026-08-17",
+     "time": "18:00"
     },
-    "website_file_date": "2025-10-13T10:11-05:00"
+    "session": "regular"
    },
-   "url": "https://www.pgcd.org/uploads/media/GMA-11-October-14-2025-Agenda.pdf"
+   "url": "https://meetings.boardbook.org/Public/Agenda/3932?meeting=757495"
   },
   "f0891577435c": {
    "body": "Huntington ISD Board of Trustees",
@@ -7515,6 +7740,72 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=777118"
+  },
+  "f1023f26bf61": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 3,
+      "counted": [
+       "2026-06-25",
+       "2026-06-26",
+       "2026-06-29"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-06-25",
+       "2026-06-26",
+       "2026-06-29"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-06-25",
+       "2026-06-26",
+       "2026-06-29"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Water, wells or wastewater"
+    ],
+    "link_timestamp": "2026-06-24 17:52:14",
+    "meeting_date": "2026-06-30",
+    "meeting_date_in_file_name": "2026-06-30",
+    "meeting_listed": {
+     "time": "08:30"
+    },
+    "meeting_read": {
+     "date": "2026-06-30",
+     "time": "08:30"
+    },
+    "posting_certified": {
+     "date": "2026-06-24",
+     "time": "17:00"
+    },
+    "session": "special",
+    "website_file_date": "2026-06-24T16:52-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/06.30.26_Special Called Council Meeting Notice.pdf"
+  },
+  "f1b4cf920251": {
+   "body": "Cushing ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-09-14",
+    "meeting_read": {
+     "date": "2026-09-14",
+     "time": "19:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/3932?meeting=762234"
   },
   "f2098e6346f2": {
    "body": "Lufkin City Council",
@@ -7567,6 +7858,39 @@
    },
    "url": "https://www.cityoflufkin.com/Government/Agendas/2026/07.21.26_Council Meeting Notice.pdf"
   },
+  "f2c939512969": {
+   "body": "Pineywoods Groundwater Conservation District",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 8,
+      "counted": [
+       "2025-01-29",
+       "2025-01-30",
+       "2025-01-31",
+       "2025-02-03",
+       "2025-02-04",
+       "2025-02-05",
+       "2025-02-06",
+       "2025-02-07"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Water, wells or wastewater"
+    ],
+    "meeting_date": "2025-02-10",
+    "meeting_date_in_file_name": "2025-02-10",
+    "meeting_read": {
+     "date": "2024-02-07",
+     "note": true,
+     "time": "17:00"
+    },
+    "website_file_date": "2025-01-28T14:03-06:00"
+   },
+   "url": "https://www.pgcd.org/uploads/media/Agenda-2-10-2025.pdf"
+  },
   "f3dad9322f71": {
    "body": "Angelina College Board of Trustees",
    "facts": {
@@ -7611,41 +7935,6 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=763442"
-  },
-  "f51f0f779c12": {
-   "body": "Diboll City Council",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_posting_certified": {
-      "count": 3,
-      "counted": [
-       "2026-08-06",
-       "2026-08-07",
-       "2026-08-10"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_website_file_date": {
-      "count": 1,
-      "counted": [
-       "2026-08-10"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date": "2026-08-11",
-    "meeting_date_in_file_name": "2026-08-11",
-    "meeting_read": {
-     "date": "2026-08-11",
-     "time": "17:15"
-    },
-    "posting_certified": {
-     "date": "2026-08-05"
-    },
-    "session": "regular",
-    "website_file_date": "2026-08-07T15:00-05:00"
-   },
-   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/AUGUST_11_2026_AGENDA_PACKET.pdf"
   },
   "f6f06d604687": {
    "body": "Hudson City Council",
@@ -7795,27 +8084,6 @@
    },
    "url": "https://hudsontx.com/documents/45/20250612_City_of_Hudson_Regular_Council_Meeting_-_Atty_Additions__1_.pdf"
   },
-  "fbc2cce9eeab": {
-   "body": "Pineywoods Groundwater Conservation District",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_website_file_date": {
-      "count": 0,
-      "counted": [],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date": "2024-08-05",
-    "meeting_date_in_file_name": "2024-08-05",
-    "meeting_read": {
-     "date": "2024-08-02",
-     "note": true,
-     "time": "17:00"
-    },
-    "website_file_date": "2024-08-02T10:39-05:00"
-   },
-   "url": "https://www.pgcd.org/uploads/media/Agenda-8-05-2024a.pdf"
-  },
   "fd0f461d7dbc": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -7836,6 +8104,30 @@
     "website_file_date": "2026-02-17T14:11-06:00"
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN022326.pdf"
+  },
+  "fedb10dc4482": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-06-04",
+       "2026-06-05",
+       "2026-06-08"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Data centers or crypto mining"
+    ],
+    "meeting_date_in_file_name": "2026-06-09",
+    "meeting_printed": "2026-06-09T10:00:00-05:00",
+    "session": "regular",
+    "website_file_date": "2026-06-03T12:23-05:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN060926.pdf"
   },
   "ffaf293e5ced": {
    "body": "Lufkin City Council",
@@ -7881,5 +8173,5 @@
    "url": "https://www.cityoflufkin.com/Agenda 08.18.26.pdf"
   }
  },
- "updated": "2026-11-29T23:05:28"
+ "updated": "2026-11-30T00:04:44"
 }

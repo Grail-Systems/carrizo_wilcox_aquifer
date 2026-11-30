@@ -133,6 +133,24 @@
      "enabled": true,
      "id": "city-of-nacogdoches",
      "optional": true
+    },
+    {
+     "body": "Nacogdoches Planning & Zoning Commission",
+     "enabled": true,
+     "id": "nacogdoches-pz",
+     "optional": true
+    },
+    {
+     "body": "City of Nacogdoches Development Corporation (Type B)",
+     "enabled": true,
+     "id": "nacogdoches-type-b",
+     "optional": true
+    },
+    {
+     "body": "Cushing ISD Board of Trustees",
+     "enabled": true,
+     "id": "cushing-isd",
+     "optional": true
     }
    ]
   }

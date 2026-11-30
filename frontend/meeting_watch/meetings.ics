@@ -1,0 +1,637 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//East Texas Legacy Coalition//Meeting Watch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Meeting Watch: Angelina & Nacogdoches
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0312bbd70d22@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261119T180000
+DURATION:PT1H
+SUMMARY:Hudson ISD Board of Trustees (regular session)
+DESCRIPTION:Agenda: https://meetings.boardbook.org/Public/Agenda/1672?mee
+ ting=775905\nAll meetings: https://easttexaslegacycoalition.org/meeting-w
+ atch
+URL:https://meetings.boardbook.org/Public/Agenda/1672?meeting=775905
+END:VEVENT
+BEGIN:VEVENT
+UID:08294b2d5f37@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261008T170000
+DURATION:PT1H
+SUMMARY:Hudson City Council (regular session)
+DESCRIPTION:Notice posted 2026-10-02\nAgenda: https://hudsontx.com/docume
+ nts/45/10-8-2026_CITY_COUNCIL_AGENDA_1.pdf\nAll meetings: https://easttex
+ aslegacycoalition.org/meeting-watch
+URL:https://hudsontx.com/documents/45/10-8-2026_CITY_COUNCIL_AGENDA_1.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:0d86bd16242d@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261109T180000
+DURATION:PT1H
+SUMMARY:Central ISD Board of Trustees (Pollok) (regular session)
+DESCRIPTION:Agenda: https://meetings.boardbook.org/Public/Agenda/2291?mee
+ ting=768134\nAll meetings: https://easttexaslegacycoalition.org/meeting-w
+ atch
+URL:https://meetings.boardbook.org/Public/Agenda/2291?meeting=768134
+END:VEVENT
+BEGIN:VEVENT
+UID:0db075f6fe7d@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;VALUE=DATE:20261013
+SUMMARY:Nacogdoches County Commissioners Court (regular session)
+DESCRIPTION:Agenda: https://www.nacogdochesco.gov/AgendaCenter/ViewFile/A
+ genda/_10132026-47\nAll meetings: https://easttexaslegacycoalition.org/me
+ eting-watch
+URL:https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_10132026-
+ 47
+END:VEVENT
+BEGIN:VEVENT
+UID:0f4547fd4afd@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261103T170000
+DURATION:PT1H
+SUMMARY:Lufkin City Council (regular session)
+DESCRIPTION:Notice posted 2026-10-28\nAgenda mentions: Water\, wells or w
+ astewater\, Public records rules\nAgenda: https://www.cityoflufkin.com/Go
+ vernment/Agendas/11.03.2026_Council Meeting Notice.pdf\nAll meetings: htt
+ ps://easttexaslegacycoalition.org/meeting-watch
+URL:https://www.cityoflufkin.com/Government/Agendas/11.03.2026_Council Me
+ eting Notice.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:10076e5476ce@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261012T180000
+DURATION:PT1H
+SUMMARY:Central Heights ISD Board of Trustees (regular session)
+DESCRIPTION:Agenda: https://meetings.boardbook.org/Public/Agenda/1517?mee
+ ting=768658\nAll meetings: https://easttexaslegacycoalition.org/meeting-w
+ atch
+URL:https://meetings.boardbook.org/Public/Agenda/1517?meeting=768658
+END:VEVENT
+BEGIN:VEVENT
+UID:1390f879d3f2@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261130T180000
+DURATION:PT1H
+SUMMARY:Huntington ISD Board of Trustees (regular session)
+DESCRIPTION:Agenda: https://meetings.boardbook.org/Public/Agenda/946?meet
+ ing=779061\nAll meetings: https://easttexaslegacycoalition.org/meeting-wa
+ tch
+URL:https://meetings.boardbook.org/Public/Agenda/946?meeting=779061
+END:VEVENT
+BEGIN:VEVENT
+UID:145c1be22c46@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261112T170000
+DURATION:PT1H
+SUMMARY:Hudson City Council (regular session)
+DESCRIPTION:Notice posted 2026-11-05\nAgenda: https://hudsontx.com/docume
+ nts/45/1._11-12-2026_CITY_COUNCIL_AGENDA_1.pdf\nAll meetings: https://eas
+ ttexaslegacycoalition.org/meeting-watch
+URL:https://hudsontx.com/documents/45/1._11-12-2026_CITY_COUNCIL_AGENDA_1
+ .pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:150f05101dbe@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261116T173000
+DURATION:PT1H
+SUMMARY:Diboll ISD Board of Trustees (regular session)
+DESCRIPTION:Agenda: https://meetings.boardbook.org/Public/Agenda/2232?mee
+ ting=776340\nAll meetings: https://easttexaslegacycoalition.org/meeting-w
+ atch
+URL:https://meetings.boardbook.org/Public/Agenda/2232?meeting=776340
+END:VEVENT
+BEGIN:VEVENT
+UID:295406b74586@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261103T171500
+DURATION:PT1H
+SUMMARY:Diboll City Council (special session)
+DESCRIPTION:Notice posted 2026-10-28\nAgenda: https://www.cityofdiboll.co
+ m/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/11.03
+ .2026_SPECIAL_CALLED_Meeting_AGENDA_PACKET.pdf\nAll meetings: https://eas
+ ttexaslegacycoalition.org/meeting-watch
+URL:https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911
+ D-F35358C2ECA6%7D/uploads/11.03.2026_SPECIAL_CALLED_Meeting_AGENDA_PACKET
+ .pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:2f8be926a502@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;VALUE=DATE:20261116
+SUMMARY:Angelina County Commissioners Court (special session)
+DESCRIPTION:Notice posted 2026-11-10\nAgenda: https://www.angelinacounty.
+ net/files/pdf/agendas/COM-AGEN111626.pdf\nAll meetings: https://easttexas
+ legacycoalition.org/meeting-watch
+URL:https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN111626.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:3a41fbb1dab0@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261109T150000
+DURATION:PT1H
+SUMMARY:Lufkin City Council (special session)
+DESCRIPTION:Agenda: https://www.cityoflufkin.com/Government/Agendas/Agend
+ a 11.09.2026 (Special Called).pdf\nAll meetings: https://easttexaslegacyc
+ oalition.org/meeting-watch
+URL:https://www.cityoflufkin.com/Government/Agendas/Agenda 11.09.2026 (Sp
+ ecial Called).pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:3c46108271cb@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261116T170000
+DURATION:PT1H
+SUMMARY:Lufkin City Council (special session)
+DESCRIPTION:Agenda: https://www.cityoflufkin.com/Government/Agendas/2026/
+ Agenda 11.16.2026 (Special Called).pdf\nAll meetings: https://easttexasle
+ gacycoalition.org/meeting-watch
+URL:https://www.cityoflufkin.com/Government/Agendas/2026/Agenda 11.16.202
+ 6 (Special Called).pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:3c71b89e6afa@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261026T173000
+DURATION:PT1H
+SUMMARY:Martinsville ISD Board of Trustees (regular session)
+DESCRIPTION:Agenda: https://meetings.boardbook.org/Public/Agenda/1280?mee
+ ting=773372\nAll meetings: https://easttexaslegacycoalition.org/meeting-w
+ atch
+URL:https://meetings.boardbook.org/Public/Agenda/1280?meeting=773372
+END:VEVENT
+BEGIN:VEVENT
+UID:3e308cab1ed3@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261102T100000
+DURATION:PT1H
+SUMMARY:Angelina County Commissioners Court (special session)
+DESCRIPTION:Agenda: https://www.angelinacounty.net/files/pdf/agendas/COM-
+ AGEN110226.pdf\nAll meetings: https://easttexaslegacycoalition.org/meetin
+ g-watch
+URL:https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN110226.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:4284eb1950d6@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;VALUE=DATE:20261110
+SUMMARY:Nacogdoches County Commissioners Court (regular session)
+DESCRIPTION:Agenda: https://www.nacogdochesco.gov/AgendaCenter/ViewFile/A
+ genda/_11102026-54\nAll meetings: https://easttexaslegacycoalition.org/me
+ eting-watch
+URL:https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_11102026-
+ 54
+END:VEVENT
+BEGIN:VEVENT
+UID:42ec1dfb24fb@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;VALUE=DATE:20261109
+SUMMARY:Pineywoods Groundwater Conservation District
+DESCRIPTION:Agenda mentions: Water\, wells or wastewater\nAgenda: https:/
+ /www.pgcd.org/uploads/media/Agenda-11-9-2026.pdf\nAll meetings: https://e
+ asttexaslegacycoalition.org/meeting-watch
+URL:https://www.pgcd.org/uploads/media/Agenda-11-9-2026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:4ebdc3ef0d9f@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261021T100000
+DURATION:PT1H
+SUMMARY:Angelina County Commissioners Court (special session)
+DESCRIPTION:Notice posted 2026-10-16\nAgenda: https://www.angelinacounty.
+ net/files/pdf/agendas/COM-AGEN102126.pdf\nAll meetings: https://easttexas
+ legacycoalition.org/meeting-watch
+URL:https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN102126.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:5134a6deafb2@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261006T170000
+DURATION:PT1H
+SUMMARY:Lufkin City Council (regular session)
+DESCRIPTION:Notice posted 2026-09-30\nAgenda: https://www.cityoflufkin.co
+ m/Government/Agendas/2026/10.06.2026_Council Meeting Notice.pdf\nAll meet
+ ings: https://easttexaslegacycoalition.org/meeting-watch
+URL:https://www.cityoflufkin.com/Government/Agendas/2026/10.06.2026_Counc
+ il Meeting Notice.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:5f2ca6ad5336@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261125T100000
+DURATION:PT1H
+SUMMARY:Nacogdoches City Council (special session)
+DESCRIPTION:Notice posted 2026-11-19\nAgenda: https://nacogdochestx.api.c
+ ivicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1683\,plainText=fal
+ se)\nAll meetings: https://easttexaslegacycoalition.org/meeting-watch
+URL:https://nacogdochestx.api.civicclerk.com/v1/Meetings/GetMeetingFileSt
+ ream(fileId=1683,plainText=false)
+END:VEVENT
+BEGIN:VEVENT
+UID:603540ce823a@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;VALUE=DATE:20261103
+SUMMARY:Nacogdoches County Commissioners Court (special session)
+DESCRIPTION:Agenda: https://www.nacogdochesco.gov/AgendaCenter/ViewFile/A
+ genda/_11032026-51\nAll meetings: https://easttexaslegacycoalition.org/me
+ eting-watch
+URL:https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_11032026-
+ 51
+END:VEVENT
+BEGIN:VEVENT
+UID:668cfd3c08e0@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;VALUE=DATE:20261124
+SUMMARY:Nacogdoches County Commissioners Court (regular session)
+DESCRIPTION:Agenda: https://www.nacogdochesco.gov/AgendaCenter/ViewFile/A
+ genda/_11242026-59\nAll meetings: https://easttexaslegacycoalition.org/me
+ eting-watch
+URL:https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_11242026-
+ 59
+END:VEVENT
+BEGIN:VEVENT
+UID:83b9d8c7d7f8@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261119T170000
+DURATION:PT1H
+SUMMARY:Nacogdoches ISD Board of Trustees (regular session)
+DESCRIPTION:Agenda: https://meetings.boardbook.org/Public/Agenda/786?meet
+ ing=773180\nAll meetings: https://easttexaslegacycoalition.org/meeting-wa
+ tch
+URL:https://meetings.boardbook.org/Public/Agenda/786?meeting=773180
+END:VEVENT
+BEGIN:VEVENT
+UID:85271363aaf8@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261201T170000
+DURATION:PT1H
+SUMMARY:Lufkin City Council (regular session)
+DESCRIPTION:Notice posted 2026-11-23\nAgenda mentions: Public records rul
+ es\nAgenda: https://www.cityoflufkin.com/Government/Agendas/2026/Agenda 1
+ 2.01.2026.pdf\nAll meetings: https://easttexaslegacycoalition.org/meeting
+ -watch
+URL:https://www.cityoflufkin.com/Government/Agendas/2026/Agenda 12.01.202
+ 6.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:871bfb08517e@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261026T180000
+DURATION:PT1H
+SUMMARY:Huntington ISD Board of Trustees (regular session)
+DESCRIPTION:Agenda: https://meetings.boardbook.org/Public/Agenda/946?meet
+ ing=768945\nAll meetings: https://easttexaslegacycoalition.org/meeting-wa
+ tch
+URL:https://meetings.boardbook.org/Public/Agenda/946?meeting=768945
+END:VEVENT
+BEGIN:VEVENT
+UID:8ab90cc1fcad@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261026T180000
+DURATION:PT1H
+SUMMARY:Pineywoods Community Academy Board (regular session)
+DESCRIPTION:Agenda: https://meetings.boardbook.org/Public/Agenda/3043?mee
+ ting=751993\nAll meetings: https://easttexaslegacycoalition.org/meeting-w
+ atch
+URL:https://meetings.boardbook.org/Public/Agenda/3043?meeting=751993
+END:VEVENT
+BEGIN:VEVENT
+UID:95fe4a55e31a@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261118T100000
+DURATION:PT1H
+SUMMARY:Pineywoods Groundwater Conservation District
+DESCRIPTION:Agenda mentions: Water\, wells or wastewater\nAgenda: https:/
+ /www.pgcd.org/uploads/media/2026-11-18-Agenda.pdf\nAll meetings: https://
+ easttexaslegacycoalition.org/meeting-watch
+URL:https://www.pgcd.org/uploads/media/2026-11-18-Agenda.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:99423b718209@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261020T170000
+DURATION:PT1H
+SUMMARY:Lufkin City Council (regular session)
+DESCRIPTION:Notice posted 2026-10-14\nAgenda mentions: Water\, wells or w
+ astewater\nAgenda: https://www.cityoflufkin.com/Government/Agendas/2026/1
+ 0.20.2026_Council Meeting Notice.pdf\nAll meetings: https://easttexaslega
+ cycoalition.org/meeting-watch
+URL:https://www.cityoflufkin.com/Government/Agendas/2026/10.20.2026_Counc
+ il Meeting Notice.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:9ae1bd6e3704@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261109T180000
+DURATION:PT1H
+SUMMARY:Cushing ISD Board of Trustees (regular session)
+DESCRIPTION:Agenda: https://meetings.boardbook.org/Public/Agenda/3932?mee
+ ting=775111\nAll meetings: https://easttexaslegacycoalition.org/meeting-w
+ atch
+URL:https://meetings.boardbook.org/Public/Agenda/3932?meeting=775111
+END:VEVENT
+BEGIN:VEVENT
+UID:9fdae57146c3@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261020T183000
+DURATION:PT1H
+SUMMARY:Cushing ISD Board of Trustees (special session)
+DESCRIPTION:Agenda: https://meetings.boardbook.org/Public/Agenda/3932?mee
+ ting=767453\nAll meetings: https://easttexaslegacycoalition.org/meeting-w
+ atch
+URL:https://meetings.boardbook.org/Public/Agenda/3932?meeting=767453
+END:VEVENT
+BEGIN:VEVENT
+UID:9fe2706a38bb@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261027T100000
+DURATION:PT1H
+SUMMARY:Angelina County Commissioners Court (regular session)
+DESCRIPTION:Notice posted 2026-10-21\nAgenda: https://www.angelinacounty.
+ net/files/pdf/agendas/COM-AGEN102726.pdf\nAll meetings: https://easttexas
+ legacycoalition.org/meeting-watch
+URL:https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN102726.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:aa5b6f858e67@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261110T171500
+DURATION:PT1H
+SUMMARY:Diboll City Council (regular session)
+DESCRIPTION:Notice posted 2026-11-04\nAgenda mentions: Water\, wells or w
+ astewater\, Public records rules\, Zoning or land use\, New debt\nAgenda:
+  https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F
+ 35358C2ECA6%7D/uploads/NOVEMBER_10_2026_AGENDA_PACKET.pdf\nAll meetings: 
+ https://easttexaslegacycoalition.org/meeting-watch
+URL:https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911
+ D-F35358C2ECA6%7D/uploads/NOVEMBER_10_2026_AGENDA_PACKET.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:aa5f3b64a073@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261015T173000
+DURATION:PT1H
+SUMMARY:Lufkin City Council
+DESCRIPTION:Notice posted 2026-10-06\nAgenda: https://www.cityoflufkin.co
+ m/Government/Notice of Potential Quorums/Notice of Potential Quorum _10.1
+ 5.2026 (capa).pdf\nAll meetings: https://easttexaslegacycoalition.org/mee
+ ting-watch
+URL:https://www.cityoflufkin.com/Government/Notice of Potential Quorums/N
+ otice of Potential Quorum _10.15.2026 (capa).pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:aa6fa67091fd@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261013T171500
+DURATION:PT1H
+SUMMARY:Diboll City Council (regular session)
+DESCRIPTION:Notice posted 2026-10-07\nAgenda mentions: Water\, wells or w
+ astewater\, Zoning or land use\, New debt\nAgenda: https://www.cityofdibo
+ ll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/
+ OCTOBER_13_2026_AGENDA_PACKET.pdf\nAll meetings: https://easttexaslegacyc
+ oalition.org/meeting-watch
+URL:https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911
+ D-F35358C2ECA6%7D/uploads/OCTOBER_13_2026_AGENDA_PACKET.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:afb6fa8558ab@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;VALUE=DATE:20261027
+SUMMARY:Nacogdoches County Commissioners Court (regular session)
+DESCRIPTION:Agenda mentions: Water\, wells or wastewater\nAgenda: https:/
+ /www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_10272026-48\nAll mee
+ tings: https://easttexaslegacycoalition.org/meeting-watch
+URL:https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_10272026-
+ 48
+END:VEVENT
+BEGIN:VEVENT
+UID:b66a11c5031f@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261124T100000
+DURATION:PT1H
+SUMMARY:Angelina County Commissioners Court (regular session)
+DESCRIPTION:Agenda: https://www.angelinacounty.net/files/pdf/agendas/COM-
+ AGEN112426.pdf\nAll meetings: https://easttexaslegacycoalition.org/meetin
+ g-watch
+URL:https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN112426.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:ba97095ecd57@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261203T170000
+DURATION:PT1H
+SUMMARY:City of Nacogdoches Development Corporation (Type B) (regular ses
+ sion)
+DESCRIPTION:Notice posted 2026-11-25\nAgenda mentions: Ch. 380/381 deal\n
+ Agenda: https://nacogdochestx.api.civicclerk.com/v1/Meetings/GetMeetingFi
+ leStream(fileId=1688\,plainText=false)\nAll meetings: https://easttexasle
+ gacycoalition.org/meeting-watch
+URL:https://nacogdochestx.api.civicclerk.com/v1/Meetings/GetMeetingFileSt
+ ream(fileId=1688,plainText=false)
+END:VEVENT
+BEGIN:VEVENT
+UID:bb570ee811bd@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;VALUE=DATE:20261013
+SUMMARY:Angelina County Commissioners Court (regular session)
+DESCRIPTION:Notice posted 2026-10-07\nAgenda mentions: Data centers or cr
+ ypto mining\nAgenda: https://www.angelinacounty.net/files/pdf/agendas/COM
+ -AGEN101326.pdf\nAll meetings: https://easttexaslegacycoalition.org/meeti
+ ng-watch
+URL:https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN101326.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:bca9c49e1fce@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261116T180000
+DURATION:PT1H
+SUMMARY:Pineywoods Community Academy Board (regular session)
+DESCRIPTION:Agenda: https://meetings.boardbook.org/Public/Agenda/3043?mee
+ ting=751994\nAll meetings: https://easttexaslegacycoalition.org/meeting-w
+ atch
+URL:https://meetings.boardbook.org/Public/Agenda/3043?meeting=751994
+END:VEVENT
+BEGIN:VEVENT
+UID:bf33da1669b7@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261116T180000
+DURATION:PT1H
+SUMMARY:Douglass ISD Board of Trustees (regular session)
+DESCRIPTION:Agenda: https://meetings.boardbook.org/Public/Agenda/2252?mee
+ ting=777428\nAll meetings: https://easttexaslegacycoalition.org/meeting-w
+ atch
+URL:https://meetings.boardbook.org/Public/Agenda/2252?meeting=777428
+END:VEVENT
+BEGIN:VEVENT
+UID:c101ffaaa818@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261020T180000
+DURATION:PT1H
+SUMMARY:Cushing ISD Board of Trustees
+DESCRIPTION:Agenda: https://meetings.boardbook.org/Public/Agenda/3932?mee
+ ting=767452\nAll meetings: https://easttexaslegacycoalition.org/meeting-w
+ atch
+URL:https://meetings.boardbook.org/Public/Agenda/3932?meeting=767452
+END:VEVENT
+BEGIN:VEVENT
+UID:c60159b86828@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261015T170000
+DURATION:PT1H
+SUMMARY:Nacogdoches ISD Board of Trustees (regular session)
+DESCRIPTION:Agenda: https://meetings.boardbook.org/Public/Agenda/786?meet
+ ing=768925\nAll meetings: https://easttexaslegacycoalition.org/meeting-wa
+ tch
+URL:https://meetings.boardbook.org/Public/Agenda/786?meeting=768925
+END:VEVENT
+BEGIN:VEVENT
+UID:c73b79853874@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261201T173000
+DURATION:PT1H
+SUMMARY:Nacogdoches City Council (regular session)
+DESCRIPTION:Notice posted 2026-11-23\nAgenda mentions: Ch. 380/381 deal\n
+ Agenda: https://nacogdochestx.api.civicclerk.com/v1/Meetings/GetMeetingFi
+ leStream(fileId=1685\,plainText=false)\nAll meetings: https://easttexasle
+ gacycoalition.org/meeting-watch
+URL:https://nacogdochestx.api.civicclerk.com/v1/Meetings/GetMeetingFileSt
+ ream(fileId=1685,plainText=false)
+END:VEVENT
+BEGIN:VEVENT
+UID:ca4b4f80e9be@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;VALUE=DATE:20261007
+SUMMARY:Pineywoods Groundwater Conservation District
+DESCRIPTION:Agenda mentions: Water\, wells or wastewater\nAgenda: https:/
+ /www.pgcd.org/uploads/media/GMA-11-2026-October-7-Agenda.pdf\nAll meeting
+ s: https://easttexaslegacycoalition.org/meeting-watch
+URL:https://www.pgcd.org/uploads/media/GMA-11-2026-October-7-Agenda.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:d1afe7864fb6@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261110T100000
+DURATION:PT1H
+SUMMARY:Angelina County Commissioners Court (regular session)
+DESCRIPTION:Notice posted 2026-11-04\nAgenda mentions: Tax abatement\, Ch
+ . 380/381 deal\nAgenda: https://www.angelinacounty.net/files/pdf/agendas/
+ COM-AGEN111026.pdf\nAll meetings: https://easttexaslegacycoalition.org/me
+ eting-watch
+URL:https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN111026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:d62403870e5d@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261112T073000
+DURATION:PT1H
+SUMMARY:Cushing ISD Board of Trustees (special session)
+DESCRIPTION:Agenda: https://meetings.boardbook.org/Public/Agenda/3932?mee
+ ting=777017\nAll meetings: https://easttexaslegacycoalition.org/meeting-w
+ atch
+URL:https://meetings.boardbook.org/Public/Agenda/3932?meeting=777017
+END:VEVENT
+BEGIN:VEVENT
+UID:df22a0a7f76d@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261026T180000
+DURATION:PT1H
+SUMMARY:Hudson ISD Board of Trustees (regular session)
+DESCRIPTION:Agenda: https://meetings.boardbook.org/Public/Agenda/1672?mee
+ ting=768410\nAll meetings: https://easttexaslegacycoalition.org/meeting-w
+ atch
+URL:https://meetings.boardbook.org/Public/Agenda/1672?meeting=768410
+END:VEVENT
+BEGIN:VEVENT
+UID:e3a6248e5d20@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261003T180000
+DURATION:PT1H
+SUMMARY:Lufkin City Council
+DESCRIPTION:Notice posted 2026-09-28\nAgenda: https://www.cityoflufkin.co
+ m/Government/Notice of Potential Quorums/Notice of Potential Quorum _10.0
+ 3.2026.pdf\nAll meetings: https://easttexaslegacycoalition.org/meeting-wa
+ tch
+URL:https://www.cityoflufkin.com/Government/Notice of Potential Quorums/N
+ otice of Potential Quorum _10.03.2026.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:ef11bd3f4f15@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;VALUE=DATE:20261027
+SUMMARY:Nacogdoches County Commissioners Court
+DESCRIPTION:Agenda: https://www.nacogdochesco.gov/AgendaCenter/ViewFile/A
+ genda/_10272026-49\nAll meetings: https://easttexaslegacycoalition.org/me
+ eting-watch
+URL:https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_10272026-
+ 49
+END:VEVENT
+BEGIN:VEVENT
+UID:f0d5cb26c41f@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261116T180000
+DURATION:PT1H
+SUMMARY:Huntington ISD Board of Trustees (regular session)
+DESCRIPTION:Agenda: https://meetings.boardbook.org/Public/Agenda/946?meet
+ ing=777118\nAll meetings: https://easttexaslegacycoalition.org/meeting-wa
+ tch
+URL:https://meetings.boardbook.org/Public/Agenda/946?meeting=777118
+END:VEVENT
+BEGIN:VEVENT
+UID:f9134cd429d7@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261019T180000
+DURATION:PT1H
+SUMMARY:Douglass ISD Board of Trustees (regular session)
+DESCRIPTION:Agenda: https://meetings.boardbook.org/Public/Agenda/2252?mee
+ ting=772026\nAll meetings: https://easttexaslegacycoalition.org/meeting-w
+ atch
+URL:https://meetings.boardbook.org/Public/Agenda/2252?meeting=772026
+END:VEVENT
+BEGIN:VEVENT
+UID:f93d5fdde6ac@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261026T190000
+DURATION:PT1H
+SUMMARY:Diboll ISD Board of Trustees (regular session)
+DESCRIPTION:Agenda: https://meetings.boardbook.org/Public/Agenda/2232?mee
+ ting=771244\nAll meetings: https://easttexaslegacycoalition.org/meeting-w
+ atch
+URL:https://meetings.boardbook.org/Public/Agenda/2232?meeting=771244
+END:VEVENT
+BEGIN:VEVENT
+UID:f98a059375ed@meeting-watch.easttexaslegacycoalition.org
+DTSTAMP:20261130T060830Z
+DTSTART;TZID=America/Chicago:20261116T183000
+DURATION:PT1H
+SUMMARY:Martinsville ISD Board of Trustees (regular session)
+DESCRIPTION:Agenda: https://meetings.boardbook.org/Public/Agenda/1280?mee
+ ting=777146\nAll meetings: https://easttexaslegacycoalition.org/meeting-w
+ atch
+URL:https://meetings.boardbook.org/Public/Agenda/1280?meeting=777146
+END:VEVENT
+END:VCALENDAR
