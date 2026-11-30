@@ -1048,6 +1048,38 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1517?meeting=710611"
   },
+  "1b7abb16e124": {
+   "body": "Hudson City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 2,
+      "counted": [
+       "2026-01-06",
+       "2026-01-07"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "cancelled": true,
+    "meeting_date": "2026-01-08",
+    "meeting_read": {
+     "date": "2026-01-08",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2026-01-05"
+    },
+    "session": "regular",
+    "website_file_date": "2026-01-08T16:19-06:00"
+   },
+   "url": "https://hudsontx.com/documents/45/CANCELLED__1._20260108_City_of_Hudson_Council_Meeting.pdf"
+  },
   "1cf68e52989d": {
    "body": "Angelina College Board of Trustees",
    "facts": {
@@ -1713,36 +1745,6 @@
    },
    "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_09082026-44"
   },
-  "341ac1cb5da8": {
-   "body": "Hudson City Council",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_posting_certified": {
-      "count": 2,
-      "counted": [
-       "2025-08-25",
-       "2025-08-26"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_website_file_date": {
-      "count": 0,
-      "counted": [],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date": "2025-08-27",
-    "meeting_read": {
-     "date": "2025-08-27",
-     "time": "17:00"
-    },
-    "posting_certified": {
-     "date": "2025-08-22"
-    },
-    "website_file_date": "2025-08-28T07:56-05:00"
-   },
-   "url": "https://hudsontx.com/documents/45/BUDGET_WORKSHOP_20250827_CANCELLED.pdf"
-  },
   "351a4902a996": {
    "body": "Lufkin City Council",
    "facts": {
@@ -1915,37 +1917,6 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/3043?meeting=689879"
-  },
-  "36cea9101d64": {
-   "body": "Hudson City Council",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_posting_certified": {
-      "count": 2,
-      "counted": [
-       "2026-01-06",
-       "2026-01-07"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_website_file_date": {
-      "count": 0,
-      "counted": [],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date": "2026-01-08",
-    "meeting_read": {
-     "date": "2026-01-08",
-     "time": "17:00"
-    },
-    "posting_certified": {
-     "date": "2026-01-05"
-    },
-    "session": "regular",
-    "website_file_date": "2026-01-08T16:19-06:00"
-   },
-   "url": "https://hudsontx.com/documents/45/CANCELLED__1._20260108_City_of_Hudson_Council_Meeting.pdf"
   },
   "36d1daa39221": {
    "body": "Pineywoods Groundwater Conservation District",
@@ -2607,39 +2578,6 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1517?meeting=751066"
   },
-  "45f8eb8b51e0": {
-   "body": "Hudson City Council",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_posting_certified": {
-      "count": 2,
-      "counted": [
-       "2025-05-06",
-       "2025-05-07"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_website_file_date": {
-      "count": 1,
-      "counted": [
-       "2025-05-07"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date": "2025-05-08",
-    "meeting_read": {
-     "date": "2025-05-08",
-     "time": "17:00"
-    },
-    "posting_certified": {
-     "date": "2025-05-05"
-    },
-    "session": "regular",
-    "website_file_date": "2025-05-06T12:40-05:00"
-   },
-   "url": "https://hudsontx.com/documents/45/08_._20250508_City_of_Hudson_Regular_Council_Meeting_-_CANCELLED.pdf"
-  },
   "4711231ab17c": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -3219,6 +3157,27 @@
    },
    "url": "https://hudsontx.com/documents/45/COUNCIL_AGENDA_7.9.26.pdf"
   },
+  "5a00a01f700b": {
+   "body": "Zavalla City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "cancelled": true,
+    "link_timestamp": "2026-09-02 13:38:36",
+    "meeting_date": "2026-09-03",
+    "meeting_date_in_file_name": "2026-09-03",
+    "meeting_read": {
+     "date": "2026-09-03"
+    },
+    "session": "special"
+   },
+   "url": "https://www.cityofzavalla.com/post/notice-of-cancellation-of-special-called-meeting-9-3-2026"
+  },
   "5ac4dd453e9b": {
    "body": "Nacogdoches County Commissioners Court",
    "facts": {
@@ -3584,6 +3543,38 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/3043?meeting=689878"
   },
+  "666c516795a2": {
+   "body": "Hudson City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 2,
+      "counted": [
+       "2025-08-12",
+       "2025-08-13"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "cancelled": true,
+    "meeting_date": "2025-08-14",
+    "meeting_read": {
+     "date": "2025-08-14",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2025-08-11"
+    },
+    "session": "regular",
+    "website_file_date": "2025-08-14T17:19-05:00"
+   },
+   "url": "https://hudsontx.com/documents/45/20250814_City_of_Hudson_Regular_Council_Meeting_CANCELLED.pdf"
+  },
   "668cfd3c08e0": {
    "body": "Nacogdoches County Commissioners Court",
    "facts": {
@@ -3608,6 +3599,40 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=733836"
+  },
+  "695997dc7041": {
+   "body": "Hudson City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 2,
+      "counted": [
+       "2025-05-06",
+       "2025-05-07"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 1,
+      "counted": [
+       "2025-05-07"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "cancelled": true,
+    "meeting_date": "2025-05-08",
+    "meeting_read": {
+     "date": "2025-05-08",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2025-05-05"
+    },
+    "session": "regular",
+    "website_file_date": "2025-05-06T12:40-05:00"
+   },
+   "url": "https://hudsontx.com/documents/45/08_._20250508_City_of_Hudson_Regular_Council_Meeting_-_CANCELLED.pdf"
   },
   "696893a79da0": {
    "body": "Pineywoods Groundwater Conservation District",
@@ -5863,37 +5888,6 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN090826_1.pdf"
   },
-  "a5d309613399": {
-   "body": "Hudson City Council",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_posting_certified": {
-      "count": 2,
-      "counted": [
-       "2025-08-12",
-       "2025-08-13"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_website_file_date": {
-      "count": 0,
-      "counted": [],
-      "holidays_skipped": {}
-     }
-    },
-    "meeting_date": "2025-08-14",
-    "meeting_read": {
-     "date": "2025-08-14",
-     "time": "17:00"
-    },
-    "posting_certified": {
-     "date": "2025-08-11"
-    },
-    "session": "regular",
-    "website_file_date": "2025-08-14T17:19-05:00"
-   },
-   "url": "https://hudsontx.com/documents/45/20250814_City_of_Hudson_Regular_Council_Meeting_CANCELLED.pdf"
-  },
   "a6cf04d8e195": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -6735,25 +6729,36 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=738320"
   },
-  "bab14ff69589": {
+  "baa1486e02cb": {
    "body": "Hudson City Council",
    "facts": {
     "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 2,
+      "counted": [
+       "2025-08-25",
+       "2025-08-26"
+      ],
+      "holidays_skipped": {}
+     },
      "from_website_file_date": {
       "count": 0,
       "counted": [],
       "holidays_skipped": {}
      }
     },
-    "meeting_date": "2026-02-11",
+    "cancelled": true,
+    "meeting_date": "2025-08-27",
     "meeting_read": {
-     "date": "2026-02-11",
+     "date": "2025-08-27",
      "time": "17:00"
     },
-    "session": "regular",
-    "website_file_date": "2026-02-11T16:37-06:00"
+    "posting_certified": {
+     "date": "2025-08-22"
+    },
+    "website_file_date": "2025-08-28T07:56-05:00"
    },
-   "url": "https://hudsontx.com/documents/45/1._CANCELLED_020260211_City_of_Hudson_Council_Meeting_Agenda.pdf"
+   "url": "https://hudsontx.com/documents/45/BUDGET_WORKSHOP_20250827_CANCELLED.pdf"
   },
   "bb5076366961": {
    "body": "Martinsville ISD Board of Trustees",
@@ -8932,6 +8937,27 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN022326.pdf"
   },
+  "fdd6fe880fdf": {
+   "body": "Hudson City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "cancelled": true,
+    "meeting_date": "2026-02-11",
+    "meeting_read": {
+     "date": "2026-02-11",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-02-11T16:37-06:00"
+   },
+   "url": "https://hudsontx.com/documents/45/1._CANCELLED_020260211_City_of_Hudson_Council_Meeting_Agenda.pdf"
+  },
   "fedb10dc4482": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -9057,5 +9083,5 @@
    "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-11-30T01:18:44"
+ "updated": "2026-11-30T02:25:20"
 }
