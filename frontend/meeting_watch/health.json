@@ -32,6 +32,10 @@
    "ok": true,
    "optional": true
   },
+  "chireno-isd": {
+   "ok": true,
+   "optional": true
+  },
   "city-of-burke": {
    "ok": true,
    "optional": true
@@ -73,6 +77,10 @@
    "optional": true
   },
   "lufkin-city-council": {
+   "ok": true,
+   "optional": true
+  },
+  "lufkin-isd": {
    "ok": true,
    "optional": true
   },

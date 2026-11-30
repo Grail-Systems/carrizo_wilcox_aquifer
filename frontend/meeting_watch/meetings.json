@@ -4644,6 +4644,20 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=768945"
   },
+  "87b8d78a24ef": {
+   "body": "Lufkin ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-11-30",
+    "meeting_listed": {
+     "time": "17:15"
+    },
+    "meeting_read": {
+     "date": "2026-11-30"
+    },
+    "session": "special"
+   },
+   "url": "https://lufkinisd.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=350"
+  },
   "880edef470ad": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -4934,6 +4948,14 @@
     "website_file_date": "2025-02-19T18:00-06:00"
    },
    "url": "https://hudsontx.com/documents/45/20250224_SPECIAL_CALLED_MEETING.pdf"
+  },
+  "915ec9b9b2b7": {
+   "body": "Chireno ISD Board of Trustees",
+   "facts": {
+    "session": "regular",
+    "website_file_date": "2026-04-10T13:07-05:00"
+   },
+   "url": "https://aptg.co/V9Khv-#notice-5d6d3a3884"
   },
   "925c32d26e5b": {
    "body": "Nacogdoches County Commissioners Court",
@@ -8848,5 +8870,5 @@
    "url": "https://www.cityoflufkin.com/Agenda 08.18.26.pdf"
   }
  },
- "updated": "2026-11-30T00:51:48"
+ "updated": "2026-11-30T01:03:24"
 }

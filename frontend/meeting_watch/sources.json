@@ -163,6 +163,18 @@
      "enabled": true,
      "id": "garrison-isd",
      "optional": true
+    },
+    {
+     "body": "Lufkin ISD Board of Trustees",
+     "enabled": true,
+     "id": "lufkin-isd",
+     "optional": true
+    },
+    {
+     "body": "Chireno ISD Board of Trustees",
+     "enabled": true,
+     "id": "chireno-isd",
+     "optional": true
     }
    ]
   }
