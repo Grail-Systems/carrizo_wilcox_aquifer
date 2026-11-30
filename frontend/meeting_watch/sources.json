@@ -31,6 +31,102 @@
      "enabled": true,
      "id": "diboll-isd",
      "optional": true
+    },
+    {
+     "body": "Hudson ISD Board of Trustees",
+     "enabled": true,
+     "id": "hudson-isd",
+     "optional": true
+    },
+    {
+     "body": "Central ISD Board of Trustees (Pollok)",
+     "enabled": true,
+     "id": "central-isd-pollok",
+     "optional": true
+    },
+    {
+     "body": "Pineywoods Community Academy Board",
+     "enabled": true,
+     "id": "pineywoods-community-academy",
+     "optional": true
+    },
+    {
+     "body": "Nacogdoches ISD Board of Trustees",
+     "enabled": true,
+     "id": "nacogdoches-isd",
+     "optional": true
+    },
+    {
+     "body": "Central Heights ISD Board of Trustees",
+     "enabled": true,
+     "id": "central-heights-isd",
+     "optional": true
+    },
+    {
+     "body": "Martinsville ISD Board of Trustees",
+     "enabled": true,
+     "id": "martinsville-isd",
+     "optional": true
+    },
+    {
+     "body": "Douglass ISD Board of Trustees",
+     "enabled": true,
+     "id": "douglass-isd",
+     "optional": true
+    },
+    {
+     "body": "Angelina County Appraisal District Board",
+     "enabled": true,
+     "id": "angelina-cad",
+     "optional": true
+    },
+    {
+     "body": "Angelina County & Cities Health District Board",
+     "enabled": true,
+     "id": "angelina-health-district",
+     "optional": true
+    },
+    {
+     "body": "Angelina County Airport Board",
+     "enabled": true,
+     "id": "angelina-airport",
+     "optional": true
+    },
+    {
+     "body": "City of Burke Board",
+     "enabled": true,
+     "id": "city-of-burke",
+     "optional": true
+    },
+    {
+     "body": "Angelina & Neches River Authority Board",
+     "enabled": true,
+     "id": "anra",
+     "optional": true
+    },
+    {
+     "body": "Hudson City Council",
+     "enabled": true,
+     "id": "city-of-hudson",
+     "optional": true
+    },
+    {
+     "body": "Diboll City Council",
+     "enabled": true,
+     "id": "city-of-diboll",
+     "optional": true
+    },
+    {
+     "body": "Angelina College Board of Trustees",
+     "enabled": true,
+     "id": "angelina-college",
+     "optional": true
+    },
+    {
+     "body": "Nacogdoches County Commissioners Court",
+     "enabled": true,
+     "id": "nacogdoches-commissioners-court",
+     "optional": true
     }
    ]
   }

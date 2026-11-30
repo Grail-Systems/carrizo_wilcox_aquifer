@@ -72,6 +72,41 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN090826_2.pdf"
   },
+  "0312bbd70d22": {
+   "body": "Hudson ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-11-19",
+    "meeting_read": {
+     "date": "2026-11-19",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1672?meeting=775905"
+  },
+  "044e9718734d": {
+   "body": "Martinsville ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-05-18",
+    "meeting_read": {
+     "date": "2026-05-18",
+     "time": "18:30"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1280?meeting=745561"
+  },
+  "06034c521619": {
+   "body": "Douglass ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-08-31",
+    "meeting_read": {
+     "date": "2026-08-31",
+     "time": "18:00"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2252?meeting=763053"
+  },
   "06462f2eec90": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -104,6 +139,39 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN081126_1.pdf"
   },
+  "06de7d9cb79e": {
+   "body": "Diboll City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-03-05",
+       "2026-03-06",
+       "2026-03-09"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-03-10",
+    "meeting_date_in_file_name": "2026-03-10",
+    "meeting_read": {
+     "date": "2026-03-10",
+     "time": "17:15"
+    },
+    "posting_certified": {
+     "date": "2026-03-04"
+    },
+    "session": "regular",
+    "website_file_date": "2026-03-12T16:08-05:00"
+   },
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/March_10_2026_Agenda_Packet(1).pdf"
+  },
   "08891480f680": {
    "body": "Pineywoods Groundwater Conservation District",
    "facts": {
@@ -132,6 +200,58 @@
     "website_file_date": "2026-09-25T10:53-05:00"
    },
    "url": "https://www.pgcd.org/uploads/media/GMA-11-2026-October-7-Agenda.pdf"
+  },
+  "08a74abc751a": {
+   "body": "Hudson City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 2,
+      "counted": [
+       "2024-09-17",
+       "2024-09-18"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2024-09-19",
+    "meeting_read": {
+     "date": "2024-09-19",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2024-09-16"
+    },
+    "session": "regular",
+    "website_file_date": "2024-09-19T11:05-05:00"
+   },
+   "url": "https://hudsontx.com/documents/45/20240919_City_of_Hudson_Regular_Council_Meeting.pdf"
+  },
+  "08b44124badf": {
+   "body": "Angelina College Board of Trustees",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2025-10-27",
+    "meeting_date_in_file_name": "2025-10-27",
+    "meeting_read": {
+     "date": "2025-10-27",
+     "time": "17:30"
+    },
+    "session": "special",
+    "website_file_date": "2026-01-27T15:32-06:00"
+   },
+   "url": "https://www.angelina.edu/wp-content/uploads/2026/01/2025-10-27-Agenda-Special-Mtg-of-the-Board.pdf"
   },
   "0964a49e8f75": {
    "body": "Pineywoods Groundwater Conservation District",
@@ -189,6 +309,30 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=740432"
   },
+  "0b73d7cbe648": {
+   "body": "Central ISD Board of Trustees (Pollok)",
+   "facts": {
+    "meeting_date": "2026-01-12",
+    "meeting_read": {
+     "date": "2026-01-12",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2291?meeting=717421"
+  },
+  "0b9fc9534fc0": {
+   "body": "Central ISD Board of Trustees (Pollok)",
+   "facts": {
+    "meeting_date": "2026-04-20",
+    "meeting_read": {
+     "date": "2026-04-20",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2291?meeting=734958"
+  },
   "0c4625adfa5e": {
    "body": "Lufkin City Council",
    "facts": {
@@ -231,6 +375,55 @@
     "website_file_date": "2026-06-10T17:01-05:00"
    },
    "url": "https://www.cityoflufkin.com/03.17.26_Council Meeting Notice.pdf"
+  },
+  "0cf11492db9b": {
+   "body": "Angelina College Board of Trustees",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-09-16",
+       "2026-09-17",
+       "2026-09-18"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-09-16",
+       "2026-09-17",
+       "2026-09-18"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-09-21",
+    "meeting_date_in_file_name": "2026-09-21",
+    "meeting_read": {
+     "date": "2026-09-21",
+     "time": "17:30"
+    },
+    "posting_certified": {
+     "date": "2026-09-15"
+    },
+    "session": "regular",
+    "website_file_date": "2026-09-15T14:38-05:00"
+   },
+   "url": "https://www.angelina.edu/wp-content/uploads/2026/09/2026-09-21Agenda-Regular-Meeting.docx.pdf"
+  },
+  "0d86bd16242d": {
+   "body": "Central ISD Board of Trustees (Pollok)",
+   "facts": {
+    "meeting_date": "2026-11-09",
+    "meeting_read": {
+     "date": "2026-11-09",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2291?meeting=768134"
   },
   "0e2d4c791028": {
    "body": "Lufkin City Council",
@@ -276,6 +469,59 @@
     "website_file_date": "2026-06-10T17:00-05:00"
    },
    "url": "https://www.cityoflufkin.com/gov/Agenda_2026-02-17.pdf"
+  },
+  "0e87dd320d49": {
+   "body": "Hudson City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 23,
+      "counted": [
+       "2024-08-21",
+       "2024-08-22",
+       "2024-08-23",
+       "2024-08-26",
+       "2024-08-27",
+       "2024-08-28",
+       "2024-08-29",
+       "2024-08-30",
+       "2024-09-02",
+       "2024-09-03",
+       "2024-09-04",
+       "2024-09-05",
+       "2024-09-06",
+       "2024-09-09",
+       "2024-09-10",
+       "2024-09-11",
+       "2024-09-12",
+       "2024-09-13",
+       "2024-09-16",
+       "2024-09-17",
+       "2024-09-18",
+       "2024-09-19",
+       "2024-09-20"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2024-09-23",
+    "meeting_date_in_file_name": "2024-09-23",
+    "meeting_read": {
+     "date": "2024-09-23",
+     "time": "17:40"
+    },
+    "posting_certified": {
+     "date": "2024-08-20"
+    },
+    "session": "special",
+    "website_file_date": "2024-09-20T12:46-05:00"
+   },
+   "url": "https://hudsontx.com/documents/45/09-23-2024_SPECIAL_CALLED_MEETING.pdf"
   },
   "0ea4631a1518": {
    "body": "Lufkin City Council",
@@ -337,6 +583,63 @@
    },
    "url": "https://www.cityoflufkin.com/Government/Agendas/2026/Agenda 12.01.2026.pdf"
   },
+  "0f1a15d167da": {
+   "body": "Angelina College Board of Trustees",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2025-11-18",
+    "meeting_date_in_file_name": "2025-11-18",
+    "meeting_read": {
+     "date": "2025-11-18",
+     "time": "17:30"
+    },
+    "session": "regular",
+    "website_file_date": "2026-04-01T11:23-05:00"
+   },
+   "url": "https://www.angelina.edu/wp-content/uploads/2026/04/2025-11-18-Agenda-Policy-Review.pdf"
+  },
+  "0f38ba4a0eb6": {
+   "body": "Pineywoods Community Academy Board",
+   "facts": {
+    "meeting_date": "2026-05-18",
+    "meeting_read": {
+     "date": "2026-05-18",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/3043?meeting=689885"
+  },
+  "10076e5476ce": {
+   "body": "Central Heights ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-10-12",
+    "meeting_read": {
+     "date": "2026-10-12",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1517?meeting=768658"
+  },
+  "11a8b1b4894a": {
+   "body": "Martinsville ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2025-11-11",
+    "meeting_read": {
+     "date": "2025-11-11",
+     "time": "18:00"
+    },
+    "session": "special"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1280?meeting=716413"
+  },
   "121ed04c33b3": {
    "body": "Diboll ISD Board of Trustees",
    "facts": {
@@ -348,6 +651,51 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=735636"
+  },
+  "1280aa184959": {
+   "body": "Angelina College Board of Trustees",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-06-10",
+       "2026-06-11",
+       "2026-06-12"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-06-15",
+    "meeting_date_in_file_name": "2026-06-15",
+    "meeting_read": {
+     "date": "2026-06-15",
+     "time": "17:30"
+    },
+    "posting_certified": {
+     "date": "2026-06-09"
+    },
+    "session": "regular",
+    "website_file_date": "2026-08-24T14:23-05:00"
+   },
+   "url": "https://www.angelina.edu/wp-content/uploads/2026/08/2026-06-15-Agenda-Regular-Meeting.pdf"
+  },
+  "12e5bcad96ff": {
+   "body": "Martinsville ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-07-20",
+    "meeting_read": {
+     "date": "2026-07-20",
+     "time": "18:30"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1280?meeting=746854"
   },
   "1390f879d3f2": {
    "body": "Huntington ISD Board of Trustees",
@@ -361,6 +709,18 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=779061"
   },
+  "13c55d7c9f47": {
+   "body": "Douglass ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-03-19",
+    "meeting_read": {
+     "date": "2026-03-19",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2252?meeting=734494"
+  },
   "13ec590096ad": {
    "body": "Diboll ISD Board of Trustees",
    "facts": {
@@ -371,6 +731,18 @@
     }
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=760056"
+  },
+  "14078aadf004": {
+   "body": "Central ISD Board of Trustees (Pollok)",
+   "facts": {
+    "meeting_date": "2026-09-17",
+    "meeting_read": {
+     "date": "2026-09-17",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2291?meeting=759432"
   },
   "14483e70fc20": {
    "body": "Huntington ISD Board of Trustees",
@@ -395,6 +767,18 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=776340"
+  },
+  "164edbfae377": {
+   "body": "Nacogdoches ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-07-16",
+    "meeting_read": {
+     "date": "2026-07-16",
+     "time": "17:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=752005"
   },
   "177a9725912e": {
    "body": "Pineywoods Groundwater Conservation District",
@@ -489,6 +873,50 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=746015"
   },
+  "1b4fa210d435": {
+   "body": "Central Heights ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2025-10-13",
+    "meeting_read": {
+     "date": "2025-10-13",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1517?meeting=710611"
+  },
+  "1cf68e52989d": {
+   "body": "Angelina College Board of Trustees",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 2,
+      "counted": [
+       "2025-12-08",
+       "2025-12-09"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2025-12-10",
+    "meeting_date_in_file_name": "2025-12-10",
+    "meeting_read": {
+     "date": "2025-12-10",
+     "time": "12:00"
+    },
+    "posting_certified": {
+     "date": "2025-12-05"
+    },
+    "session": "regular",
+    "website_file_date": "2026-01-27T15:38-06:00"
+   },
+   "url": "https://www.angelina.edu/wp-content/uploads/2026/01/2025-12-10-Agenda-Regular-Mtg.pdf"
+  },
   "1d1d6c6adfc7": {
    "body": "Pineywoods Groundwater Conservation District",
    "facts": {
@@ -549,6 +977,42 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN031026.pdf"
   },
+  "1d5698086761": {
+   "body": "Central Heights ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-01-12",
+    "meeting_read": {
+     "date": "2026-01-12",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1517?meeting=722689"
+  },
+  "2170a40756c7": {
+   "body": "Hudson ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2025-11-20",
+    "meeting_read": {
+     "date": "2025-11-20",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1672?meeting=718106"
+  },
+  "21b34445aa65": {
+   "body": "Martinsville ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2025-12-15",
+    "meeting_read": {
+     "date": "2025-12-15",
+     "time": "18:30"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1280?meeting=722368"
+  },
   "24d31c232d62": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -586,6 +1050,88 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN111225_1.pdf"
   },
+  "27123d709b76": {
+   "body": "Hudson ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-03-19",
+    "meeting_read": {
+     "date": "2026-03-19",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1672?meeting=734684"
+  },
+  "2801160e78fe": {
+   "body": "Diboll City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-11-05",
+       "2026-11-06",
+       "2026-11-09"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 1,
+      "counted": [
+       "2026-11-09"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-11-10",
+    "meeting_date_in_file_name": "2026-11-10",
+    "meeting_read": {
+     "date": "2026-11-10",
+     "time": "17:15"
+    },
+    "posting_certified": {
+     "date": "2026-11-04"
+    },
+    "session": "regular",
+    "website_file_date": "2026-11-06T14:18-06:00"
+   },
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/NOVEMBER_10_2026_AGENDA_PACKET.pdf"
+  },
+  "295406b74586": {
+   "body": "Diboll City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-10-29",
+       "2026-10-30",
+       "2026-11-02"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 1,
+      "counted": [
+       "2026-11-02"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-11-03",
+    "meeting_date_in_file_name": "2026-11-03",
+    "meeting_read": {
+     "date": "2026-11-03",
+     "time": "17:15"
+    },
+    "posting_certified": {
+     "date": "2026-10-28"
+    },
+    "session": "special",
+    "website_file_date": "2026-10-30T09:58-05:00"
+   },
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/11.03.2026_SPECIAL_CALLED_Meeting_AGENDA_PACKET.pdf"
+  },
   "299b8da1a740": {
    "body": "Diboll ISD Board of Trustees",
    "facts": {
@@ -597,6 +1143,49 @@
     "session": "special"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=766032"
+  },
+  "2c200a0e386c": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-09-29",
+    "meeting_read": {
+     "date": "2026-09-29"
+    },
+    "session": "regular",
+    "website_file_date": "2026-11-29T19:11-06:00"
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_10132026-47"
+  },
+  "2c4229e20984": {
+   "body": "Pineywoods Community Academy Board",
+   "facts": {
+    "meeting_date": "2026-09-21",
+    "meeting_read": {
+     "date": "2026-09-21",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/3043?meeting=751990"
+  },
+  "2c66dcf4a800": {
+   "body": "Hudson ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-05-07",
+    "meeting_read": {
+     "date": "2026-05-07",
+     "time": "18:00"
+    },
+    "session": "special"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1672?meeting=743168"
   },
   "2c73e7e7dbad": {
    "body": "Lufkin City Council",
@@ -641,6 +1230,37 @@
    },
    "url": "https://www.cityoflufkin.com/gov/agenda_2026-04-21.pdf"
   },
+  "2c752f230b92": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "session": "regular",
+    "website_file_date": "2026-11-29T19:11-06:00"
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_09222026-38"
+  },
+  "2c8e42bd32b7": {
+   "body": "Central ISD Board of Trustees (Pollok)",
+   "facts": {
+    "meeting_date": "2026-09-30",
+    "meeting_read": {
+     "date": "2026-09-30",
+     "time": "07:30"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2291?meeting=769318"
+  },
+  "2d190375a0ca": {
+   "body": "Central ISD Board of Trustees (Pollok)",
+   "facts": {
+    "meeting_date": "2025-11-03",
+    "meeting_read": {
+     "date": "2025-11-03",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2291?meeting=706542"
+  },
   "2da1cd8a01a4": {
    "body": "Diboll ISD Board of Trustees",
    "facts": {
@@ -651,6 +1271,14 @@
     }
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=744192"
+  },
+  "2f1f8f49b883": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "session": "regular",
+    "website_file_date": "2026-11-29T19:11-06:00"
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_08252026-42"
   },
   "2f8be926a502": {
    "body": "Angelina County Commissioners Court",
@@ -685,6 +1313,25 @@
     "website_file_date": "2026-11-10T13:46-06:00"
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN111626.pdf"
+  },
+  "2f9510048baf": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-09-01",
+    "meeting_read": {
+     "date": "2026-09-01"
+    },
+    "session": "regular",
+    "website_file_date": "2026-11-29T19:11-06:00"
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_09082026-44"
   },
   "316b9f7cbdff": {
    "body": "Angelina County Commissioners Court",
@@ -802,6 +1449,18 @@
    },
    "url": "https://www.cityoflufkin.com/Government/Agendas/2026/06.02.26_Council Meeting Notice.pdf"
   },
+  "36599d96718a": {
+   "body": "Pineywoods Community Academy Board",
+   "facts": {
+    "meeting_date": "2026-02-23",
+    "meeting_read": {
+     "date": "2026-02-23",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/3043?meeting=689879"
+  },
   "37894383badf": {
    "body": "Lufkin City Council",
    "facts": {
@@ -850,6 +1509,39 @@
     "website_file_date": "2026-06-10T17:01-05:00"
    },
    "url": "https://www.cityoflufkin.com/gov/council-agenda_2025-12-02.pdf"
+  },
+  "37e204e7e69f": {
+   "body": "Angelina College Board of Trustees",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-02-17",
+       "2026-02-18",
+       "2026-02-19"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-02-20",
+    "meeting_date_in_file_name": "2026-02-20",
+    "meeting_read": {
+     "date": "2026-02-20",
+     "time": "12:00"
+    },
+    "posting_certified": {
+     "date": "2026-02-16"
+    },
+    "session": "special",
+    "website_file_date": "2026-04-22T16:28-05:00"
+   },
+   "url": "https://www.angelina.edu/wp-content/uploads/2026/04/2026-02-20-Agenda-Special-Mtg.pdf"
   },
   "3824cdab65b3": {
    "body": "Huntington ISD Board of Trustees",
@@ -945,6 +1637,65 @@
     "website_file_date": "2026-11-09T10:43-06:00"
    },
    "url": "https://www.cityoflufkin.com/Government/Agendas/Agenda 11.09.2026 (Special Called).pdf"
+  },
+  "3a71e65f0073": {
+   "body": "Central Heights ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-06-08",
+    "meeting_read": {
+     "date": "2026-06-08",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1517?meeting=747303"
+  },
+  "3a82c3beea6a": {
+   "body": "Hudson City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 2,
+      "counted": [
+       "2024-04-09",
+       "2024-04-10"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 2,
+      "counted": [
+       "2024-04-09",
+       "2024-04-10"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2024-04-11",
+    "meeting_date_in_file_name": "2024-04-11",
+    "meeting_read": {
+     "date": "2024-04-11",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2024-04-08"
+    },
+    "session": "regular",
+    "website_file_date": "2024-04-08T16:49-05:00"
+   },
+   "url": "https://hudsontx.com/documents/45/04-11-2024_Regular_Council_Meeting.pdf"
+  },
+  "3ab1b4009a3e": {
+   "body": "Hudson ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-05-21",
+    "meeting_read": {
+     "date": "2026-05-21",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1672?meeting=743142"
   },
   "3b381d85699a": {
    "body": "Lufkin City Council",
@@ -1058,6 +1809,42 @@
    },
    "url": "https://www.cityoflufkin.com/Government/Agendas/2026/Agenda 11.16.2026 (Special Called).pdf"
   },
+  "3c71b89e6afa": {
+   "body": "Martinsville ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-10-26",
+    "meeting_read": {
+     "date": "2026-10-26",
+     "time": "17:30"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1280?meeting=773372"
+  },
+  "3cdeef534099": {
+   "body": "Nacogdoches ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-03-31",
+    "meeting_read": {
+     "date": "2026-03-31",
+     "time": "17:00"
+    },
+    "session": "special"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=734614"
+  },
+  "3e08d7156d4b": {
+   "body": "Martinsville ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2025-11-17",
+    "meeting_read": {
+     "date": "2025-11-17",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1280?meeting=718504"
+  },
   "3e308cab1ed3": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -1075,6 +1862,85 @@
     "website_file_date": "2026-11-02T08:44-06:00"
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN110226.pdf"
+  },
+  "3fb4debc3d27": {
+   "body": "Douglass ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-04-02",
+    "meeting_read": {
+     "date": "2026-04-02",
+     "time": "16:15"
+    },
+    "session": "special"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2252?meeting=738452"
+  },
+  "408240d78c0d": {
+   "body": "Nacogdoches ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-05-12",
+    "meeting_read": {
+     "date": "2026-05-12",
+     "time": "17:00"
+    },
+    "session": "special"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=741386"
+  },
+  "424e1cbc9f4c": {
+   "body": "Central Heights ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2025-12-08",
+    "meeting_read": {
+     "date": "2025-12-08",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1517?meeting=719093"
+  },
+  "428dfa7981f5": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-11-03",
+    "meeting_read": {
+     "date": "2026-11-03"
+    },
+    "session": "regular",
+    "website_file_date": "2026-11-29T19:10-06:00"
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_11242026-59"
+  },
+  "42dea7c8639c": {
+   "body": "Martinsville ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-03-23",
+    "meeting_read": {
+     "date": "2026-03-23",
+     "time": "18:30"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1280?meeting=736974"
+  },
+  "45ce4c6347ac": {
+   "body": "Central Heights ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-06-22",
+    "meeting_read": {
+     "date": "2026-06-22",
+     "time": "18:00"
+    },
+    "session": "special"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1517?meeting=751066"
   },
   "4711231ab17c": {
    "body": "Angelina County Commissioners Court",
@@ -1108,6 +1974,49 @@
     "website_file_date": "2026-09-16T15:35-05:00"
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN092226.pdf"
+  },
+  "47e5f010f1d0": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-08-11",
+    "meeting_read": {
+     "date": "2026-08-11"
+    },
+    "session": "regular",
+    "website_file_date": "2026-11-29T19:11-06:00"
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_08182026-41"
+  },
+  "480b34696dd4": {
+   "body": "Hudson ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-06-18",
+    "meeting_read": {
+     "date": "2026-06-18",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1672?meeting=748876"
+  },
+  "487ac38d3aa3": {
+   "body": "Central ISD Board of Trustees (Pollok)",
+   "facts": {
+    "meeting_date": "2026-07-13",
+    "meeting_read": {
+     "date": "2026-07-13",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2291?meeting=751065"
   },
   "48a029f1d874": {
    "body": "Angelina County Commissioners Court",
@@ -1143,6 +2052,18 @@
     "website_file_date": "2026-05-20T10:07-05:00"
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN052626.pdf"
+  },
+  "48de8d48bd6c": {
+   "body": "Central Heights ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-07-13",
+    "meeting_read": {
+     "date": "2026-07-13",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1517?meeting=753972"
   },
   "49a284235f6d": {
    "body": "Lufkin City Council",
@@ -1208,6 +2129,14 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN060926.pdf"
   },
+  "4c0ab1232077": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "session": "special",
+    "website_file_date": "2026-11-29T19:10-06:00"
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_11032026-51"
+  },
   "4ebdc3ef0d9f": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -1239,6 +2168,18 @@
     "website_file_date": "2026-10-16T09:21-05:00"
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN102126.pdf"
+  },
+  "4ffe053660f1": {
+   "body": "Douglass ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-07-20",
+    "meeting_read": {
+     "date": "2026-07-20",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2252?meeting=754769"
   },
   "5125e7c9f362": {
    "body": "Angelina County Commissioners Court",
@@ -1518,6 +2459,30 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN081326.pdf"
   },
+  "6192f8489eab": {
+   "body": "Douglass ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-04-21",
+    "meeting_read": {
+     "date": "2026-04-21",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2252?meeting=740952"
+  },
+  "624b82ca93fa": {
+   "body": "Pineywoods Community Academy Board",
+   "facts": {
+    "meeting_date": "2026-06-25",
+    "meeting_read": {
+     "date": "2026-06-25",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/3043?meeting=689886"
+  },
   "6323a621adcb": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -1540,6 +2505,59 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN012226.pdf"
   },
+  "6374366bdafa": {
+   "body": "Douglass ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-08-03",
+    "meeting_read": {
+     "date": "2026-08-03",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2252?meeting=757290"
+  },
+  "63d3b28ce732": {
+   "body": "Angelina College Board of Trustees",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-02-04",
+       "2026-02-05",
+       "2026-02-06"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-02-09",
+    "meeting_date_in_file_name": "2026-02-09",
+    "meeting_read": {
+     "date": "2026-02-09",
+     "time": "17:30"
+    },
+    "posting_certified": {
+     "date": "2026-02-03"
+    },
+    "session": "regular",
+    "website_file_date": "2026-04-22T16:28-05:00"
+   },
+   "url": "https://www.angelina.edu/wp-content/uploads/2026/04/2026-02-09-Agenda-for-BOT-Mtg.pdf"
+  },
+  "63f8864d3a2b": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "session": "regular",
+    "website_file_date": "2026-11-29T19:11-06:00"
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_09152026-1"
+  },
   "65c1c3aa2eac": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -1560,6 +2578,37 @@
     "website_file_date": "2026-08-05T14:19-05:00"
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN081126.pdf"
+  },
+  "65e9c0545f30": {
+   "body": "Pineywoods Community Academy Board",
+   "facts": {
+    "meeting_date": "2026-01-22",
+    "meeting_read": {
+     "date": "2026-01-22",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/3043?meeting=689878"
+  },
+  "67108043eaa7": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-10-13",
+    "meeting_read": {
+     "date": "2026-10-13"
+    },
+    "session": "regular",
+    "website_file_date": "2026-11-29T19:10-06:00"
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_10272026-48"
   },
   "67f4e39626ae": {
    "body": "Pineywoods Groundwater Conservation District",
@@ -1585,6 +2634,18 @@
    },
    "url": "https://www.pgcd.org/uploads/media/Agenda-8-04-2025.pdf"
   },
+  "68bcdf805075": {
+   "body": "Nacogdoches ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-03-26",
+    "meeting_read": {
+     "date": "2026-03-26",
+     "time": "17:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=733836"
+  },
   "69884c2f9614": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -1607,6 +2668,65 @@
     "website_file_date": "2026-09-01T14:28-05:00"
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN090826.pdf"
+  },
+  "69deef4969ef": {
+   "body": "Angelina College Board of Trustees",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 8,
+      "counted": [
+       "2026-08-25",
+       "2026-08-26",
+       "2026-08-27",
+       "2026-08-28",
+       "2026-08-31",
+       "2026-09-01",
+       "2026-09-02",
+       "2026-09-03"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 8,
+      "counted": [
+       "2026-08-25",
+       "2026-08-26",
+       "2026-08-27",
+       "2026-08-28",
+       "2026-08-31",
+       "2026-09-01",
+       "2026-09-02",
+       "2026-09-03"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-09-04",
+    "meeting_date_in_file_name": "2026-09-04",
+    "meeting_read": {
+     "date": "2026-09-04",
+     "time": "12:00"
+    },
+    "posting_certified": {
+     "date": "2026-08-24"
+    },
+    "session": "regular",
+    "website_file_date": "2026-08-24T14:21-05:00"
+   },
+   "url": "https://www.angelina.edu/wp-content/uploads/2026/08/2026-09-04-Agenda-Tax-Rate-Hearing-2.pdf"
+  },
+  "69e525384ce1": {
+   "body": "Douglass ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-08-31",
+    "meeting_read": {
+     "date": "2026-08-31",
+     "time": "18:10"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2252?meeting=763057"
   },
   "6e8d0e1efadc": {
    "body": "Angelina County Commissioners Court",
@@ -1639,6 +2759,51 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN041426.pdf"
   },
+  "6f97b9440d4f": {
+   "body": "Nacogdoches ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-05-28",
+    "meeting_read": {
+     "date": "2026-05-28",
+     "time": "17:00"
+    },
+    "session": "special"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=747011"
+  },
+  "7052f33f31fa": {
+   "body": "Diboll City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-07-09",
+       "2026-07-10",
+       "2026-07-13"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 1,
+      "counted": [
+       "2026-07-13"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-07-14",
+    "meeting_read": {
+     "date": "2026-07-14",
+     "time": "10:00"
+    },
+    "posting_certified": {
+     "date": "2026-07-08"
+    },
+    "website_file_date": "2026-07-10T14:36-05:00"
+   },
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/2026_Budget_Workshop_AGENDA_Packet.pdf"
+  },
   "70635bbb3a63": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -1669,6 +2834,95 @@
     "website_file_date": "2026-04-23T12:41-05:00"
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN042826.pdf"
+  },
+  "70716d1c1470": {
+   "body": "Central ISD Board of Trustees (Pollok)",
+   "facts": {
+    "meeting_date": "2026-08-17",
+    "meeting_read": {
+     "date": "2026-08-17",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2291?meeting=757010"
+  },
+  "71f449a53867": {
+   "body": "Hudson City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2024-08-19",
+    "meeting_date_in_file_name": "2024-08-19",
+    "meeting_read": {
+     "date": "2024-08-19",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2024-08-16"
+    },
+    "session": "special",
+    "website_file_date": "2024-08-16T15:03-05:00"
+   },
+   "url": "https://hudsontx.com/documents/45/08-19-2024_SPECIAL_CALLED_MEETING.pdf"
+  },
+  "729a2afaeec4": {
+   "body": "Diboll City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 4,
+      "counted": [
+       "2026-04-08",
+       "2026-04-09",
+       "2026-04-10",
+       "2026-04-13"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 1,
+      "counted": [
+       "2026-04-13"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-04-14",
+    "meeting_date_in_file_name": "2026-04-14",
+    "meeting_read": {
+     "date": "2026-04-14",
+     "time": "17:15"
+    },
+    "posting_certified": {
+     "date": "2026-04-07"
+    },
+    "session": "regular",
+    "website_file_date": "2026-04-10T13:02-05:00"
+   },
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/April_14_2026_Agenda_Packet.pdf"
+  },
+  "74366d0ab10f": {
+   "body": "Central ISD Board of Trustees (Pollok)",
+   "facts": {
+    "meeting_date": "2026-08-03",
+    "meeting_read": {
+     "date": "2026-08-03",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2291?meeting=757009"
   },
   "74aeaae28b7a": {
    "body": "Angelina County Commissioners Court",
@@ -1703,6 +2957,70 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN121225.pdf"
   },
+  "7753887f7d5c": {
+   "body": "Central ISD Board of Trustees (Pollok)",
+   "facts": {
+    "meeting_date": "2025-09-08",
+    "meeting_read": {
+     "date": "2025-09-08",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2291?meeting=706521"
+  },
+  "7804500c4b44": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-09-22",
+    "meeting_read": {
+     "date": "2026-09-22"
+    },
+    "session": "regular",
+    "website_file_date": "2026-11-29T19:11-06:00"
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_09222026-39"
+  },
+  "781ebe75d233": {
+   "body": "Hudson City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 1,
+      "counted": [
+       "2024-06-24"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 1,
+      "counted": [
+       "2024-06-24"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2024-06-25",
+    "meeting_date_in_file_name": "2024-06-25",
+    "meeting_read": {
+     "date": "2024-06-25",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2024-06-21"
+    },
+    "session": "special",
+    "website_file_date": "2024-06-21T15:31-05:00"
+   },
+   "url": "https://hudsontx.com/documents/45/06-25-2024_SPECIAL_CALLED_MEETING.pdf"
+  },
   "7aa7681a0640": {
    "body": "Pineywoods Groundwater Conservation District",
    "facts": {
@@ -1722,6 +3040,30 @@
     "website_file_date": "2025-03-19T10:40-05:00"
    },
    "url": "https://www.pgcd.org/uploads/media/Agenda-3-25-2025.pdf"
+  },
+  "7b69be9055df": {
+   "body": "Pineywoods Community Academy Board",
+   "facts": {
+    "meeting_date": "2026-05-28",
+    "meeting_read": {
+     "date": "2026-05-28",
+     "time": "17:30"
+    },
+    "session": "special"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/3043?meeting=747329"
+  },
+  "7c11f73d2059": {
+   "body": "Hudson ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-01-22",
+    "meeting_read": {
+     "date": "2026-01-22",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1672?meeting=726483"
   },
   "7cff7b6d4517": {
    "body": "Lufkin City Council",
@@ -1808,6 +3150,49 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN101326.pdf"
   },
+  "7dbc7b9bae03": {
+   "body": "Martinsville ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-08-10",
+    "meeting_read": {
+     "date": "2026-08-10",
+     "time": "18:45"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1280?meeting=759229"
+  },
+  "7e97f7065d52": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-10-27",
+    "meeting_read": {
+     "date": "2026-10-27"
+    },
+    "session": "regular",
+    "website_file_date": "2026-11-29T19:10-06:00"
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_11102026-54"
+  },
+  "7f63635cc036": {
+   "body": "Pineywoods Community Academy Board",
+   "facts": {
+    "meeting_date": "2026-03-30",
+    "meeting_read": {
+     "date": "2026-03-30",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/3043?meeting=689882"
+  },
   "7ff044f26e94": {
    "body": "Diboll ISD Board of Trustees",
    "facts": {
@@ -1818,6 +3203,87 @@
     }
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=760265"
+  },
+  "82c32127afde": {
+   "body": "Hudson City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 2,
+      "counted": [
+       "2024-08-06",
+       "2024-08-07"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 2,
+      "counted": [
+       "2024-08-06",
+       "2024-08-07"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2024-08-08",
+    "meeting_read": {
+     "date": "2024-08-08",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2024-08-05"
+    },
+    "session": "regular",
+    "website_file_date": "2024-08-05T16:43-05:00"
+   },
+   "url": "https://hudsontx.com/documents/45/20240808_Regular_Council_Meeting.pdf"
+  },
+  "831daab2fa48": {
+   "body": "Martinsville ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-02-16",
+    "meeting_read": {
+     "date": "2026-02-16",
+     "time": "18:30"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1280?meeting=731362"
+  },
+  "83b9d8c7d7f8": {
+   "body": "Nacogdoches ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-11-19",
+    "meeting_read": {
+     "date": "2026-11-19",
+     "time": "17:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=773180"
+  },
+  "83bb5599b85a": {
+   "body": "Nacogdoches ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-02-19",
+    "meeting_read": {
+     "date": "2026-02-19",
+     "time": "17:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=729624"
+  },
+  "83e929c40335": {
+   "body": "Pineywoods Community Academy Board",
+   "facts": {
+    "meeting_date": "2026-04-13",
+    "meeting_read": {
+     "date": "2026-04-13",
+     "time": "17:30"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/3043?meeting=689884"
   },
   "85f3d46dd2c0": {
    "body": "Huntington ISD Board of Trustees",
@@ -1876,6 +3342,42 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN102825.pdf"
   },
+  "8887959b9a13": {
+   "body": "Douglass ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-05-18",
+    "meeting_read": {
+     "date": "2026-05-18",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2252?meeting=745345"
+  },
+  "89d50811c15d": {
+   "body": "Central Heights ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-04-13",
+    "meeting_read": {
+     "date": "2026-04-13",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1517?meeting=737598"
+  },
+  "8a0bbf0b5c7d": {
+   "body": "Nacogdoches ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-05-21",
+    "meeting_read": {
+     "date": "2026-05-21",
+     "time": "17:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=742043"
+  },
   "8a2895bf5353": {
    "body": "Pineywoods Groundwater Conservation District",
    "facts": {
@@ -1898,6 +3400,18 @@
     "website_file_date": "2026-08-19T16:01-05:00"
    },
    "url": "https://www.pgcd.org/uploads/media/Agenda-8-24-26.pdf"
+  },
+  "8ab90cc1fcad": {
+   "body": "Pineywoods Community Academy Board",
+   "facts": {
+    "meeting_date": "2026-10-26",
+    "meeting_read": {
+     "date": "2026-10-26",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/3043?meeting=751993"
   },
   "8bcd78a7025e": {
    "body": "Pineywoods Groundwater Conservation District",
@@ -1939,6 +3453,41 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=766635"
   },
+  "8c635419efbb": {
+   "body": "Diboll City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-06-04",
+       "2026-06-05",
+       "2026-06-08"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 1,
+      "counted": [
+       "2026-06-08"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-06-09",
+    "meeting_date_in_file_name": "2026-06-09",
+    "meeting_read": {
+     "date": "2026-06-09",
+     "time": "17:15"
+    },
+    "posting_certified": {
+     "date": "2026-06-03"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-05T14:19-05:00"
+   },
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/June_9_2026_Agenda_Packet.pdf"
+  },
   "8de5ea87699b": {
    "body": "Huntington ISD Board of Trustees",
    "facts": {
@@ -1950,6 +3499,73 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=741468"
+  },
+  "8de9fbfe1f9c": {
+   "body": "Central Heights ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-09-14",
+    "meeting_read": {
+     "date": "2026-09-14",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1517?meeting=763719"
+  },
+  "8e464152c452": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-09-22",
+    "meeting_read": {
+     "date": "2026-09-22"
+    },
+    "session": "regular",
+    "website_file_date": "2026-11-29T19:11-06:00"
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_09292026-46"
+  },
+  "8e60eb36dff6": {
+   "body": "Nacogdoches ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-04-16",
+    "meeting_read": {
+     "date": "2026-04-16",
+     "time": "17:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=738367"
+  },
+  "8fc9fa67ebd1": {
+   "body": "Nacogdoches ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-08-20",
+    "meeting_read": {
+     "date": "2026-08-20",
+     "time": "17:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=757909"
+  },
+  "8fd07e12640b": {
+   "body": "Central ISD Board of Trustees (Pollok)",
+   "facts": {
+    "meeting_date": "2026-03-02",
+    "meeting_read": {
+     "date": "2026-03-02",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2291?meeting=717424"
   },
   "928c430c5bc4": {
    "body": "Angelina County Commissioners Court",
@@ -1987,6 +3603,18 @@
     "website_file_date": "2025-11-10T12:29-06:00"
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN111725.pdf"
+  },
+  "92d5ebdc6d5a": {
+   "body": "Hudson ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-06-02",
+    "meeting_read": {
+     "date": "2026-06-02",
+     "time": "18:00"
+    },
+    "session": "special"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1672?meeting=748184"
   },
   "935e6225ebdc": {
    "body": "Lufkin City Council",
@@ -2053,6 +3681,77 @@
     "website_file_date": "2026-06-16T12:21-05:00"
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN062326.pdf"
+  },
+  "966d6c9304ba": {
+   "body": "Hudson City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 2,
+      "counted": [
+       "2024-10-15",
+       "2024-10-16"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2024-10-14",
+       "2024-10-15",
+       "2024-10-16"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2024-10-17",
+    "meeting_read": {
+     "date": "2024-10-17",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2024-10-14"
+    },
+    "session": "regular",
+    "website_file_date": "2024-10-11T17:22-05:00"
+   },
+   "url": "https://hudsontx.com/documents/45/20241710_City_of_Hudson_Regular_Council_Meeting.pdf"
+  },
+  "971d111bf55a": {
+   "body": "Diboll City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 2,
+      "counted": [
+       "2026-09-03",
+       "2026-09-04"
+      ],
+      "holidays_skipped": {
+       "2026-09-07": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {
+       "2026-09-07": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     }
+    },
+    "meeting_date": "2026-09-08",
+    "meeting_date_in_file_name": "2026-09-08",
+    "meeting_read": {
+     "date": "2026-09-08",
+     "time": "17:15"
+    },
+    "posting_certified": {
+     "date": "2026-09-02"
+    },
+    "session": "regular",
+    "website_file_date": "2026-09-04T16:13-05:00"
+   },
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/SEPTEMBER_08_2026_AGENDA_PACKET.pdf"
   },
   "99425539ab0d": {
    "body": "Lufkin City Council",
@@ -2121,6 +3820,18 @@
    },
    "url": "https://www.pgcd.org/uploads/media/2026-11-18-Agenda.pdf"
   },
+  "9caff84da92a": {
+   "body": "Pineywoods Community Academy Board",
+   "facts": {
+    "meeting_date": "2025-12-15",
+    "meeting_read": {
+     "date": "2025-12-15",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/3043?meeting=689876"
+  },
   "9d52a515c9c5": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -2153,6 +3864,61 @@
     "website_file_date": "2025-12-03T12:39-06:00"
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN120925.pdf"
+  },
+  "9d6b5df2176b": {
+   "body": "Hudson ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-09-17",
+    "meeting_read": {
+     "date": "2026-09-17",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1672?meeting=765447"
+  },
+  "9e4f0894be91": {
+   "body": "Diboll City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-10-08",
+       "2026-10-09",
+       "2026-10-12"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 1,
+      "counted": [
+       "2026-10-12"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-10-13",
+    "meeting_date_in_file_name": "2026-10-13",
+    "meeting_read": {
+     "date": "2026-10-13",
+     "time": "17:15"
+    },
+    "posting_certified": {
+     "date": "2026-10-07"
+    },
+    "session": "regular",
+    "website_file_date": "2026-10-09T14:41-05:00"
+   },
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/OCTOBER_13_2026_AGENDA_PACKET.pdf"
+  },
+  "9f65f6c92a5b": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "emergency_cited": true,
+    "website_file_date": "2026-11-29T19:10-06:00"
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_10272026-49"
   },
   "9fe2706a38bb": {
    "body": "Angelina County Commissioners Court",
@@ -2210,6 +3976,104 @@
     "website_file_date": "2025-11-21T15:33-06:00"
    },
    "url": "https://www.pgcd.org/uploads/media/Agenda-12-01-2025.pdf"
+  },
+  "a18a4d4e6851": {
+   "body": "Central Heights ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-08-03",
+    "meeting_read": {
+     "date": "2026-08-03",
+     "time": "18:00"
+    },
+    "session": "special"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1517?meeting=756182"
+  },
+  "a20e328633d0": {
+   "body": "Martinsville ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-09-21",
+    "meeting_read": {
+     "date": "2026-09-21",
+     "time": "18:30"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1280?meeting=765749"
+  },
+  "a262bb9755eb": {
+   "body": "Angelina College Board of Trustees",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-08-14",
+       "2026-08-17",
+       "2026-08-18"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-08-14",
+       "2026-08-17",
+       "2026-08-18"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-08-19",
+    "meeting_date_in_file_name": "2026-08-19",
+    "meeting_read": {
+     "date": "2026-08-19",
+     "time": "11:00"
+    },
+    "posting_certified": {
+     "date": "2026-08-13"
+    },
+    "session": "regular",
+    "website_file_date": "2026-08-13T10:49-05:00"
+   },
+   "url": "https://www.angelina.edu/wp-content/uploads/2026/08/2026-08-19-Amended-Agenda-Regular-Meeting.pdf"
+  },
+  "a3f2a49ae829": {
+   "body": "Angelina College Board of Trustees",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-04-27",
+       "2026-04-28",
+       "2026-04-29"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-04-27",
+       "2026-04-28",
+       "2026-04-29"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-04-30",
+    "meeting_date_in_file_name": "2026-04-30",
+    "meeting_read": {
+     "date": "2026-04-30",
+     "time": "17:30"
+    },
+    "posting_certified": {
+     "date": "2026-04-24"
+    },
+    "session": "special",
+    "website_file_date": "2026-04-24T08:40-05:00"
+   },
+   "url": "https://www.angelina.edu/wp-content/uploads/2026/04/2026-04-30-Agenda-Special-Mtg.pdf"
   },
   "a40392755d2a": {
    "body": "Pineywoods Groundwater Conservation District",
@@ -2316,6 +4180,41 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN083126.pdf"
   },
+  "a8a4b707ec11": {
+   "body": "Diboll City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-01-08",
+       "2026-01-09",
+       "2026-01-12"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 1,
+      "counted": [
+       "2026-01-12"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-01-13",
+    "meeting_date_in_file_name": "2026-01-13",
+    "meeting_read": {
+     "date": "2026-01-13",
+     "time": "17:15"
+    },
+    "posting_certified": {
+     "date": "2026-01-07"
+    },
+    "session": "regular",
+    "website_file_date": "2026-01-09T14:23-06:00"
+   },
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/January_13_2026_Agenda_Packet.pdf"
+  },
   "aa0c8baac57b": {
    "body": "Pineywoods Groundwater Conservation District",
    "facts": {
@@ -2402,6 +4301,42 @@
    },
    "url": "https://www.cityoflufkin.com/Government/Notice of Potential Quorums/Notice of Potential Quorum _10.15.2026 (capa).pdf"
   },
+  "aa611be61aaf": {
+   "body": "Douglass ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-06-15",
+    "meeting_read": {
+     "date": "2026-06-15",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2252?meeting=749004"
+  },
+  "ab2af7cf52b0": {
+   "body": "Douglass ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-04-16",
+    "meeting_read": {
+     "date": "2026-04-16",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2252?meeting=739602"
+  },
+  "ac245aceff23": {
+   "body": "Hudson ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-04-16",
+    "meeting_read": {
+     "date": "2026-04-16",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1672?meeting=738912"
+  },
   "ad2b84264be1": {
    "body": "Diboll ISD Board of Trustees",
    "facts": {
@@ -2413,6 +4348,74 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=745549"
   },
+  "ad5dfa114197": {
+   "body": "Angelina College Board of Trustees",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-04-15",
+       "2026-04-16",
+       "2026-04-17"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-04-15",
+       "2026-04-16",
+       "2026-04-17"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-04-20",
+    "meeting_date_in_file_name": "2026-04-20",
+    "meeting_read": {
+     "date": "2026-04-20",
+     "time": "17:30"
+    },
+    "posting_certified": {
+     "date": "2026-04-14"
+    },
+    "session": "regular",
+    "website_file_date": "2026-04-14T11:02-05:00"
+   },
+   "url": "https://www.angelina.edu/wp-content/uploads/2026/04/2026-04-20-Agenda-Regular-Meeting-1.pdf"
+  },
+  "ad8483b65263": {
+   "body": "Hudson City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 2,
+      "counted": [
+       "2024-11-12",
+       "2024-11-13"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2024-11-14",
+    "meeting_read": {
+     "date": "2024-11-14",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2024-11-11"
+    },
+    "session": "regular",
+    "website_file_date": "2024-12-09T15:15-06:00"
+   },
+   "url": "https://hudsontx.com/documents/45/20241411_City_of_Hudson_Regular_Council_Meeting.pdf"
+  },
   "ade25a645b3d": {
    "body": "Diboll ISD Board of Trustees",
    "facts": {
@@ -2423,6 +4426,100 @@
     }
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=762483"
+  },
+  "ae9e9700c2ef": {
+   "body": "Central Heights ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2025-11-10",
+    "meeting_read": {
+     "date": "2025-11-10",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1517?meeting=716318"
+  },
+  "b0e94031948f": {
+   "body": "Hudson City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 2,
+      "counted": [
+       "2024-05-07",
+       "2024-05-08"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 2,
+      "counted": [
+       "2024-05-07",
+       "2024-05-08"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2024-05-09",
+    "meeting_date_in_file_name": "2024-05-09",
+    "meeting_read": {
+     "date": "2024-05-09",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2024-05-06"
+    },
+    "session": "regular",
+    "website_file_date": "2024-05-06T17:14-05:00"
+   },
+   "url": "https://hudsontx.com/documents/45/05-09-2024_Regular_Council_Meeting.pdf"
+  },
+  "b11de8b570c8": {
+   "body": "Hudson City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 2,
+      "counted": [
+       "2024-01-09",
+       "2024-01-10"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 2,
+      "counted": [
+       "2024-01-09",
+       "2024-01-10"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2024-01-11",
+    "meeting_date_in_file_name": "2024-01-11",
+    "meeting_read": {
+     "date": "2024-01-11",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2024-01-08"
+    },
+    "session": "regular",
+    "website_file_date": "2024-01-08T17:12-06:00"
+   },
+   "url": "https://hudsontx.com/documents/45/01-11-2024_Regular_Council_Meeting.pdf"
+  },
+  "b2f49a9c4788": {
+   "body": "Central Heights ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-05-11",
+    "meeting_read": {
+     "date": "2026-05-11",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1517?meeting=741575"
   },
   "b401e1c9e275": {
    "body": "Lufkin City Council",
@@ -2465,6 +4562,26 @@
     "website_file_date": "2026-06-10T17:01-05:00"
    },
    "url": "https://www.cityoflufkin.com/Government/Agendas/Notice of Council Meeting 121625.pdf"
+  },
+  "b4507f42a21d": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "session": "regular",
+    "website_file_date": "2026-11-29T19:11-06:00"
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_09152026-45"
+  },
+  "b554403495eb": {
+   "body": "Martinsville ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-04-20",
+    "meeting_read": {
+     "date": "2026-04-20",
+     "time": "18:30"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1280?meeting=740817"
   },
   "b609c49e0a34": {
    "body": "Angelina County Commissioners Court",
@@ -2518,6 +4635,18 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN112426.pdf"
   },
+  "b6f99021ff29": {
+   "body": "Nacogdoches ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-04-28",
+    "meeting_read": {
+     "date": "2026-04-28",
+     "time": "17:00"
+    },
+    "session": "special"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=741339"
+  },
   "b8c11aba6b98": {
    "body": "Lufkin City Council",
    "facts": {
@@ -2560,6 +4689,40 @@
     "website_file_date": "2026-06-10T17:01-05:00"
    },
    "url": "https://www.cityoflufkin.com/Government/Agendas/2026/02.03.26_Council Meeting Notice.pdf"
+  },
+  "b8e06faea4a1": {
+   "body": "Diboll City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2006-09-19",
+    "meeting_date_in_file_name": "2006-09-19",
+    "meeting_read": {
+     "date": "2026-05-19",
+     "note": true,
+     "time": "17:15"
+    },
+    "session": "special",
+    "website_file_date": "2026-05-15T10:08-05:00"
+   },
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/Agenda_Packet_09-19-2006__SPECIAL_CALLED_MEETING.pdf"
+  },
+  "b92ab9b8ce1f": {
+   "body": "Pineywoods Community Academy Board",
+   "facts": {
+    "meeting_date": "2026-07-27",
+    "meeting_read": {
+     "date": "2026-07-27",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/3043?meeting=751985"
   },
   "b9ca50a660ea": {
    "body": "Lufkin City Council",
@@ -2615,6 +4778,30 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=738320"
   },
+  "bb5076366961": {
+   "body": "Martinsville ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2025-10-27",
+    "meeting_read": {
+     "date": "2025-10-27",
+     "time": "18:30"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1280?meeting=714798"
+  },
+  "bca9c49e1fce": {
+   "body": "Pineywoods Community Academy Board",
+   "facts": {
+    "meeting_date": "2026-11-16",
+    "meeting_read": {
+     "date": "2026-11-16",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/3043?meeting=751994"
+  },
   "bd1a337622a1": {
    "body": "Diboll ISD Board of Trustees",
    "facts": {
@@ -2625,6 +4812,30 @@
     }
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=755940"
+  },
+  "bdb6acb9092d": {
+   "body": "Central Heights ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-08-24",
+    "meeting_read": {
+     "date": "2026-08-24",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1517?meeting=760845"
+  },
+  "bdc93ef873bf": {
+   "body": "Nacogdoches ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-01-22",
+    "meeting_read": {
+     "date": "2026-01-22",
+     "time": "17:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=723965"
   },
   "bdf2aba30ee3": {
    "body": "Pineywoods Groundwater Conservation District",
@@ -2701,6 +4912,18 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=735049"
   },
+  "bf33da1669b7": {
+   "body": "Douglass ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-11-16",
+    "meeting_read": {
+     "date": "2026-11-16",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2252?meeting=777428"
+  },
   "bf414d87a04a": {
    "body": "Diboll ISD Board of Trustees",
    "facts": {
@@ -2712,6 +4935,41 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=745854"
+  },
+  "bfc4c8f2dd85": {
+   "body": "Diboll City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-07-09",
+       "2026-07-10",
+       "2026-07-13"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 1,
+      "counted": [
+       "2026-07-13"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-07-14",
+    "meeting_date_in_file_name": "2026-07-14",
+    "meeting_read": {
+     "date": "2026-07-14",
+     "time": "17:15"
+    },
+    "posting_certified": {
+     "date": "2026-07-08"
+    },
+    "session": "regular",
+    "website_file_date": "2026-07-10T15:56-05:00"
+   },
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/July_14_2026_Agenda_Packet.pdf"
   },
   "c0223a0760b5": {
    "body": "Angelina County Commissioners Court",
@@ -2734,6 +4992,18 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN082526.pdf"
   },
+  "c085573fdaec": {
+   "body": "Martinsville ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-08-24",
+    "meeting_read": {
+     "date": "2026-08-24",
+     "time": "18:15"
+    },
+    "session": "special"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1280?meeting=761934"
+  },
   "c1e0ecd5de16": {
    "body": "Huntington ISD Board of Trustees",
    "facts": {
@@ -2745,6 +5015,42 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=723575"
+  },
+  "c53a5cce3b03": {
+   "body": "Central ISD Board of Trustees (Pollok)",
+   "facts": {
+    "meeting_date": "2026-06-08",
+    "meeting_read": {
+     "date": "2026-06-08",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2291?meeting=745988"
+  },
+  "c60159b86828": {
+   "body": "Nacogdoches ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-10-15",
+    "meeting_read": {
+     "date": "2026-10-15",
+     "time": "17:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=768925"
+  },
+  "c71f185253c8": {
+   "body": "Pineywoods Community Academy Board",
+   "facts": {
+    "meeting_date": "2026-04-27",
+    "meeting_read": {
+     "date": "2026-04-27",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/3043?meeting=689883"
   },
   "c82b4eec2b95": {
    "body": "Angelina County Commissioners Court",
@@ -2777,6 +5083,27 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN012726.pdf"
   },
+  "cb33f2c51518": {
+   "body": "Angelina College Board of Trustees",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2025-09-22",
+    "meeting_date_in_file_name": "2025-09-22",
+    "meeting_read": {
+     "date": "2025-09-22",
+     "time": "17:30"
+    },
+    "session": "regular",
+    "website_file_date": "2026-04-01T11:23-05:00"
+   },
+   "url": "https://www.angelina.edu/wp-content/uploads/2026/04/2025-09-22-Agenda-Regular-Mtg.pdf"
+  },
   "cb36aa43ebf1": {
    "body": "Huntington ISD Board of Trustees",
    "facts": {
@@ -2788,6 +5115,62 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=718604"
+  },
+  "cc88b9ea2c11": {
+   "body": "Douglass ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-04-06",
+    "meeting_read": {
+     "date": "2026-04-06",
+     "time": "07:00"
+    },
+    "session": "special"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2252?meeting=738676"
+  },
+  "ccbeeba38311": {
+   "body": "Hudson City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 2,
+      "counted": [
+       "2024-04-16",
+       "2024-04-17"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2024-04-18",
+    "meeting_date_in_file_name": "2024-04-18",
+    "meeting_read": {
+     "date": "2024-04-18",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2024-04-15"
+    },
+    "session": "special",
+    "website_file_date": "2024-04-19T08:21-05:00"
+   },
+   "url": "https://hudsontx.com/documents/45/04-18-2024_SPECIAL_CALLED_MEETING.pdf"
+  },
+  "d019a2791f92": {
+   "body": "Douglass ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-09-21",
+    "meeting_read": {
+     "date": "2026-09-21",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2252?meeting=766943"
   },
   "d0c744025f68": {
    "body": "Angelina County Commissioners Court",
@@ -2821,6 +5204,87 @@
     "website_file_date": "2025-11-19T12:35-06:00"
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN112525.pdf"
+  },
+  "d1ef9ffeeece": {
+   "body": "Central ISD Board of Trustees (Pollok)",
+   "facts": {
+    "meeting_date": "2025-12-08",
+    "meeting_read": {
+     "date": "2025-12-08",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2291?meeting=717418"
+  },
+  "d2154a11ace8": {
+   "body": "Diboll City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-05-07",
+       "2026-05-08",
+       "2026-05-11"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-05-12",
+    "meeting_date_in_file_name": "2026-05-12",
+    "meeting_read": {
+     "date": "2026-05-12",
+     "time": "17:15"
+    },
+    "posting_certified": {
+     "date": "2026-05-06"
+    },
+    "session": "regular",
+    "website_file_date": "2026-05-12T09:13-05:00"
+   },
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/May_12_2026_Agenda_Packet(1).pdf"
+  },
+  "d261a09f0858": {
+   "body": "Martinsville ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-01-19",
+    "meeting_read": {
+     "date": "2026-01-19",
+     "time": "18:30"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1280?meeting=726703"
+  },
+  "d486a3c510e9": {
+   "body": "Central ISD Board of Trustees (Pollok)",
+   "facts": {
+    "meeting_date": "2026-02-09",
+    "meeting_read": {
+     "date": "2026-02-09",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2291?meeting=717422"
+  },
+  "d4cad3885fd3": {
+   "body": "Douglass ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-05-26",
+    "meeting_read": {
+     "date": "2026-05-26",
+     "time": "07:30"
+    },
+    "session": "special"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2252?meeting=747380"
   },
   "d6082757eeec": {
    "body": "Angelina County Commissioners Court",
@@ -2879,6 +5343,114 @@
    },
    "url": "https://www.pgcd.org/uploads/media/Agenda-11-03-2025.pdf"
   },
+  "d7bf6b0f3bc4": {
+   "body": "Nacogdoches ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-06-18",
+    "meeting_read": {
+     "date": "2026-06-18",
+     "time": "17:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=748125"
+  },
+  "d8f843f2b1d0": {
+   "body": "Angelina College Board of Trustees",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 7,
+      "counted": [
+       "2025-11-24",
+       "2025-11-25",
+       "2025-11-26",
+       "2025-12-01",
+       "2025-12-02",
+       "2025-12-03",
+       "2025-12-04"
+      ],
+      "holidays_skipped": {
+       "2025-11-27": "Texas state holiday (state offices closed); this body's own closure list not yet",
+       "2025-11-28": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     }
+    },
+    "meeting_date": "2025-12-05",
+    "meeting_date_in_file_name": "2025-12-05",
+    "meeting_read": {
+     "date": "2025-12-05",
+     "time": "12:00"
+    },
+    "website_file_date": "2025-11-22T11:23-06:00"
+   },
+   "url": "https://www.angelina.edu/wp-content/uploads/2025/11/2025-12-05-Agenda-Finance-Committee.pdf"
+  },
+  "da18982068f3": {
+   "body": "Hudson City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 2,
+      "counted": [
+       "2024-06-11",
+       "2024-06-12"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 2,
+      "counted": [
+       "2024-06-11",
+       "2024-06-12"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2024-06-13",
+    "meeting_read": {
+     "date": "2024-06-13",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2024-06-10"
+    },
+    "session": "regular",
+    "website_file_date": "2024-06-10T11:16-05:00"
+   },
+   "url": "https://hudsontx.com/documents/45/20240613_Regular_Council_Meeting.pdf"
+  },
+  "da1cf808da17": {
+   "body": "Pineywoods Community Academy Board",
+   "facts": {
+    "meeting_date": "2026-08-17",
+    "meeting_read": {
+     "date": "2026-08-17",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/3043?meeting=751989"
+  },
+  "daa217530a72": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-08-25",
+    "meeting_read": {
+     "date": "2026-08-25"
+    },
+    "session": "regular",
+    "website_file_date": "2026-11-29T19:11-06:00"
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_08252026-43"
+  },
   "dacdae2005f9": {
    "body": "Huntington ISD Board of Trustees",
    "facts": {
@@ -2890,6 +5462,43 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=761345"
+  },
+  "dd5f9a53b6b8": {
+   "body": "Angelina College Board of Trustees",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-03-26",
+       "2026-03-27",
+       "2026-03-30"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-03-31",
+    "meeting_date_in_file_name": "2026-03-31",
+    "meeting_read": {
+     "date": "2026-03-31",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-03-25T16:30-05:00"
+   },
+   "url": "https://www.angelina.edu/wp-content/uploads/2026/03/2026-03-31-Agenda-Policy-Review-Committee.pdf"
+  },
+  "de32ee156ae0": {
+   "body": "Hudson ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2025-12-18",
+    "meeting_read": {
+     "date": "2025-12-18",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1672?meeting=722024"
   },
   "de640a0a3e25": {
    "body": "Angelina County Commissioners Court",
@@ -2923,6 +5532,30 @@
     "website_file_date": "2026-01-07T13:18-06:00"
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN011326.pdf"
+  },
+  "de8827026a55": {
+   "body": "Central ISD Board of Trustees (Pollok)",
+   "facts": {
+    "meeting_date": "2026-05-11",
+    "meeting_read": {
+     "date": "2026-05-11",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2291?meeting=734959"
+  },
+  "df22a0a7f76d": {
+   "body": "Hudson ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-10-26",
+    "meeting_read": {
+     "date": "2026-10-26",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1672?meeting=768410"
   },
   "e039a4d2eab5": {
    "body": "Lufkin City Council",
@@ -3032,6 +5665,89 @@
    },
    "url": "https://www.cityoflufkin.com/Government/Notice of Potential Quorums/Notice of Potential Quorum _10.03.2026.pdf"
   },
+  "e4317d70fa30": {
+   "body": "Diboll City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-02-05",
+       "2026-02-06",
+       "2026-02-09"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 1,
+      "counted": [
+       "2026-02-09"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-02-10",
+    "meeting_date_in_file_name": "2026-02-10",
+    "meeting_read": {
+     "date": "2026-02-10",
+     "time": "17:15"
+    },
+    "posting_certified": {
+     "date": "2026-02-04"
+    },
+    "session": "regular",
+    "website_file_date": "2026-02-06T13:19-06:00"
+   },
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/February_10_2026_Agenda_Packet.pdf"
+  },
+  "e509efc0fca0": {
+   "body": "Central Heights ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-02-09",
+    "meeting_read": {
+     "date": "2026-02-09",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1517?meeting=727282"
+  },
+  "e50c76847ba9": {
+   "body": "Hudson ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-08-20",
+    "meeting_read": {
+     "date": "2026-08-20",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1672?meeting=755754"
+  },
+  "e5514b903136": {
+   "body": "Hudson ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-08-31",
+    "meeting_read": {
+     "date": "2026-08-31",
+     "time": "18:00"
+    },
+    "session": "special"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1672?meeting=762263"
+  },
+  "e7c3576d034a": {
+   "body": "Central Heights ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-03-16",
+    "meeting_read": {
+     "date": "2026-03-16",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1517?meeting=732159"
+  },
   "eaca59723509": {
    "body": "Lufkin City Council",
    "facts": {
@@ -3124,6 +5840,18 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN112125.pdf"
   },
+  "eb71bf05cd6f": {
+   "body": "Pineywoods Community Academy Board",
+   "facts": {
+    "meeting_date": "2026-02-09",
+    "meeting_read": {
+     "date": "2026-02-09",
+     "time": "17:30"
+    },
+    "session": "special"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/3043?meeting=728639"
+  },
   "ec0c0a7ceb3a": {
    "body": "Lufkin City Council",
    "facts": {
@@ -3202,6 +5930,69 @@
     "website_file_date": "2025-04-24T10:30-05:00"
    },
    "url": "https://www.pgcd.org/uploads/media/Agenda-5-5-2025.pdf"
+  },
+  "ecd3d1b561ad": {
+   "body": "Hudson City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 2,
+      "counted": [
+       "2024-07-09",
+       "2024-07-10"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2024-07-11",
+    "meeting_read": {
+     "date": "2024-07-11",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2024-07-08"
+    },
+    "session": "regular",
+    "website_file_date": "2024-08-05T16:39-05:00"
+   },
+   "url": "https://hudsontx.com/documents/45/20240711_Regular_Council_Meeting.pdf"
+  },
+  "ed9fd2326046": {
+   "body": "Hudson City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 2,
+      "counted": [
+       "2024-04-30",
+       "2024-05-01"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2024-05-02",
+    "meeting_date_in_file_name": "2024-05-02",
+    "meeting_read": {
+     "date": "2024-05-02",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2024-04-29"
+    },
+    "session": "special",
+    "website_file_date": "2024-05-02T13:21-05:00"
+   },
+   "url": "https://hudsontx.com/documents/45/05-02-2024_SPECIAL_CALLED_MEETING.pdf"
   },
   "eed09ff27bea": {
    "body": "Angelina County Commissioners Court",
@@ -3331,6 +6122,132 @@
    },
    "url": "https://www.cityoflufkin.com/Government/Agendas/2026/07.21.26_Council Meeting Notice.pdf"
   },
+  "f3dad9322f71": {
+   "body": "Angelina College Board of Trustees",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2025-12-12",
+       "2025-12-15",
+       "2025-12-16"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2025-12-17",
+    "meeting_date_in_file_name": "2025-12-17",
+    "meeting_read": {
+     "date": "2025-12-17",
+     "time": "17:30"
+    },
+    "posting_certified": {
+     "date": "2025-12-11"
+    },
+    "session": "special",
+    "website_file_date": "2026-04-01T11:23-05:00"
+   },
+   "url": "https://www.angelina.edu/wp-content/uploads/2026/04/2025-12-17-Agenda-Special-Mtg.pdf"
+  },
+  "f4a72d91092b": {
+   "body": "Nacogdoches ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-09-17",
+    "meeting_read": {
+     "date": "2026-09-17",
+     "time": "17:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=763442"
+  },
+  "f51f0f779c12": {
+   "body": "Diboll City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-08-06",
+       "2026-08-07",
+       "2026-08-10"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 1,
+      "counted": [
+       "2026-08-10"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-08-11",
+    "meeting_date_in_file_name": "2026-08-11",
+    "meeting_read": {
+     "date": "2026-08-11",
+     "time": "17:15"
+    },
+    "posting_certified": {
+     "date": "2026-08-05"
+    },
+    "session": "regular",
+    "website_file_date": "2026-08-07T15:00-05:00"
+   },
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/AUGUST_11_2026_AGENDA_PACKET.pdf"
+  },
+  "f6f06d604687": {
+   "body": "Hudson City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 2,
+      "counted": [
+       "2024-12-10",
+       "2024-12-11"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 2,
+      "counted": [
+       "2024-12-10",
+       "2024-12-11"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2024-12-12",
+    "meeting_read": {
+     "date": "2024-12-12",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2024-12-09"
+    },
+    "session": "regular",
+    "website_file_date": "2024-12-09T15:20-06:00"
+   },
+   "url": "https://hudsontx.com/documents/45/20241212_City_of_Hudson_Regular_Council_Meeting.pdf"
+  },
+  "f9134cd429d7": {
+   "body": "Douglass ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-10-19",
+    "meeting_read": {
+     "date": "2026-10-19",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2252?meeting=772026"
+  },
   "f93d5fdde6ac": {
    "body": "Diboll ISD Board of Trustees",
    "facts": {
@@ -3342,6 +6259,18 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=771244"
+  },
+  "f98a059375ed": {
+   "body": "Martinsville ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-11-16",
+    "meeting_read": {
+     "date": "2026-11-16",
+     "time": "18:30"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1280?meeting=777146"
   },
   "fb235da4ffe0": {
    "body": "Angelina County Commissioners Court",
@@ -3374,6 +6303,18 @@
     "website_file_date": "2026-07-23T07:58-05:00"
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN072826.pdf"
+  },
+  "fb6416e50635": {
+   "body": "Hudson ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-02-19",
+    "meeting_read": {
+     "date": "2026-02-19",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1672?meeting=730453"
   },
   "fbc2cce9eeab": {
    "body": "Pineywoods Groundwater Conservation District",
@@ -3461,5 +6402,5 @@
    "url": "https://www.cityoflufkin.com/Agenda 08.18.26.pdf"
   }
  },
- "updated": "2026-11-29T18:07:44"
+ "updated": "2026-11-29T19:07:40"
 }

@@ -1,10 +1,58 @@
 {
  "sources": {
+  "angelina-airport": {
+   "ok": true,
+   "optional": true
+  },
+  "angelina-cad": {
+   "ok": true,
+   "optional": true
+  },
+  "angelina-college": {
+   "ok": true,
+   "optional": true
+  },
   "angelina-commissioners-court-pdf": {
    "ok": true,
    "optional": false
   },
+  "angelina-health-district": {
+   "ok": true,
+   "optional": true
+  },
+  "anra": {
+   "ok": true,
+   "optional": true
+  },
+  "central-heights-isd": {
+   "ok": true,
+   "optional": true
+  },
+  "central-isd-pollok": {
+   "ok": true,
+   "optional": true
+  },
+  "city-of-burke": {
+   "ok": true,
+   "optional": true
+  },
+  "city-of-diboll": {
+   "ok": true,
+   "optional": true
+  },
+  "city-of-hudson": {
+   "ok": true,
+   "optional": true
+  },
   "diboll-isd": {
+   "ok": true,
+   "optional": true
+  },
+  "douglass-isd": {
+   "ok": true,
+   "optional": true
+  },
+  "hudson-isd": {
    "ok": true,
    "optional": true
   },
@@ -13,6 +61,22 @@
    "optional": true
   },
   "lufkin-city-council": {
+   "ok": true,
+   "optional": true
+  },
+  "martinsville-isd": {
+   "ok": true,
+   "optional": true
+  },
+  "nacogdoches-commissioners-court": {
+   "ok": true,
+   "optional": true
+  },
+  "nacogdoches-isd": {
+   "ok": true,
+   "optional": true
+  },
+  "pineywoods-community-academy": {
    "ok": true,
    "optional": true
   },
