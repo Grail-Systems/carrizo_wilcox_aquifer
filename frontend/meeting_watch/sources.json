@@ -127,6 +127,12 @@
      "enabled": true,
      "id": "nacogdoches-commissioners-court",
      "optional": true
+    },
+    {
+     "body": "Nacogdoches City Council",
+     "enabled": true,
+     "id": "city-of-nacogdoches",
+     "optional": true
     }
    ]
   }

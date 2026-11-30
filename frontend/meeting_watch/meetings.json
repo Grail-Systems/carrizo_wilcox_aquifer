@@ -3045,6 +3045,65 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN081326.pdf"
   },
+  "5d7766991819": {
+   "body": "Nacogdoches City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-11-24",
+       "2026-11-25",
+       "2026-11-30"
+      ],
+      "holidays_skipped": {
+       "2026-11-26": "Texas state holiday (state offices closed); this body's own closure list not yet",
+       "2026-11-27": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     }
+    },
+    "meeting_date": "2026-12-01",
+    "meeting_listed": {
+     "time": "17:30"
+    },
+    "meeting_read": {
+     "date": "2026-12-01"
+    },
+    "posting_certified": {
+     "date": "2026-11-23"
+    },
+    "session": "regular"
+   },
+   "url": "https://nacogdochestx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1685,plainText=false)"
+  },
+  "5f2ca6ad5336": {
+   "body": "Nacogdoches City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-11-20",
+       "2026-11-23",
+       "2026-11-24"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "meeting_date": "2026-11-25",
+    "meeting_listed": {
+     "time": "10:00"
+    },
+    "meeting_read": {
+     "date": "2026-11-25"
+    },
+    "posting_certified": {
+     "date": "2026-11-19"
+    },
+    "session": "special"
+   },
+   "url": "https://nacogdochestx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1683,plainText=false)"
+  },
   "5fe6d144f2ca": {
    "body": "Hudson City Council",
    "facts": {
@@ -7822,5 +7881,5 @@
    "url": "https://www.cityoflufkin.com/Agenda 08.18.26.pdf"
   }
  },
- "updated": "2026-11-29T22:07:49"
+ "updated": "2026-11-29T23:05:28"
 }
