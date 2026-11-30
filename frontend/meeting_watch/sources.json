@@ -153,9 +153,15 @@
      "optional": true
     },
     {
-     "body": "Lufkin Economic Development / 4B Corporation",
+     "body": "Lufkin Planning & Zoning Commission",
      "enabled": true,
-     "id": "lufkin-edc",
+     "id": "lufkin-pz",
+     "optional": true
+    },
+    {
+     "body": "Garrison ISD Board of Trustees",
+     "enabled": true,
+     "id": "garrison-isd",
      "optional": true
     }
    ]

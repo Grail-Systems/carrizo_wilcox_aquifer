@@ -12,6 +12,17 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=744518"
   },
+  "014d370075f5": {
+   "body": "Garrison ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-01-22",
+    "meeting_read": {
+     "date": "2026-01-22",
+     "time": "17:30"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2055?meeting=726354"
+  },
   "01667cb762f9": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -36,6 +47,17 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN090826_2.pdf"
   },
+  "019a1fe3f8b4": {
+   "body": "Garrison ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-05-18",
+    "meeting_read": {
+     "date": "2026-05-18",
+     "time": "17:30"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2055?meeting=743324"
+  },
   "0312bbd70d22": {
    "body": "Hudson ISD Board of Trustees",
    "facts": {
@@ -59,6 +81,45 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1280?meeting=745561"
+  },
+  "0552f5d2020e": {
+   "body": "Lufkin Planning & Zoning Commission",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 5,
+      "counted": [
+       "2026-08-03",
+       "2026-08-04",
+       "2026-08-05",
+       "2026-08-06",
+       "2026-08-07"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 5,
+      "counted": [
+       "2026-08-03",
+       "2026-08-04",
+       "2026-08-05",
+       "2026-08-06",
+       "2026-08-07"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-07-31 10:41:51",
+    "meeting_date": "2026-08-10",
+    "meeting_date_in_file_name": "2026-08-10",
+    "meeting_read": {
+     "date": "2026-08-10",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-07-31T09:41-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/pz/PZ-Agenda_2026-08-10.pdf"
   },
   "06034c521619": {
    "body": "Douglass ISD Board of Trustees",
@@ -931,6 +992,38 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN051226.pdf"
   },
+  "1aa32bae203d": {
+   "body": "Lufkin Planning & Zoning Commission",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 4,
+      "counted": [
+       "2026-03-03",
+       "2026-03-04",
+       "2026-03-05",
+       "2026-03-06"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-03-02 18:09:04",
+    "meeting_date": "2026-03-09",
+    "meeting_date_in_file_name": "2026-03-09",
+    "meeting_read": {
+     "date": "2026-03-09",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-16T15:40-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/pz/pz-agenda_2026-03-09.pdf"
+  },
   "1b4c8e492e26": {
    "body": "Huntington ISD Board of Trustees",
    "facts": {
@@ -1030,6 +1123,17 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1517?meeting=722689"
   },
+  "1dcf68b85d30": {
+   "body": "Garrison ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2025-12-15",
+    "meeting_read": {
+     "date": "2025-12-15",
+     "time": "17:30"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2055?meeting=719824"
+  },
   "1f03af457a79": {
    "body": "Diboll City Council",
    "facts": {
@@ -1073,6 +1177,39 @@
    },
    "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/SEPTEMBER_08_2026_AGENDA_PACKET.pdf"
   },
+  "1f3ef40c4815": {
+   "body": "Lufkin Planning & Zoning Commission",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 2,
+      "counted": [
+       "2026-01-08",
+       "2026-01-09"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "flags": [
+     "Power lines or substations"
+    ],
+    "link_timestamp": "2026-01-07 14:47:01",
+    "meeting_date": "2026-01-12",
+    "meeting_date_in_file_name": "2026-01-12",
+    "meeting_read": {
+     "date": "2026-01-12",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-16T15:37-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/pz/PZ-Agenda_2026-01-12.pdf"
+  },
   "1f7843e63f29": {
    "body": "Diboll City Council",
    "facts": {
@@ -1111,6 +1248,36 @@
     "website_file_date": "2026-07-10T14:36-05:00"
    },
    "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/2026_Budget_Workshop_AGENDA_Packet.pdf"
+  },
+  "21053fd5c3a3": {
+   "body": "Lufkin Planning & Zoning Commission",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 2,
+      "counted": [
+       "2026-02-05",
+       "2026-02-06"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-02-04 14:49:26",
+    "meeting_date": "2026-02-09",
+    "meeting_date_in_file_name": "2026-02-09",
+    "meeting_read": {
+     "date": "2026-02-09",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-16T15:39-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/pz/pz-agenda_2026-02-09.pdf"
   },
   "2170a40756c7": {
    "body": "Hudson ISD Board of Trustees",
@@ -1255,6 +1422,38 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=766032"
   },
+  "29f7a7fd0350": {
+   "body": "Lufkin Planning & Zoning Commission",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 4,
+      "counted": [
+       "2026-03-17",
+       "2026-03-18",
+       "2026-03-19",
+       "2026-03-20"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-03-16 17:54:31",
+    "meeting_date": "2026-03-23",
+    "meeting_date_in_file_name": "2026-03-23",
+    "meeting_read": {
+     "date": "2026-03-23",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-16T15:37-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/pz/PZ-Agenda_2026-03-23.pdf"
+  },
   "2c4229e20984": {
    "body": "Pineywoods Community Academy Board",
    "facts": {
@@ -1355,6 +1554,43 @@
     }
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=744192"
+  },
+  "2e6feaed3b4e": {
+   "body": "Lufkin Planning & Zoning Commission",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 4,
+      "counted": [
+       "2026-11-17",
+       "2026-11-18",
+       "2026-11-19",
+       "2026-11-20"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 4,
+      "counted": [
+       "2026-11-17",
+       "2026-11-18",
+       "2026-11-19",
+       "2026-11-20"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-11-16 16:22:09",
+    "meeting_date": "2026-11-23",
+    "meeting_date_in_file_name": "2026-11-23",
+    "meeting_read": {
+     "date": "2026-11-23",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-11-16T15:22-06:00"
+   },
+   "url": "https://www.cityoflufkin.com/pz/PZ-Agenda_2026-11-23.pdf"
   },
   "2f8be926a502": {
    "body": "Angelina County Commissioners Court",
@@ -1831,6 +2067,17 @@
     "website_file_date": "2026-01-08T11:51-06:00"
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN011426.pdf"
+  },
+  "39a036c262ac": {
+   "body": "Garrison ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-04-20",
+    "meeting_read": {
+     "date": "2026-04-20",
+     "time": "17:30"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2055?meeting=739550"
   },
   "3a41fbb1dab0": {
    "body": "Lufkin City Council",
@@ -2540,6 +2787,17 @@
    },
    "url": "https://www.cityoflufkin.com/Government/Agendas/2026/09.21.26 (Special Called) Council Meeting Notice.pdf"
   },
+  "4a1966eb3965": {
+   "body": "Garrison ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-01-05",
+    "meeting_read": {
+     "date": "2026-01-05",
+     "time": "17:30"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2055?meeting=726353"
+  },
   "4ba0cfa4752e": {
    "body": "Hudson City Council",
    "facts": {
@@ -2573,6 +2831,49 @@
     "website_file_date": "2026-04-06T16:46-05:00"
    },
    "url": "https://hudsontx.com/documents/45/20260409_CIty_of_Hudson_Council_Meeting.pdf"
+  },
+  "4bd06af0fac4": {
+   "body": "Lufkin Planning & Zoning Commission",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 5,
+      "counted": [
+       "2026-09-04",
+       "2026-09-08",
+       "2026-09-09",
+       "2026-09-10",
+       "2026-09-11"
+      ],
+      "holidays_skipped": {
+       "2026-09-07": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     },
+     "from_website_file_date": {
+      "count": 5,
+      "counted": [
+       "2026-09-04",
+       "2026-09-08",
+       "2026-09-09",
+       "2026-09-10",
+       "2026-09-11"
+      ],
+      "holidays_skipped": {
+       "2026-09-07": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     }
+    },
+    "link_timestamp": "2026-09-03 18:07:47",
+    "meeting_date": "2026-09-14",
+    "meeting_date_in_file_name": "2026-09-14",
+    "meeting_read": {
+     "date": "2026-09-14",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-09-03T17:08-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/pz/PZ-Agenda_2026-09-14.pdf"
   },
   "4bfe50ec1289": {
    "body": "Pineywoods Groundwater Conservation District",
@@ -2831,6 +3132,33 @@
     "website_file_date": "2026-06-10T17:01-05:00"
    },
    "url": "https://www.cityoflufkin.com/Government/Agendas/2026/05.05.26_Council Meeting Notice.pdf"
+  },
+  "59431bace91f": {
+   "body": "Lufkin Planning & Zoning Commission",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2025-07-25 09:27:27",
+    "meeting_date": "2025-07-28",
+    "meeting_date_in_file_name": "2025-07-28",
+    "meeting_read": {
+     "date": "2025-07-28",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-16T15:39-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/pz/PZ-Agenda_2025-07-28.pdf"
   },
   "59f305af5176": {
    "body": "Hudson City Council",
@@ -3187,6 +3515,17 @@
     "website_file_date": "2026-04-22T16:28-05:00"
    },
    "url": "https://www.angelina.edu/wp-content/uploads/2026/04/2026-02-09-Agenda-for-BOT-Mtg.pdf"
+  },
+  "63fbd34cf7c6": {
+   "body": "Garrison ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-09-21",
+    "meeting_read": {
+     "date": "2026-09-21",
+     "time": "17:30"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2055?meeting=766387"
   },
   "65c1c3aa2eac": {
    "body": "Angelina County Commissioners Court",
@@ -3693,6 +4032,17 @@
     "website_file_date": "2026-02-06T13:19-06:00"
    },
    "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/February_10_2026_Agenda_Packet.pdf"
+  },
+  "731127c497e7": {
+   "body": "Garrison ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-10-19",
+    "meeting_read": {
+     "date": "2026-10-19",
+     "time": "17:30"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2055?meeting=769521"
   },
   "73584a0789f9": {
    "body": "Hudson City Council",
@@ -4594,6 +4944,36 @@
    },
    "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_09152026-45"
   },
+  "928a262c66e4": {
+   "body": "Lufkin Planning & Zoning Commission",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 2,
+      "counted": [
+       "2026-04-09",
+       "2026-04-10"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-04-08 15:50:55",
+    "meeting_date": "2026-04-13",
+    "meeting_date_in_file_name": "2026-04-13",
+    "meeting_read": {
+     "date": "2026-04-13",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-16T15:38-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/pz/pz-agenda_2026-04-13.pdf"
+  },
   "928c430c5bc4": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -4951,6 +5331,41 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/3932?meeting=775111"
   },
+  "9befdc7ae302": {
+   "body": "Lufkin Planning & Zoning Commission",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 3,
+      "counted": [
+       "2026-06-17",
+       "2026-06-18",
+       "2026-06-19"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-06-17",
+       "2026-06-18",
+       "2026-06-19"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-06-16 16:36:58",
+    "meeting_date": "2026-06-22",
+    "meeting_date_in_file_name": "2026-06-22",
+    "meeting_read": {
+     "date": "2026-06-22",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-16T15:37-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/pz/pz-agenda_2026-06-22.pdf"
+  },
   "9c398a16b399": {
    "body": "Pineywoods Groundwater Conservation District",
    "facts": {
@@ -5111,6 +5526,41 @@
     "website_file_date": "2025-07-29T14:59-05:00"
    },
    "url": "https://www.pgcd.org/uploads/media/Agenda-8-04-2025.pdf"
+  },
+  "a1754988864c": {
+   "body": "Lufkin Planning & Zoning Commission",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 3,
+      "counted": [
+       "2026-07-08",
+       "2026-07-09",
+       "2026-07-10"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-07-08",
+       "2026-07-09",
+       "2026-07-10"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-07-07 10:45:37",
+    "meeting_date": "2026-07-13",
+    "meeting_date_in_file_name": "2026-07-13",
+    "meeting_read": {
+     "date": "2026-07-13",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-07-07T09:45-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/pz/PZ-Agenda_2026-07-13.pdf"
   },
   "a18a4d4e6851": {
    "body": "Central Heights ISD Board of Trustees",
@@ -5273,6 +5723,38 @@
     "website_file_date": "2024-07-26T09:15-05:00"
    },
    "url": "https://www.pgcd.org/uploads/media/Agenda-8-05-2024.pdf"
+  },
+  "a47ffe8c1553": {
+   "body": "Lufkin Planning & Zoning Commission",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 4,
+      "counted": [
+       "2026-06-02",
+       "2026-06-03",
+       "2026-06-04",
+       "2026-06-05"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-06-01 16:43:06",
+    "meeting_date": "2026-06-08",
+    "meeting_date_in_file_name": "2026-06-08",
+    "meeting_read": {
+     "date": "2026-06-08",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-16T15:40-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/pz/pz-agenda_2026-06-08.pdf"
   },
   "a4e6e22ea210": {
    "body": "Angelina County Commissioners Court",
@@ -5955,6 +6437,43 @@
    },
    "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/AUGUST_11_2026_AGENDA_PACKET.pdf"
   },
+  "b46f838fc0bb": {
+   "body": "Lufkin Planning & Zoning Commission",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 4,
+      "counted": [
+       "2026-09-22",
+       "2026-09-23",
+       "2026-09-24",
+       "2026-09-25"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 4,
+      "counted": [
+       "2026-09-22",
+       "2026-09-23",
+       "2026-09-24",
+       "2026-09-25"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-09-21 12:05:12",
+    "meeting_date": "2026-09-28",
+    "meeting_date_in_file_name": "2026-09-28",
+    "meeting_read": {
+     "date": "2026-09-28",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-09-21T11:05-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/pz/PZ-Agenda_2026-09-28.pdf"
+  },
   "b554403495eb": {
    "body": "Martinsville ISD Board of Trustees",
    "facts": {
@@ -6216,6 +6735,43 @@
    },
    "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/March_10_2026_Agenda_Packet(1).pdf"
   },
+  "bbd2e8070a5a": {
+   "body": "Lufkin Planning & Zoning Commission",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 4,
+      "counted": [
+       "2026-11-03",
+       "2026-11-04",
+       "2026-11-05",
+       "2026-11-06"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 4,
+      "counted": [
+       "2026-11-03",
+       "2026-11-04",
+       "2026-11-05",
+       "2026-11-06"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-11-02 11:02:30",
+    "meeting_date": "2026-11-09",
+    "meeting_date_in_file_name": "2026-11-09",
+    "meeting_read": {
+     "date": "2026-11-09",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-11-02T10:02-06:00"
+   },
+   "url": "https://www.cityoflufkin.com/pz/PZ-Agenda_2026-11-09.pdf"
+  },
   "bbdb38f5fe59": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -6426,6 +6982,17 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=723575"
   },
+  "c23ec035a29f": {
+   "body": "Garrison ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-06-25",
+    "meeting_read": {
+     "date": "2026-06-25",
+     "time": "17:30"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2055?meeting=748868"
+  },
   "c53a5cce3b03": {
    "body": "Central ISD Board of Trustees (Pollok)",
    "facts": {
@@ -6449,6 +7016,17 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=768925"
+  },
+  "c642e43a2631": {
+   "body": "Garrison ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-08-31",
+    "meeting_read": {
+     "date": "2026-08-31",
+     "time": "17:30"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2055?meeting=757145"
   },
   "c71f185253c8": {
    "body": "Pineywoods Community Academy Board",
@@ -6557,6 +7135,17 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=718604"
+  },
+  "cb37abb8969c": {
+   "body": "Garrison ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-02-12",
+    "meeting_read": {
+     "date": "2026-02-12",
+     "time": "12:00"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2055?meeting=729610"
   },
   "cc88b9ea2c11": {
    "body": "Douglass ISD Board of Trustees",
@@ -6912,6 +7501,17 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=748125"
   },
+  "d8829c31e8a0": {
+   "body": "Garrison ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-07-20",
+    "meeting_read": {
+     "date": "2026-07-20",
+     "time": "17:30"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2055?meeting=756226"
+  },
   "d8f843f2b1d0": {
    "body": "Angelina College Board of Trustees",
    "facts": {
@@ -7000,6 +7600,17 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=761345"
+  },
+  "dbe2f5704ce4": {
+   "body": "Garrison ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-02-23",
+    "meeting_read": {
+     "date": "2026-02-23",
+     "time": "17:30"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2055?meeting=729722"
   },
   "dc407ea1f1ea": {
    "body": "Hudson City Council",
@@ -7397,6 +8008,37 @@
    },
    "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_09222026-38"
   },
+  "e70be12aeacb": {
+   "body": "Lufkin Planning & Zoning Commission",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 3,
+      "counted": [
+       "2026-02-18",
+       "2026-02-19",
+       "2026-02-20"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-02-17 15:16:50",
+    "meeting_date": "2026-02-23",
+    "meeting_date_in_file_name": "2026-02-23",
+    "meeting_read": {
+     "date": "2026-02-23",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-06-16T15:40-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/pz/pz-agenda_2026-02-23.pdf"
+  },
   "e7c3576d034a": {
    "body": "Central Heights ISD Board of Trustees",
    "facts": {
@@ -7408,6 +8050,17 @@
     "session": "regular"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1517?meeting=732159"
+  },
+  "e892eb5cd2c3": {
+   "body": "Garrison ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-03-26",
+    "meeting_read": {
+     "date": "2026-03-26",
+     "time": "17:00"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2055?meeting=734505"
   },
   "ea6ab0e0268c": {
    "body": "Pineywoods Groundwater Conservation District",
@@ -7936,6 +8589,28 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=763442"
   },
+  "f6998ec5c804": {
+   "body": "Garrison ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2025-11-17",
+    "meeting_read": {
+     "date": "2025-11-17",
+     "time": "17:30"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2055?meeting=715464"
+  },
+  "f69d47552e0f": {
+   "body": "Garrison ISD Board of Trustees",
+   "facts": {
+    "meeting_date": "2026-08-03",
+    "meeting_read": {
+     "date": "2026-08-03",
+     "time": "17:30"
+    }
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2055?meeting=757141"
+  },
   "f6f06d604687": {
    "body": "Hudson City Council",
    "facts": {
@@ -8173,5 +8848,5 @@
    "url": "https://www.cityoflufkin.com/Agenda 08.18.26.pdf"
   }
  },
- "updated": "2026-11-30T00:37:13"
+ "updated": "2026-11-30T00:51:48"
 }
