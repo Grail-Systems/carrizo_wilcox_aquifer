@@ -45,7 +45,7 @@
    "optional": true
   },
   "city-of-hudson": {
-   "ok": false,
+   "ok": true,
    "optional": true
   },
   "city-of-nacogdoches": {
