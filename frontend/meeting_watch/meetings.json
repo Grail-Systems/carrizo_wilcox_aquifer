@@ -912,6 +912,37 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=776340"
   },
+  "155b20ed723f": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 3,
+      "counted": [
+       "2026-12-03",
+       "2026-12-04",
+       "2026-12-07"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-12-03",
+       "2026-12-04",
+       "2026-12-07"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-02T16:08",
+    "meeting_date_in_file_name": "2026-12-08",
+    "meeting_printed": "2026-12-08T10:00:00-06:00",
+    "session": "regular",
+    "website_file_date": "2026-12-02T15:59-06:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN120826.pdf"
+  },
   "164edbfae377": {
    "body": "Nacogdoches ISD Board of Trustees",
    "facts": {
@@ -9083,5 +9114,5 @@
    "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-12-02T15:08:00"
+ "updated": "2026-12-02T16:08:05"
 }
