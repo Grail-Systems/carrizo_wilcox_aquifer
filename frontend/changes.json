@@ -2,6 +2,38 @@
  "since": "2026-10-31",
  "changes": [
   {
+   "county": [
+    "Milam"
+   ],
+   "text": "New ERCOT grid request: Happy Dog Solar. SOL, 86 MW in Milam County. Projected online: 2027-08-24. ERCOT ID 25INR0382.",
+   "link": "https://www.ercot.com/mp/data-products/data-product-details?id=PG7-200-ER",
+   "date": "2026-12-02"
+  },
+  {
+   "county": [
+    "Navarro"
+   ],
+   "text": "New ERCOT grid request: Three Canes Solar. SOL, 334 MW in Navarro County. Projected online: 2028-02-01. ERCOT ID 26INR0543.",
+   "link": "https://www.ercot.com/mp/data-products/data-product-details?id=PG7-200-ER",
+   "date": "2026-12-02"
+  },
+  {
+   "county": [
+    "Navarro"
+   ],
+   "text": "New ERCOT grid request: Armadillo Solar Phase 2. SOL, 201 MW in Navarro County. Projected online: 2027-10-01. ERCOT ID 27INR0614.",
+   "link": "https://www.ercot.com/mp/data-products/data-product-details?id=PG7-200-ER",
+   "date": "2026-12-02"
+  },
+  {
+   "county": [
+    "Nacogdoches"
+   ],
+   "text": "New ERCOT grid request: Loblolly Rise Solar. SOL, 375 MW in Nacogdoches County. Projected online: 2030-12-30. ERCOT ID 30INR0139.",
+   "link": "https://www.ercot.com/mp/data-products/data-product-details?id=PG7-200-ER",
+   "date": "2026-12-02"
+  },
+  {
    "county": [],
    "text": "New in the records library: Powered land.",
    "link": "https://grailsystems.io/carrizo_wilcox_aquifer/docs/powered_land.pdf",
@@ -1393,5 +1425,5 @@
    "date": "2026-11-01"
   }
  ],
- "updated": "2026-11-30"
+ "updated": "2026-12-02"
 }
