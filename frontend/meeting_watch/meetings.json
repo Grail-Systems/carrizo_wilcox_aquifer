@@ -5618,6 +5618,53 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1672?meeting=765447"
   },
+  "9d6df35a20d6": {
+   "body": "Angelina College Board of Trustees",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 3,
+      "counted": [
+       "2026-12-04",
+       "2026-12-07",
+       "2026-12-08"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-12-04",
+       "2026-12-07",
+       "2026-12-08"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-12-04",
+       "2026-12-07",
+       "2026-12-08"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-03T11:11",
+    "meeting_date": "2026-12-09",
+    "meeting_date_in_file_name": "2026-12-09",
+    "meeting_read": {
+     "date": "2026-12-09",
+     "time": "17:30"
+    },
+    "posting_certified": {
+     "date": "2026-12-03"
+    },
+    "session": "regular",
+    "website_file_date": "2026-12-03T10:22-06:00"
+   },
+   "url": "https://www.angelina.edu/wp-content/uploads/2026/12/2026-12-09-Agenda-Regular-Meeting.pdf"
+  },
   "9fdae57146c3": {
    "body": "Cushing ISD Board of Trustees",
    "facts": {
@@ -9138,5 +9185,5 @@
    "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-12-03T10:12:24"
+ "updated": "2026-12-03T11:07:57"
 }
