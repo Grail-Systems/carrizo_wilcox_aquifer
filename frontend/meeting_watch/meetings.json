@@ -4446,6 +4446,30 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1672?meeting=726483"
   },
+  "7cbff8e50b41": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 2,
+      "counted": [
+       "2026-12-04",
+       "2026-12-07"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-03T09:12",
+    "meeting_date": "2026-12-08",
+    "meeting_date_in_file_name": "2026-12-08",
+    "meeting_read": {
+     "date": "2026-11-24",
+     "note": true
+    },
+    "session": "regular"
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_12082026-62"
+  },
   "7dbc7b9bae03": {
    "body": "Martinsville ISD Board of Trustees",
    "facts": {
@@ -9114,5 +9138,5 @@
    "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-12-03T08:08:03"
+ "updated": "2026-12-03T09:08:53"
 }
