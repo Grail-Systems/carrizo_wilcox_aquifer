@@ -7467,6 +7467,26 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2252?meeting=766943"
   },
+  "d08d76f55a60": {
+   "body": "Douglass ISD Board of Trustees",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-04T07:09",
+    "meeting_date": "2026-12-07",
+    "meeting_read": {
+     "date": "2026-12-07",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2252?meeting=780164"
+  },
   "d0c744025f68": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -9185,5 +9205,5 @@
    "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-12-04T06:07:59"
+ "updated": "2026-12-04T07:08:00"
 }
