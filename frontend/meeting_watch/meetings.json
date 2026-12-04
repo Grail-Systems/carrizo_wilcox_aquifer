@@ -2265,6 +2265,40 @@
    },
    "url": "https://www.cityoflufkin.com/Government/Agendas/2026/Agenda 11.16.2026 (Special Called).pdf"
   },
+  "3c4ccaa52a37": {
+   "body": "Hudson City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 3,
+      "counted": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-04T16:11",
+    "meeting_date": "2026-12-10",
+    "meeting_read": {
+     "date": "2026-12-10",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-12-04T15:27-06:00"
+   },
+   "url": "https://hudsontx.com/documents/45/1._City_Council_Meeting_Agenda.pdf"
+  },
   "3c71b89e6afa": {
    "body": "Martinsville ISD Board of Trustees",
    "facts": {
@@ -9253,5 +9287,5 @@
    "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-12-04T15:08:22"
+ "updated": "2026-12-04T16:08:21"
 }
