@@ -5867,6 +5867,54 @@
    },
    "url": "https://hudsontx.com/documents/45/20260108_City_of_Hudson_Council_Meeting.pdf"
   },
+  "a3e634469277": {
+   "body": "Diboll City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 1,
+      "counted": [
+       "2026-12-07"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-12-03",
+       "2026-12-04",
+       "2026-12-07"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 1,
+      "counted": [
+       "2026-12-07"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-04T14:11",
+    "flags": [
+     "Water, wells or wastewater",
+     "Public records rules",
+     "Zoning or land use"
+    ],
+    "meeting_date": "2026-12-08",
+    "meeting_date_in_file_name": "2026-12-08",
+    "meeting_read": {
+     "date": "2026-12-08",
+     "time": "17:15"
+    },
+    "posting_certified": {
+     "date": "2026-12-02"
+    },
+    "session": "regular",
+    "website_file_date": "2026-12-04T13:37-06:00"
+   },
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/DECEMBER_8_2026_AGENDA_PACKET.pdf"
+  },
   "a3f2a49ae829": {
    "body": "Angelina College Board of Trustees",
    "facts": {
@@ -9205,5 +9253,5 @@
    "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-12-04T13:08:00"
+ "updated": "2026-12-04T14:07:57"
 }
