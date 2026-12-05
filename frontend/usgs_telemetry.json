@@ -2548,6 +2548,19 @@
         "state_well_number": "3712305"
     },
     {
+        "title": "TWDB WELL 3812905 (Anderson County)",
+        "applicant": "Texas Water Development Board",
+        "bottom_line": "Carrizo-Wilcox well, public supply. Latest depth to water: <span style='color:#ffaa00; font-weight:bold;'>325 ft</span> (measured 2026-11-10). Water level has dropped 3 ft since 2025. 3 measurements on record.",
+        "raw_volume": 24375,
+        "drop_ft": 3.2,
+        "coordinates": [
+            -95.5322222,
+            31.7672222
+        ],
+        "source_url": "https://www3.twdb.texas.gov/apps/reports/GWDB/WaterLevelsByWell",
+        "state_well_number": "3812905"
+    },
+    {
         "title": "TWDB WELL 3559404 (Rusk County)",
         "applicant": "Texas Water Development Board",
         "bottom_line": "Carrizo-Wilcox well, stock. Latest depth to water: <span style='color:#ffaa00; font-weight:bold;'>170 ft</span> (measured 2020-06-08). Water level has dropped 3 ft since 2010. 39 measurements on record.",
