@@ -5986,6 +5986,60 @@
    },
    "url": "https://www.angelina.edu/wp-content/uploads/2026/04/2026-04-30-Agenda-Special-Mtg.pdf"
   },
+  "a44b60995936": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 6,
+      "counted": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09",
+       "2026-12-10",
+       "2026-12-11",
+       "2026-12-14"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_link_timestamp": {
+      "count": 6,
+      "counted": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09",
+       "2026-12-10",
+       "2026-12-11",
+       "2026-12-14"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 6,
+      "counted": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09",
+       "2026-12-10",
+       "2026-12-11",
+       "2026-12-14"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-05T15:08",
+    "link_timestamp": "2026-12-05 15:28:02",
+    "meeting_date": "2026-12-15",
+    "meeting_date_in_file_name": "2026-12-10",
+    "meeting_read": {
+     "date": "2026-12-10",
+     "note": true,
+     "time": "16:00"
+    },
+    "website_file_date": "2026-12-05T14:28-06:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Notice of Potential Quorums/Notice of Potential Quorum _12.10.2026 (AmpZ).pdf"
+  },
   "a44d3db4be0b": {
    "body": "Pineywoods Groundwater Conservation District",
    "facts": {
@@ -9287,5 +9341,5 @@
    "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-12-05T14:07:57"
+ "updated": "2026-12-05T15:08:06"
 }
