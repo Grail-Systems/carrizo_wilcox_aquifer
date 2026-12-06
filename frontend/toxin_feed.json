@@ -785,8 +785,8 @@
         "status": "Significant Violation",
         "bottom_line": "TATUM, Rusk County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 11. Flagged as significant violator.",
         "coordinates": [
-            -94.56712,
-            32.2887
+            -94.578757,
+            32.319003
         ],
         "severity": 10,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013215092"
@@ -2699,8 +2699,8 @@
         "status": "Violation Identified",
         "bottom_line": "COLDPSRING, Polk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 7.",
         "coordinates": [
-            -95.184377,
-            30.617698
+            -95.054163,
+            30.566134
         ],
         "severity": 7,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110052976240"
