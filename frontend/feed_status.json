@@ -1,60 +1,60 @@
 {
-  "checked": "2026-12-06T16:49:46+00:00",
+  "checked": "2026-12-07T21:19:08+00:00",
   "feeds": [
     {
       "label": "Permits and ERCOT grid requests",
       "state": "unchanged",
       "records": 143,
-      "last_good": "2026-12-06T16:49:46+00:00",
+      "last_good": "2026-12-07T21:19:08+00:00",
       "note": ""
     },
     {
       "label": "EPA ECHO violations",
-      "state": "unchanged",
-      "records": 527,
-      "last_good": "2026-12-06T16:49:46+00:00",
+      "state": "updated",
+      "records": 497,
+      "last_good": "2026-12-07T21:19:08+00:00",
       "note": ""
     },
     {
       "label": "TWDB well water levels",
       "state": "unchanged",
       "records": 423,
-      "last_good": "2026-12-06T16:49:46+00:00",
+      "last_good": "2026-12-07T21:19:08+00:00",
       "note": ""
     },
     {
       "label": "Threat feed",
       "state": "unchanged",
       "records": 43,
-      "last_good": "2026-12-06T16:49:46+00:00",
+      "last_good": "2026-12-07T21:19:08+00:00",
       "note": ""
     },
     {
       "label": "Wells on file (TWDB)",
       "state": "unchanged",
       "records": 2530,
-      "last_good": "2026-12-06T16:49:46+00:00",
+      "last_good": "2026-12-07T21:19:08+00:00",
       "note": ""
     },
     {
       "label": "Follow the Money officials",
       "state": "unchanged",
       "records": 4,
-      "last_good": "2026-12-06T16:49:46+00:00",
+      "last_good": "2026-12-07T21:19:08+00:00",
       "note": ""
     },
     {
       "label": "Legislative votes (LegiScan)",
       "state": "unchanged",
       "records": 2237,
-      "last_good": "2026-12-06T16:49:10+00:00",
+      "last_good": "2026-12-07T21:18:50+00:00",
       "note": ""
     },
     {
       "label": "Campaign donations (TEC)",
       "state": "unchanged",
       "records": 300,
-      "last_good": "2026-12-06T16:49:10+00:00",
+      "last_good": "2026-12-07T21:18:50+00:00",
       "note": ""
     }
   ]

@@ -1617,116 +1617,6 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110052747131"
     },
     {
-        "facility": "CITY OF BECKVILLE WWTF",
-        "status": "Significant Violation",
-        "bottom_line": "BECKVILLE, Panola County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 6. Flagged as significant violator.",
-        "coordinates": [
-            -94.449725,
-            32.232153
-        ],
-        "severity": 10,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110008153283"
-    },
-    {
-        "facility": "CITY OF CARTHAGE",
-        "status": "Violation Identified",
-        "bottom_line": "CARTHAGE, Panola County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 11.",
-        "coordinates": [
-            -94.34101,
-            32.16133
-        ],
-        "severity": 10,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110012492855"
-    },
-    {
-        "facility": "CLAYTON WSC PLANT 1",
-        "status": "Violation Identified",
-        "bottom_line": "None, Panola County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 11.",
-        "coordinates": [
-            -94.305156,
-            32.163978
-        ],
-        "severity": 10,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013217795"
-    },
-    {
-        "facility": "CLAYTON WSC PLANT 3 AND 7",
-        "status": "Violation Identified",
-        "bottom_line": "None, Panola County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 11.",
-        "coordinates": [
-            -94.305156,
-            32.163978
-        ],
-        "severity": 10,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013218035"
-    },
-    {
-        "facility": "COUNTRY LAKES WATER SUPPLY",
-        "status": "Significant Violation",
-        "bottom_line": "None, Panola County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 11. Flagged as significant violator.",
-        "coordinates": [
-            -94.305156,
-            32.163978
-        ],
-        "severity": 10,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110022992519"
-    },
-    {
-        "facility": "DEADWOOD WSC",
-        "status": "Violation Identified",
-        "bottom_line": "None, Panola County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 11.",
-        "coordinates": [
-            -94.305156,
-            32.163978
-        ],
-        "severity": 10,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013217991"
-    },
-    {
-        "facility": "DEBERRY WSC-PLANT - FM 31",
-        "status": "Violation Identified",
-        "bottom_line": "DE BERRY, Panola County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 11.",
-        "coordinates": [
-            -94.168956,
-            32.278637
-        ],
-        "severity": 10,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013217811"
-    },
-    {
-        "facility": "EAST TEXAS GAS PLANT",
-        "status": "Violation Identified",
-        "bottom_line": "None, Panola County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 11.",
-        "coordinates": [
-            -94.305156,
-            32.163978
-        ],
-        "severity": 10,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110052897558"
-    },
-    {
-        "facility": "GARY WSC",
-        "status": "Significant Violation",
-        "bottom_line": "None, Panola County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 11. Flagged as significant violator.",
-        "coordinates": [
-            -94.305156,
-            32.163978
-        ],
-        "severity": 10,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013217839"
-    },
-    {
-        "facility": "RIDERVILLE WSC-PLANT - 1422 SH 149",
-        "status": "No Violation Identified",
-        "bottom_line": "CARTHAGE, Panola County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 10.",
-        "coordinates": [
-            -94.274156,
-            32.138496
-        ],
-        "severity": 10,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013217973"
-    },
-    {
         "facility": "B & B WSC",
         "status": "No Violation Identified",
         "bottom_line": "None, Navarro County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 11.",
@@ -2453,28 +2343,6 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110006801327"
     },
     {
-        "facility": "SOUTH MURVAUL WSC-PLANT - CR 194 / CR 175",
-        "status": "Violation Identified",
-        "bottom_line": "GARY, Panola County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 8.",
-        "coordinates": [
-            -94.45713,
-            32.02642
-        ],
-        "severity": 8,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013750093"
-    },
-    {
-        "facility": "SOUTHERN PETROLEUM LABORATORIES",
-        "status": "Violation",
-        "bottom_line": "CARTHAGE, Panola County. EPA status: Violation. Quarters out of compliance (last 3 yrs): 8.",
-        "coordinates": [
-            -94.39504,
-            32.16311
-        ],
-        "severity": 8,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110061058796"
-    },
-    {
         "facility": "DULWORTH ENTERPRISES",
         "status": "Violation Identified",
         "bottom_line": "RICE, Navarro County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 8.",
@@ -2761,39 +2629,6 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013245602"
     },
     {
-        "facility": "CITY OF BECKVILLE-PLANT 3 - HWY 149",
-        "status": "No Violation Identified",
-        "bottom_line": "BECKVILLE, Panola County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 7.",
-        "coordinates": [
-            -94.449852,
-            32.26159
-        ],
-        "severity": 7,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013217777"
-    },
-    {
-        "facility": "HOLLANDS QUARTER WSC",
-        "status": "No Violation Identified",
-        "bottom_line": "None, Panola County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 7.",
-        "coordinates": [
-            -94.305156,
-            32.163978
-        ],
-        "severity": 7,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013217857"
-    },
-    {
-        "facility": "REHOBETH WSC",
-        "status": "Violation Identified",
-        "bottom_line": "None, Panola County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 7.",
-        "coordinates": [
-            -94.305156,
-            32.163978
-        ],
-        "severity": 7,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013217919"
-    },
-    {
         "facility": "CITY OF FROST-PLANT - NAVARRO MILLS",
         "status": "Violation Identified",
         "bottom_line": "FROST, Navarro County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 7.",
@@ -3067,17 +2902,6 @@
         ],
         "severity": 6,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110064612254"
-    },
-    {
-        "facility": "CLAYTON WSC PLANT 2",
-        "status": "No Violation Identified",
-        "bottom_line": "None, Panola County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 6.",
-        "coordinates": [
-            -94.305156,
-            32.163978
-        ],
-        "severity": 6,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013218017"
     },
     {
         "facility": "CITY OF BLOOMING GROVE  WWTP",
@@ -3441,28 +3265,6 @@
         ],
         "severity": 5,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071427589"
-    },
-    {
-        "facility": "CITY OF CARTHAGE WTR & SWR",
-        "status": "Violation Identified",
-        "bottom_line": "CARTHAGE, Panola County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 5.",
-        "coordinates": [
-            -94.314092,
-            32.15205
-        ],
-        "severity": 5,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110005147858"
-    },
-    {
-        "facility": "ROCK HILL WSC",
-        "status": "No Violation Identified",
-        "bottom_line": "None, Panola County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 5.",
-        "coordinates": [
-            -94.305156,
-            32.163978
-        ],
-        "severity": 5,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013217937"
     },
     {
         "facility": "CITY OF WAXAHACHIE WASTEWATER TREATMENT PLANT",
@@ -3991,39 +3793,6 @@
         ],
         "severity": 4,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009777152"
-    },
-    {
-        "facility": "FAIRPLAY WSC-PLANT 2 - 2096 FM 1251",
-        "status": "No Violation Identified",
-        "bottom_line": "BECKVILLE, Panola County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 4.",
-        "coordinates": [
-            -94.39463,
-            32.23695
-        ],
-        "severity": 4,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110012903803"
-    },
-    {
-        "facility": "MURVAUL WSC",
-        "status": "No Violation Identified",
-        "bottom_line": "None, Panola County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 4.",
-        "coordinates": [
-            -94.305156,
-            32.163978
-        ],
-        "severity": 4,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013217875"
-    },
-    {
-        "facility": "SHARPS ENVIRONMENTAL SERVICE",
-        "status": "No Violation Identified",
-        "bottom_line": "CARTHAGE, Panola County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 4.",
-        "coordinates": [
-            -94.32,
-            32.17
-        ],
-        "severity": 4,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110024420606"
     },
     {
         "facility": "CHATFIELD WSC-BOOSTER PLANT 3 - 452 W HWY 31, POWELL",
@@ -4697,17 +4466,6 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110063355587"
     },
     {
-        "facility": "PANOLA-BETHANY WSC",
-        "status": "No Violation Identified",
-        "bottom_line": "None, Panola County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
-        "coordinates": [
-            -94.305156,
-            32.163978
-        ],
-        "severity": 3,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013217893"
-    },
-    {
         "facility": "CITY OF KERENS WWTP",
         "status": "Violation Identified",
         "bottom_line": "KERENS, Navarro County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
@@ -4992,17 +4750,6 @@
         ],
         "severity": 2,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110000598951"
-    },
-    {
-        "facility": "PIRTLE SCOUT RESERVATION WATER SYSTEM",
-        "status": "No Violation Identified",
-        "bottom_line": "None, Panola County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 2.",
-        "coordinates": [
-            -94.305156,
-            32.163978
-        ],
-        "severity": 2,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110052883607"
     },
     {
         "facility": "PACTIV CORP",
@@ -5597,83 +5344,6 @@
         ],
         "severity": 1,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110033243014"
-    },
-    {
-        "facility": "A & P WSC PUMP 1",
-        "status": "No Violation Identified",
-        "bottom_line": "None, Panola County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
-        "coordinates": [
-            -94.305156,
-            32.163978
-        ],
-        "severity": 1,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110048751702"
-    },
-    {
-        "facility": "BAKER PETROLITE",
-        "status": "No Violation Identified",
-        "bottom_line": "CARTHAGE, Panola County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
-        "coordinates": [
-            -94.337727,
-            32.130852
-        ],
-        "severity": 1,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110046248306"
-    },
-    {
-        "facility": "BECKVILLE GAS PROCESSING PLANT",
-        "status": "No Violation Identified",
-        "bottom_line": "BECKVILLE, Panola County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
-        "coordinates": [
-            -94.474166,
-            32.228055
-        ],
-        "severity": 1,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110069572279"
-    },
-    {
-        "facility": "BULLDOG GAS PLANT",
-        "status": "No Violation Identified",
-        "bottom_line": "CARTHAGE, Panola County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
-        "coordinates": [
-            -94.268793,
-            32.145628
-        ],
-        "severity": 1,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110070671360"
-    },
-    {
-        "facility": "DANIEL SPRINGS BAPTIST CAMP",
-        "status": "No Violation Identified",
-        "bottom_line": "None, Panola County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
-        "coordinates": [
-            -94.305156,
-            32.163978
-        ],
-        "severity": 1,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110052883581"
-    },
-    {
-        "facility": "GENPAK-CARTHAGE",
-        "status": "Violation Identified",
-        "bottom_line": "CARTHAGE, Panola County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
-        "coordinates": [
-            -94.33174,
-            32.15435
-        ],
-        "severity": 1,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110070376944"
-    },
-    {
-        "facility": "PANOLA-BETHANY WSC PLANT 1 WWTF",
-        "status": "No Violation Identified",
-        "bottom_line": "PANOLA, Panola County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
-        "coordinates": [
-            -94.0525,
-            32.370555
-        ],
-        "severity": 1,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110064640811"
     },
     {
         "facility": "ANGUS WSC-PLANT - 212 FM 739",
