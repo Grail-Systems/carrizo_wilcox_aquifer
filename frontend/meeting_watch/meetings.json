@@ -5006,6 +5006,31 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/3043?meeting=751993"
   },
+  "8b2350bcc4a1": {
+   "body": "Pineywoods Community Academy Board",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 4,
+      "counted": [
+       "2026-12-08",
+       "2026-12-09",
+       "2026-12-10",
+       "2026-12-11"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-07T14:09",
+    "meeting_date": "2026-12-14",
+    "meeting_read": {
+     "date": "2026-12-14",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/3043?meeting=751995"
+  },
   "8bcedfc517b7": {
    "body": "Diboll ISD Board of Trustees",
    "facts": {
@@ -9340,5 +9365,5 @@
    "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-12-07T13:08:06"
+ "updated": "2026-12-07T14:08:24"
 }
