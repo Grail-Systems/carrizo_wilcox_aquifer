@@ -7468,6 +7468,31 @@
    },
    "url": "https://www.cityofzavalla.com/post/special-called-meeting"
   },
+  "ca14dde5b41a": {
+   "body": "Diboll ISD Board of Trustees",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 4,
+      "counted": [
+       "2026-12-08",
+       "2026-12-09",
+       "2026-12-10",
+       "2026-12-11"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-07T17:09",
+    "meeting_date": "2026-12-14",
+    "meeting_read": {
+     "date": "2026-12-14",
+     "time": "17:30"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2232?meeting=781573"
+  },
   "ca4b4f80e9be": {
    "body": "Pineywoods Groundwater Conservation District",
    "facts": {
@@ -8590,6 +8615,50 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN112125.pdf"
   },
+  "eb675a61d9b0": {
+   "body": "Diboll City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-12-03",
+       "2026-12-04",
+       "2026-12-07"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-07T17:12",
+    "flags": [
+     "Water, wells or wastewater",
+     "Public records rules",
+     "Zoning or land use"
+    ],
+    "meeting_date": "2026-12-08",
+    "meeting_date_in_file_name": "2026-12-08",
+    "meeting_read": {
+     "date": "2026-12-08",
+     "time": "17:15"
+    },
+    "posting_certified": {
+     "date": "2026-12-02"
+    },
+    "session": "regular",
+    "website_file_date": "2026-12-07T17:04-06:00"
+   },
+   "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/DECEMBER_8_2026_AGENDA_PACKET(1).pdf"
+  },
   "eb71bf05cd6f": {
    "body": "Pineywoods Community Academy Board",
    "facts": {
@@ -9365,5 +9434,5 @@
    "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-12-07T16:08:05"
+ "updated": "2026-12-07T17:08:36"
 }
