@@ -2121,6 +2121,42 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN021026.pdf"
   },
+  "397b1d50aaf8": {
+   "body": "Zavalla City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 3,
+      "counted": [
+       "2026-12-09",
+       "2026-12-10",
+       "2026-12-11"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_link_timestamp": {
+      "count": 3,
+      "counted": [
+       "2026-12-09",
+       "2026-12-10",
+       "2026-12-11"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-08T14:13",
+    "flags": [
+     "Water, wells or wastewater"
+    ],
+    "link_timestamp": "2026-12-08 13:40:09",
+    "meeting_date": "2026-12-14",
+    "meeting_read": {
+     "date": "2026-12-14"
+    },
+    "session": "regular"
+   },
+   "url": "https://www.cityofzavalla.com/post/regular-council-meeting-dec-14-2026"
+  },
   "398d79b6da88": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -9458,5 +9494,5 @@
    "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-12-08T13:11:23"
+ "updated": "2026-12-08T14:08:23"
 }
