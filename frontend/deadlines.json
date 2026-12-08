@@ -1,5 +1,5 @@
 {
-  "computed": "2026-12-07",
+  "computed": "2026-12-08",
   "note": "Deadlines are estimates. They skip weekends, Texas state holidays and closures an agency posts on its own site; other local holidays may differ.",
   "requests": [
     {
@@ -85,8 +85,8 @@
       "type": "legal",
       "due": "2026-11-17",
       "start": "2026-11-02",
-      "text": "Response was due Tue., Nov. 17 (10 business days after ETLC emailed the request). Past due by 12 business days.",
-      "overdue_bd": 12
+      "text": "Response was due Tue., Nov. 17 (10 business days after ETLC emailed the request). Past due by 13 business days.",
+      "overdue_bd": 13
     },
     {
       "key": "City of Lufkin|2026-11-02|CRR-2026-397",
@@ -96,7 +96,8 @@
       "type": "expected",
       "due": "2026-12-07",
       "start": "2026-11-18",
-      "text": "Expected around Mon., Dec. 7 (10 business days after ETLC's Nov. 18 follow-up asking for the Feb. 9 notice as posted and any posting record. The City first answered Nov. 18, one business day after the 10-business-day mark (Nov. 17).; no fixed legal deadline)."
+      "text": "Expected around Mon., Dec. 7 (10 business days after ETLC's Nov. 18 follow-up asking for the Feb. 9 notice as posted and any posting record. The City first answered Nov. 18, one business day after the 10-business-day mark (Nov. 17).; no fixed legal deadline).",
+      "overdue_bd": 1
     },
     {
       "key": "Pineywoods Groundwater Conservation District|2026-11-10|",
@@ -106,8 +107,8 @@
       "type": "legal",
       "due": "2026-11-25",
       "start": "2026-11-10",
-      "text": "Response was due Wed., Nov. 25 (10 business days after ETLC emailed the request). Past due by 6 business days.",
-      "overdue_bd": 6
+      "text": "Response was due Wed., Nov. 25 (10 business days after ETLC emailed the request). Past due by 7 business days.",
+      "overdue_bd": 7
     },
     {
       "key": "Pineywoods Groundwater Conservation District|2026-11-11|",
@@ -117,8 +118,8 @@
       "type": "legal",
       "due": "2026-11-25",
       "start": "2026-11-11",
-      "text": "Response was due Wed., Nov. 25 (10 business days after ETLC emailed the request). Past due by 6 business days.",
-      "overdue_bd": 6
+      "text": "Response was due Wed., Nov. 25 (10 business days after ETLC emailed the request). Past due by 7 business days.",
+      "overdue_bd": 7
     },
     {
       "key": "Pineywoods Groundwater Conservation District|2026-11-18|",
@@ -128,7 +129,8 @@
       "type": "legal",
       "due": "2026-12-07",
       "start": "2026-11-19",
-      "text": "Response due Mon., Dec. 7: 10 business days after receipt on Nov. 19 (emailed Nov. 18 at 5:28 PM, after business hours)."
+      "text": "Response was due Mon., Dec. 7 (10 business days after receipt on Nov. 19 (emailed Nov. 18 at 5:28 PM, after business hours)). Past due by 1 business day.",
+      "overdue_bd": 1
     },
     {
       "key": "City of Lufkin|2026-11-18|CRR-2026-403",
@@ -194,7 +196,8 @@
       "type": "legal",
       "due": "2026-12-07",
       "start": "2026-11-19",
-      "text": "Response due Mon., Dec. 7: 10 business days after ETLC emailed the request."
+      "text": "Response was due Mon., Dec. 7 (10 business days after ETLC emailed the request). Past due by 1 business day.",
+      "overdue_bd": 1
     },
     {
       "key": "Pineywoods Groundwater Conservation District|2026-11-25|",
