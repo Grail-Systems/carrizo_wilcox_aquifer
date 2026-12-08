@@ -3114,6 +3114,30 @@
    },
    "url": "https://www.cityoflufkin.com/Government/Agendas/2026/10.06.2026_Council Meeting Notice.pdf"
   },
+  "51ab514bacd9": {
+   "body": "Huntington ISD Board of Trustees",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 3,
+      "counted": [
+       "2026-12-09",
+       "2026-12-10",
+       "2026-12-11"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-08T15:09",
+    "meeting_date": "2026-12-14",
+    "meeting_read": {
+     "date": "2026-12-14",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/946?meeting=781655"
+  },
   "532fd14ba27c": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -9494,5 +9518,5 @@
    "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-12-08T14:08:23"
+ "updated": "2026-12-08T15:08:38"
 }
