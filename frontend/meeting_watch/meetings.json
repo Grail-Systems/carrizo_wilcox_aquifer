@@ -9119,6 +9119,30 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2055?meeting=757141"
   },
+  "f6e73351658d": {
+   "body": "Central ISD Board of Trustees (Pollok)",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 3,
+      "counted": [
+       "2026-12-09",
+       "2026-12-10",
+       "2026-12-11"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-08T12:10",
+    "meeting_date": "2026-12-14",
+    "meeting_read": {
+     "date": "2026-12-14",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/2291?meeting=773309"
+  },
   "f6f06d604687": {
    "body": "Hudson City Council",
    "facts": {
@@ -9434,5 +9458,5 @@
    "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-12-08T11:08:07"
+ "updated": "2026-12-08T12:08:50"
 }
