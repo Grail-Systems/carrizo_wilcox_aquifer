@@ -49,7 +49,7 @@
    "optional": true
   },
   "city-of-nacogdoches": {
-   "ok": true,
+   "ok": false,
    "optional": true
   },
   "city-of-zavalla": {
@@ -105,11 +105,11 @@
    "optional": true
   },
   "nacogdoches-pz": {
-   "ok": true,
+   "ok": false,
    "optional": true
   },
   "nacogdoches-type-b": {
-   "ok": true,
+   "ok": false,
    "optional": true
   },
   "pineywoods-community-academy": {
