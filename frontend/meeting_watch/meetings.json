@@ -8185,6 +8185,48 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=748125"
   },
+  "d82966cde601": {
+   "body": "Nacogdoches City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 3,
+      "counted": [
+       "2026-12-10",
+       "2026-12-11",
+       "2026-12-14"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-12-10",
+       "2026-12-11",
+       "2026-12-14"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-09T19:13",
+    "flags": [
+     "Data centers or crypto mining",
+     "Water, wells or wastewater"
+    ],
+    "meeting_date": "2026-12-15",
+    "meeting_listed": {
+     "time": "17:30"
+    },
+    "meeting_read": {
+     "date": "2026-12-15"
+    },
+    "posting_certified": {
+     "date": "2026-12-09"
+    },
+    "session": "regular"
+   },
+   "url": "https://nacogdochestx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1697,plainText=false)"
+  },
   "d8829c31e8a0": {
    "body": "Garrison ISD Board of Trustees",
    "facts": {
@@ -9729,5 +9771,5 @@
    "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-12-09T18:08:33"
+ "updated": "2026-12-09T19:08:08"
 }
