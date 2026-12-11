@@ -7848,6 +7848,26 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2055?meeting=729610"
   },
+  "cba5315ffb06": {
+   "body": "Cushing ISD Board of Trustees",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-11T13:13",
+    "meeting_date": "2026-12-14",
+    "meeting_read": {
+     "date": "2026-12-14",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/3932?meeting=781524"
+  },
   "cc88b9ea2c11": {
    "body": "Douglass ISD Board of Trustees",
    "facts": {
@@ -9808,5 +9828,5 @@
    "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-12-11T12:08:13"
+ "updated": "2026-12-11T13:08:35"
 }
