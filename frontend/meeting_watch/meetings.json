@@ -3058,6 +3058,43 @@
    },
    "url": "https://www.pgcd.org/uploads/media/Agenda-11-03-2025.pdf"
   },
+  "4ea031744688": {
+   "body": "Nacogdoches City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 3,
+      "counted": [
+       "2026-12-14",
+       "2026-12-15",
+       "2026-12-16"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-12-14",
+       "2026-12-15",
+       "2026-12-16"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-11T10:15",
+    "meeting_date": "2026-12-17",
+    "meeting_listed": {
+     "time": "12:00"
+    },
+    "meeting_read": {
+     "date": "2026-12-17"
+    },
+    "posting_certified": {
+     "date": "2026-12-11"
+    }
+   },
+   "url": "https://nacogdochestx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1699,plainText=false)"
+  },
   "4ebdc3ef0d9f": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -9771,5 +9808,5 @@
    "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-12-11T09:08:45"
+ "updated": "2026-12-11T10:11:27"
 }
