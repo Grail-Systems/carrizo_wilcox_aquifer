@@ -6453,6 +6453,30 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN090826_1.pdf"
   },
+  "a5841f95de1b": {
+   "body": "Hudson ISD Board of Trustees",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 3,
+      "counted": [
+       "2026-12-14",
+       "2026-12-15",
+       "2026-12-16"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-11T16:10",
+    "meeting_date": "2026-12-17",
+    "meeting_read": {
+     "date": "2026-12-17",
+     "time": "18:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/1672?meeting=781140"
+  },
   "a6cf04d8e195": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -9852,5 +9876,5 @@
    "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-12-11T15:08:40"
+ "updated": "2026-12-11T16:08:58"
 }
