@@ -1621,6 +1621,30 @@
    },
    "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/11.03.2026_SPECIAL_CALLED_Meeting_AGENDA_PACKET.pdf"
   },
+  "295ebaae5f2a": {
+   "body": "Nacogdoches ISD Board of Trustees",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 3,
+      "counted": [
+       "2026-12-14",
+       "2026-12-15",
+       "2026-12-16"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-11T15:10",
+    "meeting_date": "2026-12-17",
+    "meeting_read": {
+     "date": "2026-12-17",
+     "time": "17:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=779703"
+  },
   "299b8da1a740": {
    "body": "Diboll ISD Board of Trustees",
    "facts": {
@@ -9828,5 +9852,5 @@
    "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-12-11T14:08:29"
+ "updated": "2026-12-11T15:08:40"
 }
