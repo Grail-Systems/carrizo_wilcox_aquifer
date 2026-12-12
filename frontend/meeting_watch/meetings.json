@@ -82,50 +82,6 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1280?meeting=745561"
   },
-  "0481cfa0b79d": {
-   "body": "Lufkin City Council",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_first_seen_by_us": {
-      "count": 3,
-      "counted": [
-       "2026-12-07",
-       "2026-12-08",
-       "2026-12-09"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_link_timestamp": {
-      "count": 3,
-      "counted": [
-       "2026-12-07",
-       "2026-12-08",
-       "2026-12-09"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_website_file_date": {
-      "count": 3,
-      "counted": [
-       "2026-12-07",
-       "2026-12-08",
-       "2026-12-09"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "first_seen": "2026-12-05T15:08",
-    "link_timestamp": "2026-12-05 15:28:02",
-    "meeting_date": "2026-12-10",
-    "meeting_date_in_file_name": "2026-12-10",
-    "meeting_read": {
-     "date": "2026-12-10",
-     "time": "16:00"
-    },
-    "website_file_date": "2026-12-05T14:28-06:00"
-   },
-   "url": "https://www.cityoflufkin.com/Government/Notice of Potential Quorums/Notice of Potential Quorum _12.10.2026 (AmpZ).pdf"
-  },
   "0552f5d2020e": {
    "body": "Lufkin Planning & Zoning Commission",
    "facts": {
@@ -3082,43 +3038,6 @@
    },
    "url": "https://www.pgcd.org/uploads/media/Agenda-11-03-2025.pdf"
   },
-  "4ea031744688": {
-   "body": "Nacogdoches City Council",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_first_seen_by_us": {
-      "count": 3,
-      "counted": [
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_posting_certified": {
-      "count": 3,
-      "counted": [
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "first_seen": "2026-12-11T10:15",
-    "meeting_date": "2026-12-17",
-    "meeting_listed": {
-     "time": "12:00"
-    },
-    "meeting_read": {
-     "date": "2026-12-17"
-    },
-    "posting_certified": {
-     "date": "2026-12-11"
-    }
-   },
-   "url": "https://nacogdochestx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1699,plainText=false)"
-  },
   "4ebdc3ef0d9f": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -3783,6 +3702,75 @@
    },
    "url": "https://hudsontx.com/documents/45/20250109_City_of_Hudson_Regular_Council_Meeting.pdf"
   },
+  "63579746b51d": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 5,
+      "counted": [
+       "2026-12-10",
+       "2026-12-11",
+       "2026-12-14",
+       "2026-12-15",
+       "2026-12-16"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_link_timestamp": {
+      "count": 5,
+      "counted": [
+       "2026-12-10",
+       "2026-12-11",
+       "2026-12-14",
+       "2026-12-15",
+       "2026-12-16"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 5,
+      "counted": [
+       "2026-12-10",
+       "2026-12-11",
+       "2026-12-14",
+       "2026-12-15",
+       "2026-12-16"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 5,
+      "counted": [
+       "2026-12-10",
+       "2026-12-11",
+       "2026-12-14",
+       "2026-12-15",
+       "2026-12-16"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-09T17:08",
+    "link_timestamp": "2026-12-09 17:44:30",
+    "meeting_date": "2026-12-17",
+    "meeting_date_in_file_name": "2026-12-17",
+    "meeting_listed": {
+     "time": "17:30"
+    },
+    "meeting_read": {
+     "date": "2026-12-17",
+     "time": "17:30"
+    },
+    "notice_kind": "quorum",
+    "posting_certified": {
+     "date": "2026-12-09",
+     "time": "17:00"
+    },
+    "website_file_date": "2026-12-09T16:44-06:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Notice of Potential Quorum _12.17.2026 (capa).pdf"
+  },
   "6374366bdafa": {
    "body": "Douglass ISD Board of Trustees",
    "facts": {
@@ -3838,6 +3826,51 @@
     }
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2055?meeting=766387"
+  },
+  "64ed48182101": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 3,
+      "counted": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_link_timestamp": {
+      "count": 3,
+      "counted": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-12-07",
+       "2026-12-08",
+       "2026-12-09"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-05T15:08",
+    "link_timestamp": "2026-12-05 15:28:02",
+    "meeting_date": "2026-12-10",
+    "meeting_date_in_file_name": "2026-12-10",
+    "meeting_read": {
+     "date": "2026-12-10",
+     "time": "16:00"
+    },
+    "notice_kind": "quorum",
+    "website_file_date": "2026-12-05T14:28-06:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Notice of Potential Quorums/Notice of Potential Quorum _12.10.2026 (AmpZ).pdf"
   },
   "65c1c3aa2eac": {
    "body": "Angelina County Commissioners Court",
@@ -4411,6 +4444,44 @@
    },
    "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/February_10_2026_Agenda_Packet.pdf"
   },
+  "72bcef0125a9": {
+   "body": "Nacogdoches City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 3,
+      "counted": [
+       "2026-12-14",
+       "2026-12-15",
+       "2026-12-16"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-12-14",
+       "2026-12-15",
+       "2026-12-16"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-11T10:15",
+    "meeting_date": "2026-12-17",
+    "meeting_listed": {
+     "time": "12:00"
+    },
+    "meeting_read": {
+     "date": "2026-12-17"
+    },
+    "notice_kind": "quorum",
+    "posting_certified": {
+     "date": "2026-12-11"
+    }
+   },
+   "url": "https://nacogdochestx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1699,plainText=false)"
+  },
   "731127c497e7": {
    "body": "Garrison ISD Board of Trustees",
    "facts": {
@@ -4613,6 +4684,60 @@
     "website_file_date": "2026-06-10T17:01-05:00"
    },
    "url": "https://www.cityoflufkin.com/Government/Agendas/2026/02.03.26_Council Meeting Notice.pdf"
+  },
+  "79f0a28787c8": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 4,
+      "counted": [
+       "2026-09-29",
+       "2026-09-30",
+       "2026-10-01",
+       "2026-10-02"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 4,
+      "counted": [
+       "2026-09-29",
+       "2026-09-30",
+       "2026-10-01",
+       "2026-10-02"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 4,
+      "counted": [
+       "2026-09-29",
+       "2026-09-30",
+       "2026-10-01",
+       "2026-10-02"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-09-28 11:08:54",
+    "meeting_date": "2026-10-03",
+    "meeting_date_in_file_name": "2026-10-03",
+    "meeting_listed": {
+     "time": "18:00"
+    },
+    "meeting_read": {
+     "date": "2026-10-03",
+     "time": "18:00"
+    },
+    "notice_kind": "quorum",
+    "posting_certified": {
+     "date": "2026-09-28",
+     "time": "17:00"
+    },
+    "website_file_date": "2026-09-28T10:09-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Notice of Potential Quorums/Notice of Potential Quorum _10.03.2026.pdf"
   },
   "7aa99f73296b": {
    "body": "Hudson City Council",
@@ -5633,74 +5758,6 @@
    },
    "url": "https://hudsontx.com/documents/45/20251009_City_of_Hudson_Regular_Council_Meeting.pdf"
   },
-  "956536243668": {
-   "body": "Lufkin City Council",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_first_seen_by_us": {
-      "count": 5,
-      "counted": [
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_link_timestamp": {
-      "count": 5,
-      "counted": [
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_posting_certified": {
-      "count": 5,
-      "counted": [
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_website_file_date": {
-      "count": 5,
-      "counted": [
-       "2026-12-10",
-       "2026-12-11",
-       "2026-12-14",
-       "2026-12-15",
-       "2026-12-16"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "first_seen": "2026-12-09T17:08",
-    "link_timestamp": "2026-12-09 17:44:30",
-    "meeting_date": "2026-12-17",
-    "meeting_date_in_file_name": "2026-12-17",
-    "meeting_listed": {
-     "time": "17:30"
-    },
-    "meeting_read": {
-     "date": "2026-12-17",
-     "time": "17:30"
-    },
-    "posting_certified": {
-     "date": "2026-12-09",
-     "time": "17:00"
-    },
-    "website_file_date": "2026-12-09T16:44-06:00"
-   },
-   "url": "https://www.cityoflufkin.com/Government/Notice of Potential Quorum _12.17.2026 (capa).pdf"
-  },
   "95fe4a55e31a": {
    "body": "Pineywoods Groundwater Conservation District",
    "facts": {
@@ -6512,6 +6569,66 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN083126.pdf"
   },
+  "a842dbb829e5": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_link_timestamp": {
+      "count": 6,
+      "counted": [
+       "2026-10-07",
+       "2026-10-08",
+       "2026-10-09",
+       "2026-10-12",
+       "2026-10-13",
+       "2026-10-14"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_posting_certified": {
+      "count": 6,
+      "counted": [
+       "2026-10-07",
+       "2026-10-08",
+       "2026-10-09",
+       "2026-10-12",
+       "2026-10-13",
+       "2026-10-14"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 6,
+      "counted": [
+       "2026-10-07",
+       "2026-10-08",
+       "2026-10-09",
+       "2026-10-12",
+       "2026-10-13",
+       "2026-10-14"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "link_timestamp": "2026-10-06 14:16:27",
+    "meeting_date": "2026-10-15",
+    "meeting_date_in_file_name": "2026-10-15",
+    "meeting_listed": {
+     "time": "17:30"
+    },
+    "meeting_read": {
+     "date": "2026-10-15",
+     "time": "17:30"
+    },
+    "notice_kind": "quorum",
+    "posting_certified": {
+     "date": "2026-10-06",
+     "time": "12:00"
+    },
+    "website_file_date": "2026-10-06T13:16-05:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Notice of Potential Quorums/Notice of Potential Quorum _10.15.2026 (capa).pdf"
+  },
   "a976c1665e67": {
    "body": "Hudson City Council",
    "facts": {
@@ -6617,65 +6734,6 @@
     "website_file_date": "2026-11-06T14:18-06:00"
    },
    "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/NOVEMBER_10_2026_AGENDA_PACKET.pdf"
-  },
-  "aa5f3b64a073": {
-   "body": "Lufkin City Council",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_link_timestamp": {
-      "count": 6,
-      "counted": [
-       "2026-10-07",
-       "2026-10-08",
-       "2026-10-09",
-       "2026-10-12",
-       "2026-10-13",
-       "2026-10-14"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_posting_certified": {
-      "count": 6,
-      "counted": [
-       "2026-10-07",
-       "2026-10-08",
-       "2026-10-09",
-       "2026-10-12",
-       "2026-10-13",
-       "2026-10-14"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_website_file_date": {
-      "count": 6,
-      "counted": [
-       "2026-10-07",
-       "2026-10-08",
-       "2026-10-09",
-       "2026-10-12",
-       "2026-10-13",
-       "2026-10-14"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "link_timestamp": "2026-10-06 14:16:27",
-    "meeting_date": "2026-10-15",
-    "meeting_date_in_file_name": "2026-10-15",
-    "meeting_listed": {
-     "time": "17:30"
-    },
-    "meeting_read": {
-     "date": "2026-10-15",
-     "time": "17:30"
-    },
-    "posting_certified": {
-     "date": "2026-10-06",
-     "time": "12:00"
-    },
-    "website_file_date": "2026-10-06T13:16-05:00"
-   },
-   "url": "https://www.cityoflufkin.com/Government/Notice of Potential Quorums/Notice of Potential Quorum _10.15.2026 (capa).pdf"
   },
   "aa611be61aaf": {
    "body": "Douglass ISD Board of Trustees",
@@ -8718,59 +8776,6 @@
    },
    "url": "https://www.cityoflufkin.com/01.06.2026_Council Meeting Notice.pdf"
   },
-  "e3a6248e5d20": {
-   "body": "Lufkin City Council",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_link_timestamp": {
-      "count": 4,
-      "counted": [
-       "2026-09-29",
-       "2026-09-30",
-       "2026-10-01",
-       "2026-10-02"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_posting_certified": {
-      "count": 4,
-      "counted": [
-       "2026-09-29",
-       "2026-09-30",
-       "2026-10-01",
-       "2026-10-02"
-      ],
-      "holidays_skipped": {}
-     },
-     "from_website_file_date": {
-      "count": 4,
-      "counted": [
-       "2026-09-29",
-       "2026-09-30",
-       "2026-10-01",
-       "2026-10-02"
-      ],
-      "holidays_skipped": {}
-     }
-    },
-    "link_timestamp": "2026-09-28 11:08:54",
-    "meeting_date": "2026-10-03",
-    "meeting_date_in_file_name": "2026-10-03",
-    "meeting_listed": {
-     "time": "18:00"
-    },
-    "meeting_read": {
-     "date": "2026-10-03",
-     "time": "18:00"
-    },
-    "posting_certified": {
-     "date": "2026-09-28",
-     "time": "17:00"
-    },
-    "website_file_date": "2026-09-28T10:09-05:00"
-   },
-   "url": "https://www.cityoflufkin.com/Government/Notice of Potential Quorums/Notice of Potential Quorum _10.03.2026.pdf"
-  },
   "e509efc0fca0": {
    "body": "Central Heights ISD Board of Trustees",
    "facts": {
@@ -9876,5 +9881,5 @@
    "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-12-11T19:08:56"
+ "updated": "2026-12-11T20:08:44"
 }
