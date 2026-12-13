@@ -774,8 +774,8 @@
         "status": "Violation Identified",
         "bottom_line": "HENDERSON, Rusk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 10.",
         "coordinates": [
-            -94.716306,
-            32.214306
+            -94.751583,
+            32.26125
         ],
         "severity": 10,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110034210084"
@@ -983,8 +983,8 @@
         "status": "Violation Identified",
         "bottom_line": "TRINITY, Trinity County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 12.",
         "coordinates": [
-            -95.3585,
-            30.94347
+            -95.359917,
+            30.943222
         ],
         "severity": 10,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110010922252"
@@ -1346,8 +1346,8 @@
         "status": "Significant Violation",
         "bottom_line": "TYLER, Smith County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 10. Flagged as significant violator.",
         "coordinates": [
-            -95.32327,
-            32.255505
+            -95.323758,
+            32.255708
         ],
         "severity": 10,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110015748734"
@@ -1963,7 +1963,7 @@
         "bottom_line": "SAN AUGUSTINE, San Augustine County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 9.",
         "coordinates": [
             -94.107139,
-            31.510181
+            31.510167
         ],
         "severity": 9,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009770676"
@@ -2116,8 +2116,8 @@
         "status": "No Violation Identified",
         "bottom_line": "AVALON, Ellis County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 9.",
         "coordinates": [
-            -96.792194,
-            32.19875
+            -96.79248,
+            32.199799
         ],
         "severity": 9,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009781904"
@@ -3040,8 +3040,8 @@
         "status": "Violation Identified",
         "bottom_line": "MALAKOFF, Henderson County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 6.",
         "coordinates": [
-            -95.965816,
-            32.05237
+            -95.965799,
+            32.052352
         ],
         "severity": 6,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110010921869"
@@ -3080,7 +3080,7 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013218017"
     },
     {
-        "facility": "CITY OF BLOOMING GROVE  WWTP",
+        "facility": "CITY OF BLOOMING GROVE  WWTF",
         "status": "No Violation Identified",
         "bottom_line": "BLOOMING GROVE, Navarro County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 6.",
         "coordinates": [
@@ -3760,6 +3760,17 @@
         ],
         "severity": 4,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009778892"
+    },
+    {
+        "facility": "WHITE ROCK ESTATES WWTP",
+        "status": "Violation Identified",
+        "bottom_line": "TRINITY, Trinity County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 4.",
+        "coordinates": [
+            -95.274917,
+            30.913222
+        ],
+        "severity": 4,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110010843007"
     },
     {
         "facility": "BEACON BAY MARINA &AMP;AMP RV PARK WWTP",
@@ -4475,17 +4486,6 @@
         ],
         "severity": 3,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009780479"
-    },
-    {
-        "facility": "WHITE ROCK ESTATES WWTP",
-        "status": "No Violation Identified",
-        "bottom_line": "TRINITY, Trinity County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
-        "coordinates": [
-            -95.274917,
-            30.913222
-        ],
-        "severity": 3,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110010843007"
     },
     {
         "facility": "ALABAMA COUSHATTA INDIAN RESERVATION 1",
