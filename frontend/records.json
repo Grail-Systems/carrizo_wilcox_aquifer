@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-12-17",
   "requests": [
     {
       "agency": "City of Lufkin",
@@ -382,7 +382,7 @@
       "agency": "Angelina County",
       "number": "",
       "filed": "2026-09-25",
-      "status": "Records received",
+      "status": "Answered by most offices; Precinct 1 says its records went to the Attorney General with the Judge's",
       "state": "done",
       "asked": "Any road use agreement with the companies; tax abatement applications, drafts and reinvestment zone records for either site, including the Long Leaf Generating LLC abatement approved in May 2025; Resolution 010-26; county permits for either site; records of the Oncor easement to Exacore LLC filed May 13, 2025; correspondence with the companies; records of the Nov. 7, 2025 meeting; and letters of support.",
       "events": [
@@ -401,6 +401,22 @@
         {
           "date": "2026-11-20",
           "text": "The City of Lufkin had logged a copy of the Angelina County request in its own records portal as CRR-2026-317. The City's portal shows CRR-2026-317 as Cancelled with no documents, because the City does not hold these records. This request is tracked here, with Angelina County."
+        },
+        {
+          "date": "2026-12-06",
+          "text": "ETLC wrote Commissioners Sprinkle, Berry and Jeffrey and the County Attorney directly, asking each office for the same records, including any record of the May 13, 2025 Oncor-to-Exacore encroachment easement."
+        },
+        {
+          "date": "2026-12-06",
+          "text": "County Attorney: his office has no responsive records."
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Commissioner Jeffrey (Precinct 4): no record."
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Commissioner Berry: no records. Commissioner Sprinkle (Precinct 1): his records were included with Judge Wright's and sent to the Attorney General for an opinion. Asked which letter covered them, he said the Dec. 3 letter is the only one he knows of."
         }
       ],
       "waiting": "Nothing further. ETLC is reviewing the County's records.",
@@ -960,7 +976,7 @@
       "agency": "City of Lufkin",
       "number": "CRR-2026-413",
       "filed": "2026-11-23",
-      "status": "Waiting on the City",
+      "status": "No records or ruling request as of Dec. 15",
       "state": "waiting",
       "asked": "Mayor Mark Hicks's emails about the Amp Z / EPG data center project from July 1, 2025 on, including messages sent from or received at his company address (mark@hicks-co.com); the City's requests asking him to search; a list of his City-account sent mail on the project; and the records retention schedule that applies.",
       "events": [
@@ -971,6 +987,10 @@
         {
           "date": "2026-11-24",
           "text": "The City logged this request as CRR-2026-413 (received Nov. 24) and asked ETLC to answer two yes/no questions on redactions."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "As of Dec. 15 we had received no records and no notice that the City asked the Attorney General for a ruling."
         }
       ],
       "waiting": "The City's records, or a copy of any request to the Attorney General. ETLC asked for them by Dec. 11.",
@@ -1021,6 +1041,233 @@
         "start": "2026-11-25",
         "kind": "legal",
         "start_note": "ETLC emailed the request"
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-425",
+      "filed": "2026-12-02",
+      "state": "partial",
+      "status": "Ordinance and time statement released Dec. 14; effective date still asked",
+      "asked": "A copy of Ordinance No. 5176, the City's public information time-limit ordinance given final approval Dec. 1, as adopted, with its effective date, and ETLC's running time statement under Government Code Section 552.275.",
+      "events": [
+        {
+          "date": "2026-12-02",
+          "text": "Request emailed to the City Secretary."
+        },
+        {
+          "date": "2026-12-03",
+          "text": "The City logged it as CRR-2026-425."
+        },
+        {
+          "date": "2026-12-14",
+          "text": "The City completed the request: Ordinance No. 5176 and the time statement."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "ETLC asked the City Secretary for the ordinance's effective date, the one part still open."
+        }
+      ],
+      "waiting": "The ordinance's effective date.",
+      "found": [],
+      "clock": {
+        "start": "2026-12-02",
+        "kind": "legal",
+        "start_note": "ETLC emailed the request during business hours"
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-426",
+      "filed": "2026-12-02",
+      "state": "done",
+      "status": "Released Dec. 14; the City answered our follow-up Dec. 16",
+      "asked": "The City's existing records of how much water each City well pumped, by month, from Jan. 1, 2023 to the present, for 24 City wells numbered from 3 to 34.",
+      "events": [
+        {
+          "date": "2026-12-02",
+          "text": "Request emailed to the City Secretary after business hours."
+        },
+        {
+          "date": "2026-12-03",
+          "text": "The City logged it as CRR-2026-426."
+        },
+        {
+          "date": "2026-12-14",
+          "text": "The City completed the request and released its well pumping logs."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "ETLC asked the City about nine City wells that don't appear in the logs."
+        },
+        {
+          "date": "2026-12-16",
+          "text": "The City answered that the nine wells are out of service and it has no records for them."
+        }
+      ],
+      "waiting": "",
+      "found": [
+        "The logs show how much groundwater Lufkin pumps and which wells do the work. Nine of the City wells named in the request don't appear in them. The full story is at pineywoodsledger.com/lufkin-wells."
+      ],
+      "clock": {
+        "start": "2026-12-03",
+        "kind": "legal",
+        "start_note": "receipt on Dec. 3 (emailed Dec. 2 after business hours)"
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-435",
+      "filed": "2026-12-06",
+      "state": "waiting",
+      "status": "Open: answer asked by Dec. 21",
+      "asked": "Records since Jan. 1, 2024 about electric service at the former Southland paper mill site (the Kolb substation and the existing 55 megawatts described in Amp Z's Nov. 22, 2026 letter), the cryptocurrency mining operation at or beside the site, including communications with or about Exacore LLC, communications with Oncor, EPG or Verdant about power at the site, and the questions the City sent Amp Z that the Nov. 22 letter answers.",
+      "events": [
+        {
+          "date": "2026-12-06",
+          "text": "Request emailed to the City Secretary and the public information address on a Sunday."
+        },
+        {
+          "date": "2026-12-10",
+          "text": "The City logged it as CRR-2026-435. It counts the request date as Dec. 7."
+        }
+      ],
+      "waiting": "The records.",
+      "found": [],
+      "clock": {
+        "start": "2026-12-07",
+        "kind": "legal",
+        "start_note": "receipt on Mon. Dec. 7 (emailed Sunday, Dec. 6); the City agrees on Dec. 7"
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-440",
+      "filed": "2026-12-13",
+      "state": "waiting",
+      "status": "Open: waiting for records",
+      "asked": "Pump settings and water levels for the City of Lufkin's wells.",
+      "events": [
+        {
+          "date": "2026-12-13",
+          "text": "Request emailed to the City's public information address on a Sunday."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "The City logged it as CRR-2026-440. ETLC answered the City's redaction questions the same day."
+        }
+      ],
+      "waiting": "The records.",
+      "found": [],
+      "clock": {
+        "start": "2026-12-14",
+        "kind": "legal",
+        "start_note": "receipt on Mon. Dec. 14 (emailed Sunday, Dec. 13)"
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-441",
+      "filed": "2026-12-14",
+      "state": "waiting",
+      "status": "Open: waiting for records",
+      "asked": "The City's current city limits and ETJ map for the former Southland paper mill property; any existing record showing which of the 31 parcels in Amp Z's Nov. 22 letter are inside the city limits; annexation or disannexation ordinances since 2000 covering those parcels; disannexation or ETJ-release requests since 2025 and the City's responses; and the attachments to a Feb. 5, 2026 email titled \"IDA & De-annexation catch up.\"",
+      "events": [
+        {
+          "date": "2026-12-14",
+          "text": "Request emailed to the City Secretary."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "The City logged it as CRR-2026-441. ETLC answered the City's redaction questions the same day."
+        }
+      ],
+      "waiting": "The records.",
+      "found": [],
+      "clock": {
+        "start": "2026-12-14",
+        "kind": "legal",
+        "start_note": "ETLC emailed the request during business hours"
+      }
+    },
+    {
+      "agency": "Angelina County",
+      "number": "",
+      "filed": "2026-11-30",
+      "state": "ag",
+      "status": "At the Attorney General: the County is asking to withhold the records",
+      "asked": "HyperDataGrid's corrected tax abatement application for its Ben Dunn Road site, with attachments; any transmittal and record of when the County received it; and correspondence about correcting or refiling the application since March 1, 2026.",
+      "events": [
+        {
+          "date": "2026-11-30",
+          "text": "Request emailed to the County's public information officer, with the County Judge's and County Attorney's offices copied."
+        },
+        {
+          "date": "2026-12-01",
+          "text": "Commissioner Jeffrey: he has none of the items."
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Judge Wright wrote that his office found the application, related documents and communications, but believes they are confidential or excepted, and is asking the Attorney General for a decision."
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Commissioner Berry: nothing responsive."
+        }
+      ],
+      "waiting": "The Attorney General's ruling.",
+      "found": [],
+      "clock": {
+        "start": "2026-11-30",
+        "kind": "legal",
+        "start_note": "ETLC emailed the request during business hours",
+        "ag_requested": "2026-12-03"
+      }
+    },
+    {
+      "agency": "Angelina County Appraisal District",
+      "number": "",
+      "filed": "2026-12-06",
+      "state": "waiting",
+      "status": "Open: answer asked by Dec. 21",
+      "asked": "For tax years 2025 and 2026, the owner name, account number and location of every business personal property account on or beside the former Southland paper mill property, including any for cryptocurrency mining or data processing equipment. Public appraisal roll information only.",
+      "events": [
+        {
+          "date": "2026-12-06",
+          "text": "Request emailed to the appraisal district on a Sunday."
+        }
+      ],
+      "waiting": "The records.",
+      "found": [],
+      "clock": {
+        "start": "2026-12-07",
+        "kind": "legal",
+        "start_note": "receipt on Mon. Dec. 7 (emailed Sunday, Dec. 6)"
+      }
+    },
+    {
+      "agency": "City of Corsicana",
+      "number": "",
+      "filed": "2026-12-08",
+      "state": "waiting",
+      "status": "Open: received Dec. 9",
+      "asked": "Riot Corsicana's yearly tax abatement compliance certifications to the City since Oct. 15, 2024, with any jobs or payroll reports; any 2026 notice about assigning the abatement or leasing the property, and the City's reply; any note passing those to Navarro County; and the City's own abatement agreement with Riot Corsicana, if it has one.",
+      "events": [
+        {
+          "date": "2026-12-08",
+          "text": "Request emailed to the City after business hours."
+        },
+        {
+          "date": "2026-12-09",
+          "text": "The City Secretary confirmed the City received it."
+        }
+      ],
+      "waiting": "The records.",
+      "found": [],
+      "clock": {
+        "start": "2026-12-09",
+        "kind": "legal",
+        "start_note": "receipt on Dec. 9 (emailed Dec. 8 after business hours)"
       }
     }
   ]
