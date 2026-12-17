@@ -88,7 +88,7 @@
         },
         {
           "date": "2026-11-02",
-          "text": "The City said it could not locate Exhibit D-1 (the Pineywoods well permits) to the 2009 Water Addendum, has no policy on use of City letterhead, and does not search officials' private email itself but asks them to search and provide responsive records. ETLC's questions on the 5 million gallon per day reservation became a new request, CRR-2026-362."
+          "text": "The City said it could not locate one exhibit to the 2009 Water Addendum, has no policy on use of City letterhead, and does not search officials' private email itself but asks them to search and provide responsive records. ETLC's follow-up questions became a new request, CRR-2026-362."
         },
         {
           "date": "2026-11-04",
@@ -540,9 +540,7 @@
       "found": [
         "The City asked for a $21 million Water Supply and Infrastructure Grant. Council approved Resolution 2026-0010 on July 21, 2026, 5-0.",
         "The main project is to rehab or redrill nine existing wells that the application says were 'initially drilled for industrial use' and 'have never been used for potable drinking water,' with a combined 4,590 acre-feet a year.",
-        "The City's water rights affidavit lists the nine wells with their Pineywoods permit numbers. Those permits add up to about 4,590.7 acre-feet a year (ETLC's math).",
-        "The City's site certificate attaches the land and well-site descriptions from its 2009 purchase of Abitibi's water system.",
-        "The application answered 'No' to enforcement actions in the past three years. The same release includes a 2024 TCEQ Agreed Order (Docket 2020-1536-MWD-E) and a March 2026 TCEQ notice of violation. ETLC is asking how the question was meant to be answered."
+        "The City's water rights affidavit lists the nine wells with their Pineywoods permit numbers. Those permits add up to about 4,590.7 acre-feet a year (ETLC's math)."
       ],
       "clock": {
         "start": "2026-11-02",
@@ -602,7 +600,7 @@
       "filed": "2026-11-02",
       "status": "At the Attorney General (City missed its 10-day deadline); partial release Nov. 19; ETLC comments filed Nov. 19",
       "state": "ag",
-      "asked": "Records on the 5 million gallon per day water reservation in the City's 2009 purchase from Abitibi-Consolidated: notices of maximum water requirement, any assignment of the reservation, whether it was ended or renewed, and yearly water billed to the mill property.",
+      "asked": "Records about the water terms of the City's 2009 purchase of the mill's water system, and water billed to the mill property.",
       "events": [
         {
           "date": "2026-10-30",
@@ -618,7 +616,7 @@
         },
         {
           "date": "2026-11-19",
-          "text": "The City asked the Attorney General for a ruling to withhold parts of a water consumption history report for Verdant Industries, LLC's utility account at 3868 Hwy 103 E, citing Government Code 552.1331 (advanced meter data). In its letter, the City acknowledged it did not request a ruling within the 10-business-day deadline. The City said the rest of the records are ready once an $18 balance is paid, due by Dec. 4."
+          "text": "The City asked the Attorney General for a ruling to withhold parts of a water consumption history report, citing Government Code 552.1331 (advanced meter data). In its letter, the City acknowledged it did not request a ruling within the 10-business-day deadline. The City said the rest of the records are ready once an $18 balance is paid, due by Dec. 4."
         },
         {
           "date": "2026-11-19",
@@ -638,7 +636,7 @@
         },
         {
           "date": "2026-11-19",
-          "text": "ETLC wrote the City listing the files received in the Nov. 19 release and asked for the parts of the water consumption report not under review, the other requested items or a written statement that none exist, and billing records from March 2009 to March 5, 2012, before the advanced meter was installed."
+          "text": "ETLC wrote the City listing the files received in the Nov. 19 release and asked for the parts of the water consumption report not under review, the other requested items or a written statement that none exist, and older billing records."
         }
       ],
       "waiting": "Waiting for the Attorney General's ruling on the water consumption report.",
@@ -656,7 +654,7 @@
       "filed": "2026-11-02",
       "status": "Open: waiting for records",
       "state": "waiting",
-      "asked": "District permits, registrations, amendments and transfer records for the water wells on the former Southland Paper Mill property, including Wells Nos. 1-6 and 8-14 named in the City of Lufkin's 2009 purchase of groundwater rights from Abitibi-Consolidated. The City says it cannot locate its copies.",
+      "asked": "District permit and transfer records for the water wells on the former Southland Paper Mill property.",
       "events": [
         {
           "date": "2026-11-02",
@@ -692,7 +690,7 @@
         },
         {
           "date": "2026-11-19",
-          "text": "The District said the Lufkin well permits were sent to City employee Mike Jones on Oct. 13, 2026. ETLC asked the City for that transmittal the same day. The permits themselves still haven't been sent to ETLC."
+          "text": "The District said it sent the Lufkin well permits to the City on Oct. 13, 2026. ETLC asked the City for that transmittal the same day. The permits themselves still haven't been sent to ETLC."
         }
       ],
       "waiting": "The permit records, and an answer on who already received them and when.",
@@ -758,7 +756,7 @@
       "filed": "2026-11-10",
       "status": "Open: waiting for records",
       "state": "waiting",
-      "asked": "Records of the Nov. 9, 2026 board meeting: both posted agendas and when each was posted; the rulemaking notice; minutes; the full recording; the vote record and how each director voted; the adopted rule text; sign-in sheets and written comments; communications with Pitman Farms or R.W. Harden & Associates about the Rule 5.15 amendments or Pitman's well permits since Jan. 1, 2026; and Pitman's permit applications and hydrogeological report.",
+      "asked": "Records of the Nov. 9, 2026 board meeting: both posted agendas and when each was posted; the rulemaking notice; minutes; the full recording; the vote record and how each director voted; the adopted rule text; sign-in sheets and written comments; communications with Pitman Farms or its consultants about the Rule 5.15 amendments or Pitman's well permits since Jan. 1, 2026; and Pitman's permit applications and hydrogeological report.",
       "events": [
         {
           "date": "2026-11-10",
@@ -783,7 +781,7 @@
       "filed": "2026-11-11",
       "status": "Open: waiting for records",
       "state": "waiting",
-      "asked": "Any modeling runs, analyses, presentations or memos the Board considered for its Nov. 9, 2026 discussion of GMA 11 desired future conditions comparing Scenario 26.1 (and 26-2 through 26-6) with Scenario 33, including which version of Scenario 33 was used; and any document stating the District's recommendation or position for the Nov. 18, 2026 GMA 11 meeting.",
+      "asked": "Modeling and analysis records the Board considered for its Nov. 9, 2026 discussion of regional groundwater planning, and any record of the District's position for the Nov. 18, 2026 regional planning meeting.",
       "events": [
         {
           "date": "2026-11-11",
@@ -804,7 +802,7 @@
       "filed": "2026-11-18",
       "status": "Open: waiting for records",
       "state": "waiting",
-      "asked": "The Board's 2026 terms document and Kevin Gee's status as a director and Board President; any conflict-of-interest or recusal records since Jan. 1, 2025 about the City of Lufkin's mill wells, Amp Z or Pitman Family Farms; the District's transmittal of Lufkin well permit information to the City; and District communications since Jan. 1, 2025 with Amp Z and related companies about water at the former paper mill site or Lake Kurth.",
+      "asked": "The Board's 2026 terms document; conflict-of-interest and recusal records since Jan. 1, 2025; and District communications since Jan. 1, 2025 with data center companies about water.",
       "waiting": "Waiting for the District to release records or certify a date.",
       "found": [],
       "events": [
@@ -825,13 +823,13 @@
       "filed": "2026-11-18",
       "status": "Open: waiting for records",
       "state": "waiting",
-      "asked": "The recorded March 19, 2009 Special Warranty Deed from Abitibi-Consolidated Corp. to the City (Angelina County Instrument No. 2009-00254060) with all exhibits; any 2009 document conveying groundwater rights, wells, well sites or Pineywoods well permits to the City; and any record of the permits for Wells 1-6 and 8-14 being transferred to the City at the Pineywoods District.",
+      "asked": "Records of the City's 2009 purchase of the former mill property and its water system.",
       "waiting": "Waiting for the City to release records.",
       "found": [],
       "events": [
         {
           "date": "2026-11-18",
-          "text": "Request emailed to the City Secretary. ETLC found the 2009 conveyance documents in the Angelina County Clerk's records, including an Assignment and Assumption of Utility Easements (Instrument No. 2009-00254063) transferring 29 easements from Abitibi to the City."
+          "text": "Request emailed to the City Secretary."
         },
         {
           "date": "2026-11-19",
@@ -850,7 +848,7 @@
       "filed": "2026-11-04",
       "status": "Records released Nov. 10 and Nov. 16; ETLC asked for missing items",
       "state": "partial",
-      "asked": "Kevin Gee's hiring and employment records: the 2018 job posting for Director of Engineering Services/City Engineer; his application and resume; his 2018 offer letter, signed acceptance and hiring approval; the number of applicants and the selection panel; his starting salary; his 2021 promotion to Assistant City Manager; and any agreement for his service as interim City Manager and City Manager, with amendments and his current salary.",
+      "asked": "Employment records for the City Manager.",
       "found": [],
       "events": [
         {
@@ -863,11 +861,11 @@
         },
         {
           "date": "2026-11-10",
-          "text": "The City released 15 pages: the 2018 hiring form (starting salary $110,000), the 2021 promotion form ($125,486.69 to $135,000), the Aug. 2, 2022 City Manager Agreement ($185,000), a 2024 addendum changing the residence requirement, and a Sept. 2026 pay form ($222,014.40 after a $10,000 merit raise approved Sept. 1, 2026). The City said the 2018 job posting, application and selection records were past their retention period."
+          "text": "The City released a first set of records."
         },
         {
           "date": "2026-11-16",
-          "text": "The City released Mr. Gee's 2018 job application (4 pages), which it had earlier said was past its retention period."
+          "text": "The City released more records."
         },
         {
           "date": "2026-11-17",
@@ -890,13 +888,13 @@
       "filed": "2026-11-19",
       "status": "Open: waiting for records",
       "state": "waiting",
-      "asked": "The Oct. 13, 2026 email or other transmittal from the Pineywoods Groundwater Conservation District to City employee Mike Jones, with all attachments, and any record forwarding, replying to or discussing it.",
+      "asked": "A transmittal from the Pineywoods Groundwater Conservation District to the City, with attachments, and any record discussing it.",
       "waiting": "Waiting for the City to assign a request number and release records.",
       "found": [],
       "events": [
         {
           "date": "2026-11-19",
-          "text": "Request emailed to the City Secretary after the Pineywoods District's general manager wrote that the District sent permits for the Lufkin wells to Mr. Jones on Oct. 13. The City had written on Nov. 2 that it could not locate those permits (Exhibit D-1)."
+          "text": "Request emailed to the City Secretary."
         }
       ],
       "clock": {
@@ -911,7 +909,7 @@
       "filed": "2026-11-19",
       "status": "Open: waiting for records",
       "state": "waiting",
-      "asked": "Every record of a change to City Manager Kevin Gee's pay from Aug. 2, 2022 to the present; the agenda and minutes of any 2024 City Council meeting that considered the addendum to his agreement; and any record of the residence period the Council approved under Section 16.1 of that agreement.",
+      "asked": "Pay records for the City Manager since Aug. 2, 2022, and related Council records.",
       "waiting": "Waiting for the City to assign a request number and release records.",
       "found": [],
       "events": [
@@ -932,7 +930,7 @@
       "filed": "2026-11-03",
       "state": "waiting",
       "status": "Revised estimate Nov. 20: $328.14 ($164.07 deposit); ETLC's answer due within 10 business days",
-      "asked": "Since Jan. 1, 2021: the City's current software and hosted-system contracts (finance, utility billing, permitting, court, records, public information requests, public safety) with purchase orders, invoices and renewals; vendor contracts and invoices for the SCADA or control systems serving water production, wells and wastewater (vendor names, terms and amounts only, nothing security-sensitive); network, internet, email, website and managed IT contracts and invoices; and any IT asset, software or vendor list.",
+      "asked": "The City's software, technology and vendor contracts since Jan. 1, 2021.",
       "events": [
         {
           "date": "2026-11-03",
@@ -1007,7 +1005,7 @@
       "filed": "2026-11-19",
       "status": "Waiting on the District",
       "state": "waiting",
-      "asked": "The production and pumping reports, and any annual water-use reports, for City of Lufkin Wells 1-6 and 8-14.",
+      "asked": "Production and water-use reports for City of Lufkin wells.",
       "events": [
         {
           "date": "2026-11-19",
