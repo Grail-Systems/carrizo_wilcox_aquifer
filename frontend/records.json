@@ -99,13 +99,13 @@
           "text": "The City said its written statements of staff time were included in the Oct. 13 cost estimate invoices."
         }
       ],
-      "waiting": "The Attorney General's ruling on the withheld records, due by about mid-December 2026, and the rest of the City's release.",
+      "waiting": "The Attorney General's ruling on the withheld records, and the rest of the City's release.",
       "clock": {
         "ag_requested": "2026-10-09"
       },
       "found": [
-        "The City released a first batch of records on Oct. 29. ETLC is reviewing them and will post them here.",
-        "The City asked the Attorney General to let it withhold the rest. A ruling is expected by about mid-December 2026."
+        "The City released a first batch of records on Oct. 29.",
+        "The City asked the Attorney General to let it withhold the rest. We're waiting for the ruling."
       ],
       "documents": [
         {
@@ -224,7 +224,7 @@
           "text": "ETLC filed comments with the Attorney General on this request and CRR-2026-315, and sent the City a copy."
         }
       ],
-      "waiting": "The Attorney General's ruling on the overlapping items, due by about mid-December 2026.",
+      "waiting": "The Attorney General's ruling on the overlapping items.",
       "found": [
         "The EDC says it has no site marketing materials for the mill sites and no board agendas or minutes mentioning data centers.",
         "Everything else we asked for is under review with CRR-2026-315."
@@ -374,8 +374,7 @@
         "certified": "2026-11-09"
       },
       "found": [
-        "The District sent its rules, board agendas and minutes, expired permits for three wells at the Ben Dunn Road site, and an email exchange with agents for that site.",
-        "The rest of the well, permit and correspondence records are still coming."
+        "The District sent its rules, board agendas and minutes, expired permits for three wells at the Ben Dunn Road site, and an email exchange with agents for that site."
       ]
     },
     {
@@ -460,7 +459,7 @@
           "text": "ETLC wrote that its founder spoke at the Feb. 9 meeting, as the City's own minutes and recording show, and asked whether any sign-in sheet, attendance sheet or speaker card was used that night and, if one was discarded, when and under what records retention schedule. Answer requested by Dec. 10, 2026."
         }
       ],
-      "waiting": "The City's written answer on the Feb. 9 sign-in sheet, requested by Dec. 10, 2026.",
+      "waiting": "The City's written answer on the Feb. 9 sign-in sheet.",
       "found": [
         "The approved Feb. 9 minutes reduce a resident's detailed comment on water to one sentence about “concerns.” The City's own recording has all of it.",
         "The Feb. 9 sign-in sheet was not included. ETLC's founder signed in that night; the City now says it has no sheet. On Nov. 24 we asked in writing whether any sheet was used and, if one was thrown out, under what retention schedule."
@@ -929,7 +928,7 @@
       "number": "CRR-2026-366",
       "filed": "2026-11-03",
       "state": "waiting",
-      "status": "Revised estimate Nov. 20: $328.14 ($164.07 deposit); ETLC's answer due within 10 business days",
+      "status": "Narrowed; $21.06 estimate accepted Dec. 11",
       "asked": "The City's software, technology and vendor contracts since Jan. 1, 2021.",
       "events": [
         {
@@ -951,11 +950,23 @@
         {
           "date": "2026-11-20",
           "text": "The City sent a revised estimate of $328.14 and asked for a $164.07 deposit within 10 business days. It said staff found about 55 contracts that may be responsive and would print payment histories for about 51 vendors instead of copying paper invoices."
+        },
+        {
+          "date": "2026-12-04",
+          "text": "ETLC answered the revised estimate in writing and narrowed the request."
+        },
+        {
+          "date": "2026-12-11",
+          "text": "The City sent a new estimate of $21.06 for the narrowed request."
+        },
+        {
+          "date": "2026-12-11",
+          "text": "ETLC accepted the $21.06 estimate that evening."
         }
       ],
       "found": [],
       "documents": [],
-      "waiting": "ETLC's decision on the revised estimate.",
+      "waiting": "The records.",
       "clock": {
         "kind": "legal",
         "start_note": "the City logged the request Nov. 4; it answered with a cost estimate Nov. 19, and the clock restarts when the deposit is paid (Gov't Code 552.263(e))",
@@ -1033,7 +1044,7 @@
           "text": "Request emailed to the District's general manager at 2:17 PM, asking for the records by Fri., Dec. 11, 2026 (10 business days, with the District closed Nov. 26–27)."
         }
       ],
-      "waiting": "The District's response, due Dec. 11.",
+      "waiting": "The District's response.",
       "found": [],
       "clock": {
         "start": "2026-11-25",
@@ -1299,15 +1310,15 @@
       "filed": "2026-12-16",
       "state": "waiting",
       "status": "Open: waiting for records",
-      "asked": "The approved minutes of the Jan. 6, Feb. 17 and March 3, 2026 City Council meetings, or the agenda packets that hold them. The three packets linked on the City's website wouldn't open for us.",
+      "asked": "The approved minutes of the Jan. 6, Feb. 17 and March 3, 2026 City Council meetings, or the agenda packets that hold them.",
       "events": [
         {
           "date": "2026-12-16",
-          "text": "ETLC emailed the City Secretary that three posted Council agenda packets wouldn't open and asked for the minutes in them."
+          "text": "ETLC asked the City Secretary for the three sets of minutes."
         },
         {
           "date": "2026-12-16",
-          "text": "The City Secretary wrote that the links opened for her and offered to log it as a public information request. That evening the City logged it as CRR-2026-450."
+          "text": "The City logged the request as CRR-2026-450."
         }
       ],
       "waiting": "The three sets of minutes.",
