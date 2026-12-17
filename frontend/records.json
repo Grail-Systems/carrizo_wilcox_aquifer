@@ -404,7 +404,7 @@
         },
         {
           "date": "2026-12-06",
-          "text": "ETLC wrote Commissioners Sprinkle, Berry and Jeffrey and the County Attorney directly, asking each office for the same records, including any record of the May 13, 2025 Oncor-to-Exacore encroachment easement."
+          "text": "ETLC wrote Commissioners Sprinkle, Berry and Jeffrey and the County Attorney directly, asking each office for the same records."
         },
         {
           "date": "2026-12-06",
@@ -1121,7 +1121,7 @@
       "filed": "2026-12-06",
       "state": "waiting",
       "status": "Open: answer asked by Dec. 21",
-      "asked": "Records since Jan. 1, 2024 about electric service at the former Southland paper mill site (the Kolb substation and the existing 55 megawatts described in Amp Z's Nov. 22, 2026 letter), the cryptocurrency mining operation at or beside the site, including communications with or about Exacore LLC, communications with Oncor, EPG or Verdant about power at the site, and the questions the City sent Amp Z that the Nov. 22 letter answers.",
+      "asked": "Records about electric service and operations at the former Southland paper mill site.",
       "events": [
         {
           "date": "2026-12-06",
@@ -1171,7 +1171,7 @@
       "filed": "2026-12-14",
       "state": "waiting",
       "status": "Open: waiting for records",
-      "asked": "The City's current city limits and ETJ map for the former Southland paper mill property; any existing record showing which of the 31 parcels in Amp Z's Nov. 22 letter are inside the city limits; annexation or disannexation ordinances since 2000 covering those parcels; disannexation or ETJ-release requests since 2025 and the City's responses; and the attachments to a Feb. 5, 2026 email titled \"IDA & De-annexation catch up.\"",
+      "asked": "City limits and annexation records for the former Southland paper mill property.",
       "events": [
         {
           "date": "2026-12-14",
@@ -1230,7 +1230,7 @@
       "filed": "2026-12-06",
       "state": "waiting",
       "status": "Open: answer asked by Dec. 21",
-      "asked": "For tax years 2025 and 2026, the owner name, account number and location of every business personal property account on or beside the former Southland paper mill property, including any for cryptocurrency mining or data processing equipment. Public appraisal roll information only.",
+      "asked": "Public appraisal roll information for business accounts at the former Southland paper mill property, tax years 2025 and 2026.",
       "events": [
         {
           "date": "2026-12-06",
@@ -1251,7 +1251,7 @@
       "filed": "2026-12-08",
       "state": "waiting",
       "status": "Open: received Dec. 9",
-      "asked": "Riot Corsicana's yearly tax abatement compliance certifications to the City since Oct. 15, 2024, with any jobs or payroll reports; any 2026 notice about assigning the abatement or leasing the property, and the City's reply; any note passing those to Navarro County; and the City's own abatement agreement with Riot Corsicana, if it has one.",
+      "asked": "Tax abatement compliance records for a large data center project in Corsicana.",
       "events": [
         {
           "date": "2026-12-08",
@@ -1269,6 +1269,101 @@
         "kind": "legal",
         "start_note": "receipt on Dec. 9 (emailed Dec. 8 after business hours)"
       }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-447",
+      "filed": "2026-12-15",
+      "state": "waiting",
+      "status": "Open: waiting for an answer",
+      "asked": "Whether the nine existing wells that the City's July 2026 state water grant application lists by Pineywoods permit number are the same nine City wells missing from the CRR-2026-426 logs, and any record that matches City well numbers to Pineywoods permit numbers.",
+      "events": [
+        {
+          "date": "2026-12-15",
+          "text": "ETLC emailed the question to the City Secretary, following up on CRR-2026-426."
+        },
+        {
+          "date": "2026-12-16",
+          "text": "The City logged it as a public information request, CRR-2026-447. ETLC answered the City's redaction questions the same day."
+        }
+      ],
+      "waiting": "The City's answer or the record.",
+      "found": [],
+      "clock": {
+        "start": "2026-12-15",
+        "kind": "legal",
+        "start_note": "ETLC emailed the question during business hours"
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-450",
+      "filed": "2026-12-16",
+      "state": "waiting",
+      "status": "Open: waiting for records",
+      "asked": "The approved minutes of the Jan. 6, Feb. 17 and March 3, 2026 City Council meetings, or the agenda packets that hold them. The three packets linked on the City's website wouldn't open for us.",
+      "events": [
+        {
+          "date": "2026-12-16",
+          "text": "ETLC emailed the City Secretary that three posted Council agenda packets wouldn't open and asked for the minutes in them."
+        },
+        {
+          "date": "2026-12-16",
+          "text": "The City Secretary wrote that the links opened for her and offered to log it as a public information request. That evening the City logged it as CRR-2026-450."
+        }
+      ],
+      "waiting": "The three sets of minutes.",
+      "found": [],
+      "clock": {
+        "start": "2026-12-16",
+        "kind": "legal",
+        "start_note": "ETLC emailed the request during business hours"
+      }
+    },
+    {
+      "agency": "Texas Attorney General",
+      "number": "R035719-121426",
+      "filed": "2026-12-14",
+      "state": "waiting",
+      "status": "Open: received Dec. 14",
+      "asked": "The letters the Attorney General's office sent in September and October 2026 asking data center operators or developers to report their water use, limited to any in Nacogdoches or Angelina County; the entries for those two counties on any list used to choose who got the letters; and any written responses from recipients in those counties.",
+      "events": [
+        {
+          "date": "2026-12-14",
+          "text": "Request filed through the Attorney General's Public Records Center, which logged it as received that day."
+        }
+      ],
+      "waiting": "The records.",
+      "found": [],
+      "clock": {
+        "start": "2026-12-14",
+        "kind": "legal",
+        "start_note": "the Attorney General's office logged it as received Dec. 14"
+      }
+    },
+    {
+      "agency": "USDA Food Safety and Inspection Service",
+      "number": "2027-FSIS-01768-F",
+      "filed": "2026-12-04",
+      "state": "waiting",
+      "status": "Open: federal Freedom of Information Act request, being processed",
+      "asked": "Under the federal Freedom of Information Act: records of any application for federal inspection of the planned Pitman Family Farms poultry plant near Lake Nacogdoches.",
+      "events": [
+        {
+          "date": "2026-12-04",
+          "text": "Request emailed to the agency's FOIA office, with its Dallas District Manager copied. The agency acknowledged it the same day and assigned it 2027-FSIS-01768-F."
+        },
+        {
+          "date": "2026-12-07",
+          "text": "The agency's FOIA staff asked for the names of the plants. ETLC explained the plant hasn't been built yet."
+        },
+        {
+          "date": "2026-12-08",
+          "text": "The agency said it will process the request as submitted."
+        }
+      ],
+      "waiting": "The records, or a written answer that none exist.",
+      "found": []
     }
   ]
 }
