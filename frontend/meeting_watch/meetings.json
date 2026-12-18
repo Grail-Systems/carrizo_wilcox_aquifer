@@ -2549,6 +2549,47 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1280?meeting=718504"
   },
+  "3e0b07e8f054": {
+   "body": "Angelina County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_clerk_stamp": {
+      "count": 3,
+      "counted": [
+       "2026-12-17",
+       "2026-12-18",
+       "2026-12-21"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_first_seen_by_us": {
+      "count": 1,
+      "counted": [
+       "2026-12-21"
+      ],
+      "holidays_skipped": {}
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-12-17",
+       "2026-12-18",
+       "2026-12-21"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "clerk_stamp": {
+     "date": "2026-12-16"
+    },
+    "first_seen": "2026-12-18T12:15",
+    "meeting_date_in_file_name": "2026-12-22",
+    "meeting_printed": "2026-12-22T10:00:00-06:00",
+    "session": "regular",
+    "website_file_date": "2026-12-16T16:18-06:00"
+   },
+   "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN122226.pdf"
+  },
   "3e308cab1ed3": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -9881,5 +9922,5 @@
    "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-12-16T07:08:36"
+ "updated": "2026-12-18T12:14:55"
 }
