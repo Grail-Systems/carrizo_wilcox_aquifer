@@ -5049,6 +5049,30 @@
    },
    "url": "https://hudsontx.com/documents/45/20260219_City_of_Hudson_Council_Meeting.pdf"
   },
+  "81b9eb8bf8dd": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-21T12:19",
+    "flags": [
+     "Water, wells or wastewater"
+    ],
+    "meeting_date": "2026-12-22",
+    "meeting_date_in_file_name": "2026-12-22",
+    "meeting_read": {
+     "date": "2026-12-08",
+     "note": true
+    },
+    "session": "regular"
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_12222026-65"
+  },
   "82c32127afde": {
    "body": "Hudson City Council",
    "facts": {
@@ -9922,5 +9946,5 @@
    "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-12-21T08:15:15"
+ "updated": "2026-12-21T12:14:32"
 }
