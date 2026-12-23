@@ -44,6 +44,17 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110010842785"
     },
     {
+        "facility": "CITY OF LUFKIN WASTEWATER TREATMENT PLANT",
+        "status": "Significant Violation",
+        "bottom_line": "LUFKIN, Angelina County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 8. Flagged as significant violator.",
+        "coordinates": [
+            -94.749667,
+            31.287699
+        ],
+        "severity": 10,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110000504026"
+    },
+    {
         "facility": "CITY OF LUFKIN WATER PLANT",
         "status": "Violation Identified",
         "bottom_line": "LUFKIN, Angelina County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 11.",
@@ -211,7 +222,7 @@
     {
         "facility": "CHIRENO ISD",
         "status": "Violation Identified",
-        "bottom_line": "CHIRENO, Nacogdoches County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 10.",
+        "bottom_line": "CHIRENO, Nacogdoches County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 11.",
         "coordinates": [
             -94.348055,
             31.493611
@@ -486,7 +497,7 @@
     {
         "facility": "SAN AUGUSTINE WWTP",
         "status": "Violation Identified",
-        "bottom_line": "SAN AUGUSTINE, San Augustine County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 11.",
+        "bottom_line": "SAN AUGUSTINE, San Augustine County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 12.",
         "coordinates": [
             -94.118889,
             31.519944
@@ -607,7 +618,7 @@
     {
         "facility": "DOUBLE CREEK WASTEWATER TREATMENT PLANT",
         "status": "Violation Identified",
-        "bottom_line": "JACKSONVILLE, Cherokee County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 12.",
+        "bottom_line": "JACKSONVILLE, Cherokee County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 11.",
         "coordinates": [
             -95.20214,
             31.93473
@@ -705,8 +716,8 @@
     },
     {
         "facility": "CITY OF OVERTON WWTP",
-        "status": "Significant Violation",
-        "bottom_line": "OVERTON, Rusk County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 12. Flagged as significant violator.",
+        "status": "Violation Identified",
+        "bottom_line": "OVERTON, Rusk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 12.",
         "coordinates": [
             -94.958806,
             32.280694
@@ -728,7 +739,7 @@
     {
         "facility": "CITY OF TATUM WWTP",
         "status": "Violation Identified",
-        "bottom_line": "TATUM, Rusk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 12.",
+        "bottom_line": "TATUM, Rusk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 11.",
         "coordinates": [
             -94.520472,
             32.305694
@@ -768,17 +779,6 @@
         ],
         "severity": 10,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013215038"
-    },
-    {
-        "facility": "OAK HILL LIGNITE MINING AREA",
-        "status": "Violation Identified",
-        "bottom_line": "HENDERSON, Rusk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 10.",
-        "coordinates": [
-            -94.751583,
-            32.26125
-        ],
-        "severity": 10,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110034210084"
     },
     {
         "facility": "SHAN D WATER SUPPLY-PLANT - CR 2182 OFF SH 43",
@@ -847,6 +847,17 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110012837190"
     },
     {
+        "facility": "LAKEVIEW METHODIST CONFERENCE CENTER WWTP",
+        "status": "Significant Violation",
+        "bottom_line": "PALESTINE, Anderson County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 7. Flagged as significant violator.",
+        "coordinates": [
+            -95.687015,
+            31.65333
+        ],
+        "severity": 10,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110010842829"
+    },
+    {
         "facility": "MONTALBA WSC",
         "status": "Violation Identified",
         "bottom_line": "None, Anderson County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 11.",
@@ -871,7 +882,7 @@
     {
         "facility": "TDCJ COFFIELD UNIT",
         "status": "Significant Violation",
-        "bottom_line": "TENNESSEE COLONY, Anderson County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 11. Flagged as significant violator.",
+        "bottom_line": "TENNESSEE COLONY, Anderson County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 12. Flagged as significant violator.",
         "coordinates": [
             -95.888556,
             31.780722
@@ -903,8 +914,8 @@
     },
     {
         "facility": "NORTHSIDE WWTP",
-        "status": "Violation Identified",
-        "bottom_line": "CROCKETT, Houston County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 10.",
+        "status": "Significant Violation",
+        "bottom_line": "CROCKETT, Houston County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 10. Flagged as significant violator.",
         "coordinates": [
             -95.47441,
             31.33464
@@ -913,20 +924,9 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110064636764"
     },
     {
-        "facility": "SOUTHSIDE WWTP",
-        "status": "Violation Identified",
-        "bottom_line": "CROCKETT, Houston County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 10.",
-        "coordinates": [
-            -95.441889,
-            31.297389
-        ],
-        "severity": 10,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110010923484"
-    },
-    {
         "facility": "TDCJ EASTHAM UNIT",
-        "status": "Violation Identified",
-        "bottom_line": "LOVELADY, Houston County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 11.",
+        "status": "Significant Violation",
+        "bottom_line": "LOVELADY, Houston County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 11. Flagged as significant violator.",
         "coordinates": [
             -95.635,
             30.973889
@@ -980,8 +980,8 @@
     },
     {
         "facility": "CITY OF TRINITY",
-        "status": "Violation Identified",
-        "bottom_line": "TRINITY, Trinity County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 12.",
+        "status": "Significant Violation",
+        "bottom_line": "TRINITY, Trinity County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 12. Flagged as significant violator.",
         "coordinates": [
             -95.359917,
             30.943222
@@ -1133,6 +1133,17 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110055488869"
     },
     {
+        "facility": "CITY OF LIVINGSTON",
+        "status": "Significant Violation",
+        "bottom_line": "LIVINGSTON, Polk County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 7. Flagged as significant violator.",
+        "coordinates": [
+            -94.93439,
+            30.71097
+        ],
+        "severity": 10,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110002062534"
+    },
+    {
         "facility": "FLORIDA CAMP INN-FLORIDA CAMP INN WATER PLANT",
         "status": "Violation Identified",
         "bottom_line": "DALLAS, Polk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 11.",
@@ -1144,17 +1155,6 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110012908452"
     },
     {
-        "facility": "LAGOON RANCH RV RESORT WTF",
-        "status": "Significant Violation",
-        "bottom_line": "ONALASKA, Polk County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 6. Flagged as significant violator.",
-        "coordinates": [
-            -95.168611,
-            30.834722
-        ],
-        "severity": 10,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071158662"
-    },
-    {
         "facility": "MAGNOLIA RV PARK",
         "status": "Violation Identified",
         "bottom_line": "GOODRICH, Polk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 11.",
@@ -1164,6 +1164,17 @@
         ],
         "severity": 10,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013216536"
+    },
+    {
+        "facility": "MEMORIAL POINT UTILITY WWTP",
+        "status": "Significant Violation",
+        "bottom_line": "LIVINGSTON, Polk County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 6. Flagged as significant violator.",
+        "coordinates": [
+            -95.083806,
+            30.702111
+        ],
+        "severity": 10,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009781414"
     },
     {
         "facility": "R C WSC",
@@ -1244,8 +1255,8 @@
     },
     {
         "facility": "BEECHWOOD WSC",
-        "status": "Violation Identified",
-        "bottom_line": "HEMPHILL, Sabine County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 10.",
+        "status": "Significant Violation",
+        "bottom_line": "HEMPHILL, Sabine County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 10. Flagged as significant violator.",
         "coordinates": [
             -93.648038,
             31.207744
@@ -1267,7 +1278,7 @@
     {
         "facility": "CITY OF HEMPHILL WWTP",
         "status": "Violation Identified",
-        "bottom_line": "HEMPHILL, Sabine County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 11.",
+        "bottom_line": "HEMPHILL, Sabine County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 10.",
         "coordinates": [
             -93.853417,
             31.332389
@@ -1342,9 +1353,20 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009779463"
     },
     {
+        "facility": "CITY OF BULLARD WWTP",
+        "status": "Violation Identified",
+        "bottom_line": "BULLARD, Smith County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 10.",
+        "coordinates": [
+            -95.333812,
+            32.131659
+        ],
+        "severity": 10,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009778268"
+    },
+    {
         "facility": "CITY OF TYLER - SOUTHSIDE WASTEWATER TREATMENT PLANT",
         "status": "Significant Violation",
-        "bottom_line": "TYLER, Smith County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 10. Flagged as significant violator.",
+        "bottom_line": "TYLER, Smith County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 11. Flagged as significant violator.",
         "coordinates": [
             -95.323758,
             32.255708
@@ -1420,8 +1442,8 @@
     },
     {
         "facility": "CITY OF EUSTACE",
-        "status": "Significant Violation",
-        "bottom_line": "EUSTACE, Henderson County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 12. Flagged as significant violator.",
+        "status": "Violation Identified",
+        "bottom_line": "EUSTACE, Henderson County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 11.",
         "coordinates": [
             -96.000222,
             32.302083
@@ -1432,7 +1454,7 @@
     {
         "facility": "CITY OF MURCHISON-PLANT - 9581 3RD ST N",
         "status": "Significant Violation",
-        "bottom_line": "MURCHISON, Henderson County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 12. Flagged as significant violator.",
+        "bottom_line": "MURCHISON, Henderson County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 11. Flagged as significant violator.",
         "coordinates": [
             -95.746477,
             32.285226
@@ -1450,17 +1472,6 @@
         ],
         "severity": 10,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110012922070"
-    },
-    {
-        "facility": "CITY OF TRINIDAD WWTF 2",
-        "status": "Significant Violation",
-        "bottom_line": "TRINIDAD, Henderson County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 8. Flagged as significant violator.",
-        "coordinates": [
-            -96.071667,
-            32.136806
-        ],
-        "severity": 10,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009779551"
     },
     {
         "facility": "CLEAR CREEK RESORT WATER SYSTEM",
@@ -1575,7 +1586,7 @@
     {
         "facility": "STAR HARBOR WSP",
         "status": "Significant Violation",
-        "bottom_line": "MALAKOFF, Henderson County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 10. Flagged as significant violator.",
+        "bottom_line": "MALAKOFF, Henderson County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 11. Flagged as significant violator.",
         "coordinates": [
             -96.055844,
             32.195317
@@ -1615,17 +1626,6 @@
         ],
         "severity": 10,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110052747131"
-    },
-    {
-        "facility": "CITY OF BECKVILLE WWTF",
-        "status": "Significant Violation",
-        "bottom_line": "BECKVILLE, Panola County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 6. Flagged as significant violator.",
-        "coordinates": [
-            -94.449725,
-            32.232153
-        ],
-        "severity": 10,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110008153283"
     },
     {
         "facility": "CITY OF CARTHAGE",
@@ -1991,15 +1991,37 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013214770"
     },
     {
-        "facility": "SOUTHSIDE WTP",
-        "status": "Violation Identified",
-        "bottom_line": "HENDERSON, Rusk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 9.",
+        "facility": "OAK HILL LIGNITE MINING AREA",
+        "status": "No Violation Identified",
+        "bottom_line": "HENDERSON, Rusk County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 9.",
         "coordinates": [
-            -94.815972,
-            32.111806
+            -94.751583,
+            32.26125
         ],
         "severity": 9,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071155506"
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110034210084"
+    },
+    {
+        "facility": "CAYUGA ISD",
+        "status": "Violation Identified",
+        "bottom_line": "CAYUGA, Anderson County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 9.",
+        "coordinates": [
+            -95.926611,
+            31.924306
+        ],
+        "severity": 9,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110010843043"
+    },
+    {
+        "facility": "FRANKSTON CADDO CREEK WWTP",
+        "status": "Violation Identified",
+        "bottom_line": "FRANKSTON, Anderson County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 9.",
+        "coordinates": [
+            -95.49604,
+            32.042884
+        ],
+        "severity": 9,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110010923340"
     },
     {
         "facility": "TDCJ COFFIELD UNIT-PLANT - WELL 4A",
@@ -2013,15 +2035,15 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110012840079"
     },
     {
-        "facility": "MEMORIAL POINT UTILITY WWTP",
+        "facility": "TRINITY RURAL WSC WTP",
         "status": "Significant Violation",
-        "bottom_line": "LIVINGSTON, Polk County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 5. Flagged as significant violator.",
+        "bottom_line": "TRINITY, Trinity County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 5. Flagged as significant violator.",
         "coordinates": [
-            -95.083806,
-            30.702111
+            -95.384134,
+            30.877008
         ],
         "severity": 9,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009781414"
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110046338067"
     },
     {
         "facility": "CITY OF PINELAND WWTP",
@@ -2046,28 +2068,6 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013213708"
     },
     {
-        "facility": "CITY OF BULLARD WWTP",
-        "status": "Violation Identified",
-        "bottom_line": "BULLARD, Smith County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 9.",
-        "coordinates": [
-            -95.333812,
-            32.131659
-        ],
-        "severity": 9,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009778268"
-    },
-    {
-        "facility": "CITY OF WINONA WWTF",
-        "status": "Violation Identified",
-        "bottom_line": "WINONA, Smith County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 9.",
-        "coordinates": [
-            -95.165361,
-            32.483889
-        ],
-        "severity": 9,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009777875"
-    },
-    {
         "facility": "CHRISTIAN YOUTH FOUNDATION MAIN",
         "status": "No Violation Identified",
         "bottom_line": "None, Henderson County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 9.",
@@ -2077,6 +2077,17 @@
         ],
         "severity": 9,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110052840119"
+    },
+    {
+        "facility": "CITY OF TRINIDAD WWTF 2",
+        "status": "Violation Identified",
+        "bottom_line": "TRINIDAD, Henderson County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 9.",
+        "coordinates": [
+            -96.071667,
+            32.136806
+        ],
+        "severity": 9,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009779551"
     },
     {
         "facility": "FLAT CREEK COVE PROPERTY OWNERS ASSOCIAT-PLANT - FLATCREEK DR",
@@ -2112,15 +2123,15 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013219560"
     },
     {
-        "facility": "AVALON WWTP",
-        "status": "No Violation Identified",
-        "bottom_line": "AVALON, Ellis County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 9.",
+        "facility": "GOODALTA POWER CENTER PLANT",
+        "status": "Violation Identified",
+        "bottom_line": "KERENS, Navarro County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 9.",
         "coordinates": [
-            -96.79248,
-            32.199799
+            -96.223333,
+            32.07
         ],
         "severity": 9,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009781904"
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110070563175"
     },
     {
         "facility": "CITY OF ITALY-PLANT - 108 SIMMS ST",
@@ -2132,17 +2143,6 @@
         ],
         "severity": 9,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009770523"
-    },
-    {
-        "facility": "CITY OF LUFKIN WASTEWATER TREATMENT PLANT",
-        "status": "Violation Identified",
-        "bottom_line": "LUFKIN, Angelina County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 8.",
-        "coordinates": [
-            -94.749667,
-            31.287699
-        ],
-        "severity": 8,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110000504026"
     },
     {
         "facility": "CYBERSHIELD OF TEXAS INC",
@@ -2277,6 +2277,17 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013214930"
     },
     {
+        "facility": "SOUTHSIDE WTP",
+        "status": "Violation Identified",
+        "bottom_line": "HENDERSON, Rusk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 8.",
+        "coordinates": [
+            -94.815972,
+            32.111806
+        ],
+        "severity": 8,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071155506"
+    },
+    {
         "facility": "B B S WSC-PLANT 1 - 1204 W FM 837",
         "status": "Violation Identified",
         "bottom_line": "MONTALBA, Anderson County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 8.",
@@ -2286,28 +2297,6 @@
         ],
         "severity": 8,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110012839688"
-    },
-    {
-        "facility": "CAYUGA ISD",
-        "status": "Violation Identified",
-        "bottom_line": "CAYUGA, Anderson County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 8.",
-        "coordinates": [
-            -95.926611,
-            31.924306
-        ],
-        "severity": 8,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110010843043"
-    },
-    {
-        "facility": "FRANKSTON CADDO CREEK WWTP",
-        "status": "Violation Identified",
-        "bottom_line": "FRANKSTON, Anderson County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 8.",
-        "coordinates": [
-            -95.49604,
-            32.042884
-        ],
-        "severity": 8,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110010923340"
     },
     {
         "facility": "LAKEVIEW METHODIST CONFERENCE CTR-PLANT - 3 MI W OF FM 322 / HWY 294",
@@ -2343,6 +2332,17 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009780709"
     },
     {
+        "facility": "SOUTHSIDE WWTP",
+        "status": "Violation Identified",
+        "bottom_line": "CROCKETT, Houston County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 8.",
+        "coordinates": [
+            -95.441889,
+            31.297389
+        ],
+        "severity": 8,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110010923484"
+    },
+    {
         "facility": "CITY OF GROVETON-CHLORINATOR",
         "status": "Significant Violation",
         "bottom_line": "GROVETON, Trinity County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 4. Flagged as significant violator.",
@@ -2354,15 +2354,26 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013208714"
     },
     {
-        "facility": "TRINITY RURAL WSC WTP",
-        "status": "Significant Violation",
-        "bottom_line": "TRINITY, Trinity County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 4. Flagged as significant violator.",
+        "facility": "TRINITY PINES CONFERENCE CENTER WWTF",
+        "status": "Violation Identified",
+        "bottom_line": "TRINITY, Trinity County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 8.",
         "coordinates": [
-            -95.384134,
-            30.877008
+            -95.314083,
+            30.931833
         ],
         "severity": 8,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110046338067"
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110030995074"
+    },
+    {
+        "facility": "CAMP CHO-YEH CENTRAL CAMP WWTP",
+        "status": "Significant Violation",
+        "bottom_line": "LIVINGSTON, Polk County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 4. Flagged as significant violator.",
+        "coordinates": [
+            -94.92405,
+            30.741899
+        ],
+        "severity": 8,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071501835"
     },
     {
         "facility": "CITY OF CORRIGAN",
@@ -2420,15 +2431,15 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013216572"
     },
     {
-        "facility": "TIMBERWOOD NURSING HOME",
+        "facility": "PINELAND MANUFACTURING COMPLEX",
         "status": "Violation Identified",
-        "bottom_line": "LIVINGSTON, Polk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 8.",
+        "bottom_line": "PINELAND, Sabine County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 8.",
         "coordinates": [
-            -94.95091,
-            30.67659
+            -93.965389,
+            31.245
         ],
         "severity": 8,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009774226"
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110000458825"
     },
     {
         "facility": "CITY OF ATHENS",
@@ -2440,17 +2451,6 @@
         ],
         "severity": 8,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013247227"
-    },
-    {
-        "facility": "CITY OF MALAKOFF WWTP",
-        "status": "Significant Violation",
-        "bottom_line": "MALAKOFF, Henderson County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 4. Flagged as significant violator.",
-        "coordinates": [
-            -96.029222,
-            32.162306
-        ],
-        "severity": 8,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110006801327"
     },
     {
         "facility": "SOUTH MURVAUL WSC-PLANT - CR 194 / CR 175",
@@ -2475,26 +2475,15 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110061058796"
     },
     {
-        "facility": "DULWORTH ENTERPRISES",
-        "status": "Violation Identified",
-        "bottom_line": "RICE, Navarro County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 8.",
+        "facility": "AVALON WWTP",
+        "status": "No Violation Identified",
+        "bottom_line": "AVALON, Ellis County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 8.",
         "coordinates": [
-            -96.47262,
-            32.19286
+            -96.79248,
+            32.199799
         ],
         "severity": 8,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071073421"
-    },
-    {
-        "facility": "GOODALTA POWER CENTER PLANT",
-        "status": "Violation Identified",
-        "bottom_line": "KERENS, Navarro County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 8.",
-        "coordinates": [
-            -96.223333,
-            32.07
-        ],
-        "severity": 8,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110070563175"
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009781904"
     },
     {
         "facility": "CITY OF FERRIS",
@@ -2508,6 +2497,17 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110012934888"
     },
     {
+        "facility": "CITY OF DIBOLL WWTP",
+        "status": "Violation Identified",
+        "bottom_line": "DIBOLL, Angelina County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 7.",
+        "coordinates": [
+            -94.797446,
+            31.16659
+        ],
+        "severity": 7,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110064622234"
+    },
+    {
         "facility": "WOODLAWN WSC-PLANT - HWY 103 WEST",
         "status": "Violation Identified",
         "bottom_line": "LUFKIN, Angelina County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 7.",
@@ -2517,6 +2517,17 @@
         ],
         "severity": 7,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110012837699"
+    },
+    {
+        "facility": "TEXAS MATERIALS DBA FEW READY MIX - NACOGDOCHES PLANT",
+        "status": "Significant Violation",
+        "bottom_line": "NACOGDOCHES, Nacogdoches County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 3. Flagged as significant violator.",
+        "coordinates": [
+            -94.648333,
+            31.58484
+        ],
+        "severity": 7,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071848040"
     },
     {
         "facility": "HUBER WSC",
@@ -2629,37 +2640,15 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009776260"
     },
     {
-        "facility": "TRINITY PINES CONFERENCE CENTER WWTF",
+        "facility": "RTP COMPANY CROCKETT",
         "status": "Violation Identified",
-        "bottom_line": "TRINITY, Trinity County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 7.",
+        "bottom_line": "CROCKETT, Houston County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 7.",
         "coordinates": [
-            -95.314083,
-            30.931833
+            -95.481167,
+            31.363056
         ],
         "severity": 7,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110030995074"
-    },
-    {
-        "facility": "CAMP CHO-YEH CENTRAL CAMP WWTP",
-        "status": "Significant Violation",
-        "bottom_line": "LIVINGSTON, Polk County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 3. Flagged as significant violator.",
-        "coordinates": [
-            -94.92405,
-            30.741899
-        ],
-        "severity": 7,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071501835"
-    },
-    {
-        "facility": "CITY OF LIVINGSTON",
-        "status": "Violation Identified",
-        "bottom_line": "LIVINGSTON, Polk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 7.",
-        "coordinates": [
-            -94.93439,
-            30.71097
-        ],
-        "severity": 7,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110002062534"
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110000607889"
     },
     {
         "facility": "KICKAPOO ESTATES-PLANT - MARTIN DR / WHITE BASS LN",
@@ -2673,9 +2662,20 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013216019"
     },
     {
-        "facility": "LAKE LIVINGSTON VILLAGE WWTP",
+        "facility": "LAGOON RANCH RV RESORT WTF",
         "status": "Violation Identified",
-        "bottom_line": "POLK COUNTY, Polk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 7.",
+        "bottom_line": "ONALASKA, Polk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 7.",
+        "coordinates": [
+            -95.168611,
+            30.834722
+        ],
+        "severity": 7,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071158662"
+    },
+    {
+        "facility": "LAKE LIVINGSTON VILLAGE WWTP",
+        "status": "No Violation Identified",
+        "bottom_line": "POLK COUNTY, Polk County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 7.",
         "coordinates": [
             -95.046063,
             30.729658
@@ -2695,6 +2695,28 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013217615"
     },
     {
+        "facility": "TIMBERWOOD NURSING & REHABILITATION CENTER",
+        "status": "Significant Violation",
+        "bottom_line": "LIVINGSTON, Polk County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 3. Flagged as significant violator.",
+        "coordinates": [
+            -94.9126,
+            30.75467
+        ],
+        "severity": 7,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110072130497"
+    },
+    {
+        "facility": "TIMBERWOOD NURSING HOME",
+        "status": "No Violation Identified",
+        "bottom_line": "LIVINGSTON, Polk County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 7.",
+        "coordinates": [
+            -94.95091,
+            30.67659
+        ],
+        "severity": 7,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009774226"
+    },
+    {
         "facility": "WOODSY HOLLOW CAMPGROUND-PLANT",
         "status": "Violation Identified",
         "bottom_line": "COLDPSRING, Polk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 7.",
@@ -2706,15 +2728,15 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110052976240"
     },
     {
-        "facility": "PINELAND MANUFACTURING COMPLEX",
+        "facility": "BLACKHAWK CREEK WWTP",
         "status": "Violation Identified",
-        "bottom_line": "PINELAND, Sabine County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 7.",
+        "bottom_line": "WHITEHOUSE, Smith County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 7.",
         "coordinates": [
-            -93.965389,
-            31.245
+            -95.192978,
+            32.201518
         ],
         "severity": 7,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110000458825"
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009778124"
     },
     {
         "facility": "CHRISTIAN YOUTH FOUNDATION CREATIV",
@@ -2739,6 +2761,17 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013245381"
     },
     {
+        "facility": "CITY OF MALAKOFF WWTP",
+        "status": "Significant Violation",
+        "bottom_line": "MALAKOFF, Henderson County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 3. Flagged as significant violator.",
+        "coordinates": [
+            -96.029222,
+            32.162306
+        ],
+        "severity": 7,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110006801327"
+    },
+    {
         "facility": "CRESCENT HEIGHTS WSC",
         "status": "Violation Identified",
         "bottom_line": "None, Henderson County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 7.",
@@ -2759,6 +2792,17 @@
         ],
         "severity": 7,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013245602"
+    },
+    {
+        "facility": "TOOL WTP",
+        "status": "Significant Violation",
+        "bottom_line": "TOOL, Henderson County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 3. Flagged as significant violator.",
+        "coordinates": [
+            -96.152398,
+            32.260227
+        ],
+        "severity": 7,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110064612254"
     },
     {
         "facility": "CITY OF BECKVILLE-PLANT 3 - HWY 149",
@@ -2794,6 +2838,17 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013217919"
     },
     {
+        "facility": "CITY OF CORSICANA PWS",
+        "status": "Significant Violation",
+        "bottom_line": "PURDON, Navarro County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 3. Flagged as significant violator.",
+        "coordinates": [
+            -96.68644,
+            31.96149
+        ],
+        "severity": 7,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110070916805"
+    },
+    {
         "facility": "CITY OF FROST-PLANT - NAVARRO MILLS",
         "status": "Violation Identified",
         "bottom_line": "FROST, Navarro County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 7.",
@@ -2805,15 +2860,15 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013219542"
     },
     {
-        "facility": "WHITE ROCK WWTP",
+        "facility": "DULWORTH ENTERPRISES",
         "status": "Violation Identified",
-        "bottom_line": "CORSICANA, Navarro County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 7.",
+        "bottom_line": "RICE, Navarro County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 7.",
         "coordinates": [
-            -96.21682,
-            32.00083
+            -96.47262,
+            32.19286
         ],
         "severity": 7,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110070502765"
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071073421"
     },
     {
         "facility": "BON WIER WSC",
@@ -2827,17 +2882,6 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013219962"
     },
     {
-        "facility": "CITY OF DIBOLL WWTP",
-        "status": "Violation Identified",
-        "bottom_line": "DIBOLL, Angelina County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 6.",
-        "coordinates": [
-            -94.797446,
-            31.16659
-        ],
-        "severity": 6,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110064622234"
-    },
-    {
         "facility": "LAKEVIEW GROCERY-PLANT - 5896 HWY 147",
         "status": "No Violation Identified",
         "bottom_line": "ZAVALLA, Angelina County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 6.",
@@ -2849,17 +2893,6 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110051864808"
     },
     {
-        "facility": "STRICKLAND SEPTIC",
-        "status": "Significant Violation",
-        "bottom_line": "LUFKIN, Angelina County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 2. Flagged as significant violator.",
-        "coordinates": [
-            -94.670067,
-            31.352726
-        ],
-        "severity": 6,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110072143873"
-    },
-    {
         "facility": "NACOGDOCHES PLANT 2A WWTP",
         "status": "Violation Identified",
         "bottom_line": "NACOGDOCHES, Nacogdoches County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 6.",
@@ -2869,17 +2902,6 @@
         ],
         "severity": 6,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110064610372"
-    },
-    {
-        "facility": "TEXAS MATERIALS DBA FEW READY MIX - NACOGDOCHES PLANT",
-        "status": "Significant Violation",
-        "bottom_line": "NACOGDOCHES, Nacogdoches County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 2. Flagged as significant violator.",
-        "coordinates": [
-            -94.648333,
-            31.58484
-        ],
-        "severity": 6,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071848040"
     },
     {
         "facility": "WODEN ISD WWTP",
@@ -2915,17 +2937,6 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013213806"
     },
     {
-        "facility": "STRYKER CREEK STEAM ELECTRIC STATION",
-        "status": "No Violation Identified",
-        "bottom_line": "JACKSONVILLE, Cherokee County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 6.",
-        "coordinates": [
-            -94.989939,
-            31.939826
-        ],
-        "severity": 6,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110008147665"
-    },
-    {
         "facility": "SOUTH RUSK COUNTY WSC",
         "status": "No Violation Identified",
         "bottom_line": "None, Rusk County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 6.",
@@ -2937,17 +2948,6 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013215074"
     },
     {
-        "facility": "LAKEVIEW METHODIST CONFERENCE CENTER WWTP",
-        "status": "No Violation Identified",
-        "bottom_line": "PALESTINE, Anderson County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 6.",
-        "coordinates": [
-            -95.687015,
-            31.65333
-        ],
-        "severity": 6,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110010842829"
-    },
-    {
         "facility": "WALMART DISTRIBUTION CENTER-PLANT - 14836 FM 645",
         "status": "No Violation Identified",
         "bottom_line": "CORSICANA, Anderson County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 6.",
@@ -2957,17 +2957,6 @@
         ],
         "severity": 6,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110052537821"
-    },
-    {
-        "facility": "RTP COMPANY CROCKETT",
-        "status": "Violation Identified",
-        "bottom_line": "CROCKETT, Houston County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 6.",
-        "coordinates": [
-            -95.481167,
-            31.363056
-        ],
-        "severity": 6,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110000607889"
     },
     {
         "facility": "CAMDEN PLYWOOD & LUMBER",
@@ -2992,17 +2981,6 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013216091"
     },
     {
-        "facility": "TIMBERWOOD NURSING & REHABILITATION CENTER",
-        "status": "Significant Violation",
-        "bottom_line": "LIVINGSTON, Polk County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 2. Flagged as significant violator.",
-        "coordinates": [
-            -94.9126,
-            30.75467
-        ],
-        "severity": 6,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110072130497"
-    },
-    {
         "facility": "YAUPON COVE",
         "status": "No Violation Identified",
         "bottom_line": "None, Polk County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 6.",
@@ -3025,15 +3003,15 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110070111298"
     },
     {
-        "facility": "BLACKHAWK CREEK WWTP",
-        "status": "Violation Identified",
-        "bottom_line": "WHITEHOUSE, Smith County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 6.",
+        "facility": "CITY OF WINONA WWTF",
+        "status": "No Violation Identified",
+        "bottom_line": "WINONA, Smith County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 6.",
         "coordinates": [
-            -95.192978,
-            32.201518
+            -95.165361,
+            32.483889
         ],
         "severity": 6,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009778124"
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009777875"
     },
     {
         "facility": "CROSS ROADS ISD WWTP",
@@ -3058,15 +3036,15 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013247307"
     },
     {
-        "facility": "TOOL WTP",
-        "status": "Significant Violation",
-        "bottom_line": "TOOL, Henderson County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 2. Flagged as significant violator.",
+        "facility": "CITY OF BECKVILLE WWTF",
+        "status": "No Violation Identified",
+        "bottom_line": "BECKVILLE, Panola County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 6.",
         "coordinates": [
-            -96.152398,
-            32.260227
+            -94.449725,
+            32.232153
         ],
         "severity": 6,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110064612254"
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110008153283"
     },
     {
         "facility": "CLAYTON WSC PLANT 2",
@@ -3078,39 +3056,6 @@
         ],
         "severity": 6,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013218017"
-    },
-    {
-        "facility": "CITY OF BLOOMING GROVE  WWTF",
-        "status": "No Violation Identified",
-        "bottom_line": "BLOOMING GROVE, Navarro County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 6.",
-        "coordinates": [
-            -96.707047,
-            32.093791
-        ],
-        "severity": 6,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110006687102"
-    },
-    {
-        "facility": "CITY OF CORSICANA PWS",
-        "status": "Significant Violation",
-        "bottom_line": "PURDON, Navarro County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 2. Flagged as significant violator.",
-        "coordinates": [
-            -96.68644,
-            31.96149
-        ],
-        "severity": 6,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110070916805"
-    },
-    {
-        "facility": "CITY OF DAWSON WWTP",
-        "status": "Violation Identified",
-        "bottom_line": "DAWSON, Navarro County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 6.",
-        "coordinates": [
-            -96.703253,
-            31.891595
-        ],
-        "severity": 6,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110006687308"
     },
     {
         "facility": "CITY OF RICHLAND-PLANT - CR 2340 / CR 2344",
@@ -3135,17 +3080,6 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013219882"
     },
     {
-        "facility": "PELICAN ISLE WWTP",
-        "status": "Violation Identified",
-        "bottom_line": "KERENS, Navarro County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 6.",
-        "coordinates": [
-            -96.171932,
-            31.994621
-        ],
-        "severity": 6,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009774137"
-    },
-    {
         "facility": "PURDON WATER",
         "status": "Violation Identified",
         "bottom_line": "None, Navarro County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 6.",
@@ -3155,6 +3089,17 @@
         ],
         "severity": 6,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013219702"
+    },
+    {
+        "facility": "WHITE ROCK WWTP",
+        "status": "No Violation Identified",
+        "bottom_line": "CORSICANA, Navarro County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 6.",
+        "coordinates": [
+            -96.21682,
+            32.00083
+        ],
+        "severity": 6,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110070502765"
     },
     {
         "facility": "ARTESIAN SPRINGS",
@@ -3224,8 +3169,8 @@
     },
     {
         "facility": "CONTRACTORS SUPPLIES",
-        "status": "Violation Identified",
-        "bottom_line": "NACOGDOCHES, Nacogdoches County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 5.",
+        "status": "Violation",
+        "bottom_line": "NACOGDOCHES, Nacogdoches County. EPA status: Violation. Quarters out of compliance (last 3 yrs): 5.",
         "coordinates": [
             -94.649828,
             31.583674
@@ -3279,14 +3224,25 @@
     },
     {
         "facility": "RUSK WASTEWATER TREATMENT PLANT",
-        "status": "Violation Identified",
-        "bottom_line": "RUSK, Cherokee County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 5.",
+        "status": "No Violation Identified",
+        "bottom_line": "RUSK, Cherokee County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 5.",
         "coordinates": [
             -95.152473,
             31.774139
         ],
         "severity": 5,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110001880377"
+    },
+    {
+        "facility": "STRYKER CREEK STEAM ELECTRIC STATION",
+        "status": "No Violation Identified",
+        "bottom_line": "JACKSONVILLE, Cherokee County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 5.",
+        "coordinates": [
+            -94.989939,
+            31.939826
+        ],
+        "severity": 5,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110008147665"
     },
     {
         "facility": "KENNEDY ROAD WSC",
@@ -3355,15 +3311,15 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013208796"
     },
     {
-        "facility": "CITY OF GOODRICH WWTP",
+        "facility": "CREEKLAKE",
         "status": "Violation Identified",
-        "bottom_line": "GOODRICH, Polk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 5.",
+        "bottom_line": "ONALASKA, Polk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 5.",
         "coordinates": [
-            -94.962444,
-            30.616778
+            -95.098937,
+            30.823974
         ],
         "severity": 5,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009776386"
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071643374"
     },
     {
         "facility": "FOUNTAIN LAKE OWNERS WSC-PLANT - 242 FOUNTAIN LAKE WEST",
@@ -3386,17 +3342,6 @@
         ],
         "severity": 5,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013216331"
-    },
-    {
-        "facility": "POLK COUNTY SAFETY REST AREA WWTF",
-        "status": "Violation Identified",
-        "bottom_line": "LIVINGSTON, Polk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 5.",
-        "coordinates": [
-            -94.860849,
-            30.840097
-        ],
-        "severity": 5,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110012293954"
     },
     {
         "facility": "C R C WSC-PLANT - TOWN / FM 59",
@@ -3432,17 +3377,6 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110052840182"
     },
     {
-        "facility": "MM - ATHENS RM",
-        "status": "Violation",
-        "bottom_line": "ATHENS, Henderson County. EPA status: Violation. Quarters out of compliance (last 3 yrs): 5.",
-        "coordinates": [
-            -95.874166,
-            32.208888
-        ],
-        "severity": 5,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071427589"
-    },
-    {
         "facility": "CITY OF CARTHAGE WTR & SWR",
         "status": "Violation Identified",
         "bottom_line": "CARTHAGE, Panola County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 5.",
@@ -3465,6 +3399,39 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013217937"
     },
     {
+        "facility": "CITY OF BLOOMING GROVE  WWTF",
+        "status": "No Violation Identified",
+        "bottom_line": "BLOOMING GROVE, Navarro County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 5.",
+        "coordinates": [
+            -96.707047,
+            32.093791
+        ],
+        "severity": 5,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110006687102"
+    },
+    {
+        "facility": "CITY OF DAWSON WWTP",
+        "status": "No Violation Identified",
+        "bottom_line": "DAWSON, Navarro County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 5.",
+        "coordinates": [
+            -96.703253,
+            31.891595
+        ],
+        "severity": 5,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110006687308"
+    },
+    {
+        "facility": "PELICAN ISLE WWTP",
+        "status": "Violation Identified",
+        "bottom_line": "KERENS, Navarro County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 5.",
+        "coordinates": [
+            -96.171932,
+            31.994621
+        ],
+        "severity": 5,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009774137"
+    },
+    {
         "facility": "CITY OF WAXAHACHIE WASTEWATER TREATMENT PLANT",
         "status": "Violation Identified",
         "bottom_line": "WAXAHACHIE, Ellis County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 5.",
@@ -3474,6 +3441,17 @@
         ],
         "severity": 5,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110000504954"
+    },
+    {
+        "facility": "TOLEDO BEND DAM",
+        "status": "Significant Violation",
+        "bottom_line": "BURKEVILLE, Newton County. EPA status: Significant Violation. Quarters out of compliance (last 3 yrs): 1. Flagged as significant violator.",
+        "coordinates": [
+            -93.5655,
+            31.173472
+        ],
+        "severity": 5,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110033175481"
     },
     {
         "facility": "CENTRAL WCID OF ANGELINA COUNTY",
@@ -3509,17 +3487,6 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110005037245"
     },
     {
-        "facility": "NORTH ANGELINA COUNTY REGIONAL WASTEWATER",
-        "status": "Violation Identified",
-        "bottom_line": "LUFKIN, Angelina County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 4.",
-        "coordinates": [
-            -94.762702,
-            31.389898
-        ],
-        "severity": 4,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110011385811"
-    },
-    {
         "facility": "SWIFT WSC-PLANT 2 - HWY 7 / 1 MI W OF PLANT 1",
         "status": "Violation Identified",
         "bottom_line": "NACOGDOCHES, Nacogdoches County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 4.",
@@ -3529,17 +3496,6 @@
         ],
         "severity": 4,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013219720"
-    },
-    {
-        "facility": "TXDOT - LFK- 0176-01-081",
-        "status": "No Violation Identified",
-        "bottom_line": "NACOGDOCHES, Nacogdoches County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 4.",
-        "coordinates": [
-            -94.5906,
-            31.74572
-        ],
-        "severity": 4,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110070602023"
     },
     {
         "facility": "CHOICE WSC",
@@ -3553,17 +3509,6 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013213281"
     },
     {
-        "facility": "CITY OF TIMPSON",
-        "status": "Violation Identified",
-        "bottom_line": "TIMPSON, Shelby County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 4.",
-        "coordinates": [
-            -94.398521,
-            31.906007
-        ],
-        "severity": 4,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110034654504"
-    },
-    {
         "facility": "SCREENING OP NO 1",
         "status": "No Violation Identified",
         "bottom_line": "SHELBYVILLE, Shelby County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 4.",
@@ -3573,6 +3518,17 @@
         ],
         "severity": 4,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071658660"
+    },
+    {
+        "facility": "CITY OF BROADDUS WWTP",
+        "status": "Violation Identified",
+        "bottom_line": "BROADDUS, San Augustine County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 4.",
+        "coordinates": [
+            -94.275421,
+            31.300021
+        ],
+        "severity": 4,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110006801149"
     },
     {
         "facility": "JACKSON HILL PARK & MARINA-0012294 - JACKSON HILL PARK",
@@ -3708,8 +3664,8 @@
     },
     {
         "facility": "CITY OF GRAPELAND WWTP",
-        "status": "Violation Identified",
-        "bottom_line": "GRAPELAND, Houston County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 4.",
+        "status": "No Violation Identified",
+        "bottom_line": "GRAPELAND, Houston County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 4.",
         "coordinates": [
             -95.471838,
             31.49043
@@ -3751,15 +3707,26 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009772969"
     },
     {
-        "facility": "CAMP CULLEN ON LAKE LIVINGSTON WWTF",
-        "status": "No Violation Identified",
-        "bottom_line": "TRINITY, Trinity County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 4.",
+        "facility": "CAMP OLYMPIA",
+        "status": "Violation Identified",
+        "bottom_line": "TRINITY, Trinity County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 4.",
         "coordinates": [
-            -95.299405,
-            30.921902
+            -95.255015,
+            30.944124
         ],
         "severity": 4,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009778892"
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009698951"
+    },
+    {
+        "facility": "WESTWOOD SHORES MUD WWTP",
+        "status": "Violation Identified",
+        "bottom_line": "TRINITY, Trinity County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 4.",
+        "coordinates": [
+            -95.315766,
+            30.940179
+        ],
+        "severity": 4,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009780479"
     },
     {
         "facility": "WHITE ROCK ESTATES WWTP",
@@ -3784,15 +3751,15 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009746819"
     },
     {
-        "facility": "CREEKLAKE",
+        "facility": "CITY OF GOODRICH WWTP",
         "status": "Violation Identified",
-        "bottom_line": "ONALASKA, Polk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 4.",
+        "bottom_line": "GOODRICH, Polk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 4.",
         "coordinates": [
-            -95.098937,
-            30.823974
+            -94.962444,
+            30.616778
         ],
         "severity": 4,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071643374"
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009776386"
     },
     {
         "facility": "LAKE LIVINGSTON INDIAN SPRINGS LAKE",
@@ -3839,15 +3806,15 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110012905053"
     },
     {
-        "facility": "MONTANA NELSON READY MIX - HWY 190 PLANT",
-        "status": "Violation",
-        "bottom_line": "LIVINGSTON, Polk County. EPA status: Violation. Quarters out of compliance (last 3 yrs): 4.",
+        "facility": "POLK COUNTY SAFETY REST AREA WWTF",
+        "status": "No Violation Identified",
+        "bottom_line": "LIVINGSTON, Polk County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 4.",
         "coordinates": [
-            -95.029007,
-            30.761209
+            -94.860849,
+            30.840097
         ],
         "severity": 4,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071156325"
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110012293954"
     },
     {
         "facility": "SHILOH RIDGE WSC-PLANT - ANDREA RD",
@@ -3881,6 +3848,17 @@
         ],
         "severity": 4,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013213584"
+    },
+    {
+        "facility": "CITY OF LINDALE NORTHSIDE WWTP",
+        "status": "Violation Identified",
+        "bottom_line": "LINDALE, Smith County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 4.",
+        "coordinates": [
+            -95.402392,
+            32.52737
+        ],
+        "severity": 4,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110039901853"
     },
     {
         "facility": "CITY OF TYLER- WESTSIDE WASTEWATER TREATMENT PLANT",
@@ -3982,6 +3960,17 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110012921785"
     },
     {
+        "facility": "MM - ATHENS RM",
+        "status": "Violation",
+        "bottom_line": "ATHENS, Henderson County. EPA status: Violation. Quarters out of compliance (last 3 yrs): 4.",
+        "coordinates": [
+            -95.874166,
+            32.208888
+        ],
+        "severity": 4,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071427589"
+    },
+    {
         "facility": "MOORE STATION WSC-PLANT - FM 314 N OF FM 315",
         "status": "No Violation Identified",
         "bottom_line": "LARUE, Henderson County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 4.",
@@ -3994,8 +3983,8 @@
     },
     {
         "facility": "PURTIS CREEK STATE PARK WWTP",
-        "status": "Violation Identified",
-        "bottom_line": "EUSTACE, Henderson County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 4.",
+        "status": "No Violation Identified",
+        "bottom_line": "EUSTACE, Henderson County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 4.",
         "coordinates": [
             -95.995237,
             32.351829
@@ -4059,15 +4048,15 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013219506"
     },
     {
-        "facility": "RICE WSC WWTP",
+        "facility": "NAVARRO SAFETY REST AREA  WASTEWATER TREATMENT FACILITY",
         "status": "Violation Identified",
-        "bottom_line": "RICE, Navarro County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 4.",
+        "bottom_line": "RICHLAND, Navarro County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 4.",
         "coordinates": [
-            -96.506542,
-            32.238869
+            -96.393147,
+            31.909974
         ],
         "severity": 4,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009748103"
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110031275055"
     },
     {
         "facility": "CITY OF PALMER",
@@ -4125,6 +4114,17 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013219926"
     },
     {
+        "facility": "NORTH ANGELINA COUNTY REGIONAL WASTEWATER",
+        "status": "Violation Identified",
+        "bottom_line": "LUFKIN, Angelina County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
+        "coordinates": [
+            -94.762702,
+            31.389898
+        ],
+        "severity": 3,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110011385811"
+    },
+    {
         "facility": "BAILEY BARK MATERIALS FACILITY",
         "status": "No Violation Identified",
         "bottom_line": "NACOGDOCHES, Nacogdoches County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
@@ -4137,8 +4137,8 @@
     },
     {
         "facility": "CITY OF CUSHING WWTP",
-        "status": "Violation Identified",
-        "bottom_line": "CUSHING, Nacogdoches County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
+        "status": "No Violation Identified",
+        "bottom_line": "CUSHING, Nacogdoches County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
         "coordinates": [
             -94.834083,
             31.814889
@@ -4158,6 +4158,17 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110010695532"
     },
     {
+        "facility": "TXDOT - LFK- 0176-01-081",
+        "status": "No Violation Identified",
+        "bottom_line": "NACOGDOCHES, Nacogdoches County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
+        "coordinates": [
+            -94.5906,
+            31.74572
+        ],
+        "severity": 3,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110070602023"
+    },
+    {
         "facility": "WODEN WSC-PLANT - FM 1275 / PINEFLAT",
         "status": "No Violation Identified",
         "bottom_line": "NACOGDOCHES, Nacogdoches County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
@@ -4169,37 +4180,15 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013219409"
     },
     {
-        "facility": "AIKEN SURFACE WTP",
+        "facility": "CITY OF TIMPSON",
         "status": "Violation Identified",
-        "bottom_line": "SHELBY COUNTY, Shelby County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
+        "bottom_line": "TIMPSON, Shelby County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
         "coordinates": [
-            -94.333868,
-            31.695108
+            -94.398521,
+            31.906007
         ],
         "severity": 3,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110064605066"
-    },
-    {
-        "facility": "CITY OF CENTER MILL CREEK WTP",
-        "status": "Violation Identified",
-        "bottom_line": "CENTER, Shelby County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
-        "coordinates": [
-            -94.158957,
-            31.738909
-        ],
-        "severity": 3,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110010923037"
-    },
-    {
-        "facility": "FEW READY MIX CONCRETE CENTER PLANT",
-        "status": "Violation",
-        "bottom_line": "CENTER, Shelby County. EPA status: Violation. Quarters out of compliance (last 3 yrs): 3.",
-        "coordinates": [
-            -94.161012,
-            31.777773
-        ],
-        "severity": 3,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110012295293"
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110034654504"
     },
     {
         "facility": "SHELBYVILLE ISD WWTP",
@@ -4211,17 +4200,6 @@
         ],
         "severity": 3,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009774645"
-    },
-    {
-        "facility": "CITY OF BROADDUS WWTP",
-        "status": "Violation Identified",
-        "bottom_line": "BROADDUS, San Augustine County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
-        "coordinates": [
-            -94.275421,
-            31.300021
-        ],
-        "severity": 3,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110006801149"
     },
     {
         "facility": "CITY OF REKLAW",
@@ -4236,8 +4214,8 @@
     },
     {
         "facility": "COVIA TROUP FACILITY",
-        "status": "Violation Identified",
-        "bottom_line": "TROUP, Cherokee County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
+        "status": "No Violation Identified",
+        "bottom_line": "TROUP, Cherokee County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
         "coordinates": [
             -95.056333,
             32.096944
@@ -4313,8 +4291,8 @@
     },
     {
         "facility": "CARLISLE ISD WWTP",
-        "status": "Violation Identified",
-        "bottom_line": "PRICE, Rusk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
+        "status": "No Violation Identified",
+        "bottom_line": "PRICE, Rusk County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
         "coordinates": [
             -94.941306,
             32.12875
@@ -4335,8 +4313,8 @@
     },
     {
         "facility": "LEVERETT'S CHAPEL ISD WWTP",
-        "status": "Violation Identified",
-        "bottom_line": "OVERTON, Rusk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
+        "status": "No Violation Identified",
+        "bottom_line": "OVERTON, Rusk County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
         "coordinates": [
             -94.919639,
             32.312667
@@ -4444,15 +4422,15 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071505239"
     },
     {
-        "facility": "CAMP OLYMPIA",
-        "status": "Violation Identified",
-        "bottom_line": "TRINITY, Trinity County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
+        "facility": "CAMP CULLEN ON LAKE LIVINGSTON WWTF",
+        "status": "No Violation Identified",
+        "bottom_line": "TRINITY, Trinity County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
         "coordinates": [
-            -95.255015,
-            30.944124
+            -95.299405,
+            30.921902
         ],
         "severity": 3,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009698951"
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009778892"
     },
     {
         "facility": "PORT ADVENTURE",
@@ -4477,17 +4455,6 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013208803"
     },
     {
-        "facility": "WESTWOOD SHORES MUD WWTP",
-        "status": "Violation Identified",
-        "bottom_line": "TRINITY, Trinity County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
-        "coordinates": [
-            -95.315766,
-            30.940179
-        ],
-        "severity": 3,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009780479"
-    },
-    {
         "facility": "ALABAMA COUSHATTA INDIAN RESERVATION 1",
         "status": "No Violation Identified",
         "bottom_line": "LIVINGSTON, Polk County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
@@ -4500,8 +4467,8 @@
     },
     {
         "facility": "CORRIGAN PLYWOOD FACILITY",
-        "status": "Violation Identified",
-        "bottom_line": "CORRIGAN, Polk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
+        "status": "No Violation Identified",
+        "bottom_line": "CORRIGAN, Polk County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
         "coordinates": [
             -94.82578,
             31.015456
@@ -4511,8 +4478,8 @@
     },
     {
         "facility": "INDIAN HILL HARBOR WWTP",
-        "status": "Violation Identified",
-        "bottom_line": "LIVINGSTON, Polk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
+        "status": "No Violation Identified",
+        "bottom_line": "LIVINGSTON, Polk County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
         "coordinates": [
             -95.09095,
             30.74379
@@ -4555,8 +4522,8 @@
     },
     {
         "facility": "LAKESIDE VILLAGE",
-        "status": "Violation Identified",
-        "bottom_line": "LIVINGSTON, Polk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
+        "status": "No Violation Identified",
+        "bottom_line": "LIVINGSTON, Polk County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
         "coordinates": [
             -94.946837,
             30.666463
@@ -4565,15 +4532,15 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110010922984"
     },
     {
-        "facility": "MOSCOW WWTP",
-        "status": "No Violation Identified",
-        "bottom_line": "MOSCOW, Polk County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
+        "facility": "MONTANA NELSON READY MIX - HWY 190 PLANT",
+        "status": "Violation",
+        "bottom_line": "LIVINGSTON, Polk County. EPA status: Violation. Quarters out of compliance (last 3 yrs): 3.",
         "coordinates": [
-            -94.823083,
-            30.914778
+            -95.029007,
+            30.761209
         ],
         "severity": 3,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110010922573"
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071156325"
     },
     {
         "facility": "ONALASKA WSC",
@@ -4618,28 +4585,6 @@
         ],
         "severity": 3,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013213682"
-    },
-    {
-        "facility": "TOLEDO BEND RESORT WWTP",
-        "status": "Violation Identified",
-        "bottom_line": "HEMPHILL, Sabine County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
-        "coordinates": [
-            -93.722915,
-            31.279145
-        ],
-        "severity": 3,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110010922485"
-    },
-    {
-        "facility": "CITY OF LINDALE NORTHSIDE WWTP",
-        "status": "Violation Identified",
-        "bottom_line": "LINDALE, Smith County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
-        "coordinates": [
-            -95.402392,
-            32.52737
-        ],
-        "severity": 3,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110039901853"
     },
     {
         "facility": "DEAN WSC",
@@ -4719,17 +4664,6 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009781478"
     },
     {
-        "facility": "CORSICANA 262",
-        "status": "No Violation Identified",
-        "bottom_line": "CORSICANA, Navarro County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
-        "coordinates": [
-            -96.41549,
-            32.0977
-        ],
-        "severity": 3,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110034530167"
-    },
-    {
         "facility": "EMHOUSE WATER SYSTEM",
         "status": "No Violation Identified",
         "bottom_line": "None, Navarro County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
@@ -4741,15 +4675,15 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013219668"
     },
     {
-        "facility": "NAVARRO SAFETY REST AREA  WASTEWATER TREATMENT FACILITY",
+        "facility": "RICE WSC WWTP",
         "status": "Violation Identified",
-        "bottom_line": "RICHLAND, Navarro County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
+        "bottom_line": "RICE, Navarro County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
         "coordinates": [
-            -96.393147,
-            31.909974
+            -96.506542,
+            32.238869
         ],
         "severity": 3,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110031275055"
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009748103"
     },
     {
         "facility": "BUFFALO HILLS WATER SYSTEM",
@@ -4763,28 +4697,6 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013278522"
     },
     {
-        "facility": "CITY OF ENNIS WASTEWATER TREATMENT PLANT",
-        "status": "No Violation Identified",
-        "bottom_line": "ENNIS, Ellis County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
-        "coordinates": [
-            -96.615,
-            32.303889
-        ],
-        "severity": 3,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110000751801"
-    },
-    {
-        "facility": "FORRESTON SEWER SERVICE WWTP",
-        "status": "Violation Identified",
-        "bottom_line": "FORRESTON, Ellis County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
-        "coordinates": [
-            -96.861704,
-            32.251946
-        ],
-        "severity": 3,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009781762"
-    },
-    {
         "facility": "GARRETT COMMUNITY WATER-PLANT",
         "status": "No Violation Identified",
         "bottom_line": "CORSICANA, Ellis County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
@@ -4796,37 +4708,26 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110012935084"
     },
     {
-        "facility": "CITY OF NEWTON WWTP",
+        "facility": "DURRETT READY MIX",
         "status": "Violation Identified",
-        "bottom_line": "NEWTON, Newton County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 3.",
+        "bottom_line": "LUFKIN, Angelina County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 2.",
         "coordinates": [
-            -93.737777,
-            30.833888
+            -94.6544,
+            31.2961
         ],
-        "severity": 3,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110064649091"
+        "severity": 2,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071668312"
     },
     {
-        "facility": "ANGELINA COUNTY FWSD NO 1 WWTP",
+        "facility": "STRICKLAND SEPTIC",
         "status": "No Violation Identified",
         "bottom_line": "LUFKIN, Angelina County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 2.",
         "coordinates": [
-            -94.6501,
-            31.43884
+            -94.670067,
+            31.352726
         ],
         "severity": 2,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110064620085"
-    },
-    {
-        "facility": "LAKEVIEW RV PARK & AMP MOTEL WWTP",
-        "status": "No Violation Identified",
-        "bottom_line": "ZAVALLA, Angelina County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 2.",
-        "coordinates": [
-            -94.336666,
-            31.203333
-        ],
-        "severity": 2,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110064647413"
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110072143873"
     },
     {
         "facility": "LILBERT LOONEYVILLE WSC",
@@ -4851,15 +4752,37 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013221085"
     },
     {
-        "facility": "CITY OF ALTO WWTP",
-        "status": "No Violation Identified",
-        "bottom_line": "ALTO, Cherokee County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 2.",
+        "facility": "AIKEN SURFACE WTP",
+        "status": "Violation Identified",
+        "bottom_line": "SHELBY COUNTY, Shelby County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 2.",
         "coordinates": [
-            -95.059111,
-            31.64625
+            -94.333868,
+            31.695108
         ],
         "severity": 2,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009781110"
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110064605066"
+    },
+    {
+        "facility": "CITY OF CENTER MILL CREEK WTP",
+        "status": "Violation Identified",
+        "bottom_line": "CENTER, Shelby County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 2.",
+        "coordinates": [
+            -94.158957,
+            31.738909
+        ],
+        "severity": 2,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110010923037"
+    },
+    {
+        "facility": "FEW READY MIX CONCRETE CENTER PLANT",
+        "status": "Violation",
+        "bottom_line": "CENTER, Shelby County. EPA status: Violation. Quarters out of compliance (last 3 yrs): 2.",
+        "coordinates": [
+            -94.161012,
+            31.777773
+        ],
+        "severity": 2,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110012295293"
     },
     {
         "facility": "RUSK RURAL WSC CROCKETT ST PLANT-CHLORINATOR",
@@ -4917,6 +4840,17 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110067568411"
     },
     {
+        "facility": "MOSCOW WWTP",
+        "status": "No Violation Identified",
+        "bottom_line": "MOSCOW, Polk County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 2.",
+        "coordinates": [
+            -94.823083,
+            30.914778
+        ],
+        "severity": 2,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110010922573"
+    },
+    {
         "facility": "PROVIDENCE WSC",
         "status": "No Violation Identified",
         "bottom_line": "None, Polk County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 2.",
@@ -4939,6 +4873,17 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071180869"
     },
     {
+        "facility": "TOLEDO BEND RESORT WWTP",
+        "status": "No Violation Identified",
+        "bottom_line": "HEMPHILL, Sabine County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 2.",
+        "coordinates": [
+            -93.722915,
+            31.279145
+        ],
+        "severity": 2,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110010922485"
+    },
+    {
         "facility": "ABF FREIGHT SYSTEMS",
         "status": "Violation",
         "bottom_line": "TYLER, Smith County. EPA status: Violation. Quarters out of compliance (last 3 yrs): 2.",
@@ -4948,6 +4893,17 @@
         ],
         "severity": 2,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110070376965"
+    },
+    {
+        "facility": "BLAIRE LAKE ADDITION",
+        "status": "Violation Identified",
+        "bottom_line": "TYLER, Smith County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 2.",
+        "coordinates": [
+            -95.37717,
+            32.36425
+        ],
+        "severity": 2,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071662252"
     },
     {
         "facility": "BROOKSHIRE GROCERY DC1",
@@ -4983,6 +4939,17 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110010922421"
     },
     {
+        "facility": "LAPOYNER ISD WWTF",
+        "status": "Violation Identified",
+        "bottom_line": "LARUE, Henderson County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 2.",
+        "coordinates": [
+            -95.63866,
+            32.095815
+        ],
+        "severity": 2,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110010131080"
+    },
+    {
         "facility": "RIDGWAYS INC UNIVERSAL BLUEPRINT PAP",
         "status": "No Violation Identified",
         "bottom_line": "ATHENS, Henderson County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 2.",
@@ -5003,6 +4970,17 @@
         ],
         "severity": 2,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110052883607"
+    },
+    {
+        "facility": "CORSICANA 262",
+        "status": "No Violation Identified",
+        "bottom_line": "CORSICANA, Navarro County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 2.",
+        "coordinates": [
+            -96.41549,
+            32.0977
+        ],
+        "severity": 2,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110034530167"
     },
     {
         "facility": "PACTIV CORP",
@@ -5027,37 +5005,70 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110072060803"
     },
     {
-        "facility": "ARCOSA AGGREGATES - LITTLE RIVER PLANT 1",
+        "facility": "CITY OF ENNIS WASTEWATER TREATMENT PLANT",
         "status": "No Violation Identified",
-        "bottom_line": "CAMERON, Milam County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 2.",
+        "bottom_line": "ENNIS, Ellis County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 2.",
         "coordinates": [
-            -96.860486,
-            30.88554
+            -96.615,
+            32.303889
         ],
         "severity": 2,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110070367776"
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110000751801"
     },
     {
-        "facility": "ARCOSA AGGREGATES LITTLE RIVER PLANT 2",
-        "status": "No Violation Identified",
-        "bottom_line": "MAYSFIELD, Milam County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 2.",
+        "facility": "CITY OF ENNIS WATER TREATMENT PLANT",
+        "status": "Violation Identified",
+        "bottom_line": "ENNIS, Ellis County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 2.",
         "coordinates": [
-            -96.845639,
-            30.877883
+            -96.641944,
+            32.271944
         ],
         "severity": 2,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110070865101"
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110000502073"
     },
     {
-        "facility": "CITY OF PALMER WWTP",
-        "status": "No Violation Identified",
-        "bottom_line": "PALMER, Ellis County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 2.",
+        "facility": "FORRESTON SEWER SERVICE WWTP",
+        "status": "Violation Identified",
+        "bottom_line": "FORRESTON, Ellis County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 2.",
         "coordinates": [
-            -96.661083,
-            32.428472
+            -96.861704,
+            32.251946
         ],
         "severity": 2,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110029526724"
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009781762"
+    },
+    {
+        "facility": "CITY OF NEWTON WWTP",
+        "status": "No Violation Identified",
+        "bottom_line": "NEWTON, Newton County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 2.",
+        "coordinates": [
+            -93.737777,
+            30.833888
+        ],
+        "severity": 2,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110064649091"
+    },
+    {
+        "facility": "MINERALTECH DEWEYVILLE PLANT",
+        "status": "Violation Identified",
+        "bottom_line": "DEWEYVILLE, Newton County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 2.",
+        "coordinates": [
+            -93.75979,
+            30.3159
+        ],
+        "severity": 2,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071363087"
+    },
+    {
+        "facility": "ANGELINA COUNTY FWSD NO 1 WWTP",
+        "status": "No Violation Identified",
+        "bottom_line": "LUFKIN, Angelina County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
+        "coordinates": [
+            -94.6501,
+            31.43884
+        ],
+        "severity": 1,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110064620085"
     },
     {
         "facility": "BORDEN CHEMICAL INC",
@@ -5093,15 +5104,15 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071157453"
     },
     {
-        "facility": "DURRETT READY MIX",
-        "status": "Violation Identified",
-        "bottom_line": "LUFKIN, Angelina County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
+        "facility": "LAKEVIEW RV PARK & AMP MOTEL WWTP",
+        "status": "No Violation Identified",
+        "bottom_line": "ZAVALLA, Angelina County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
         "coordinates": [
-            -94.6544,
-            31.2961
+            -94.336666,
+            31.203333
         ],
         "severity": 1,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071668312"
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110064647413"
     },
     {
         "facility": "PILGRIMS PRIDE LUFKIN SHOP AND STAGING AREA",
@@ -5171,8 +5182,8 @@
     },
     {
         "facility": "PLANT 1",
-        "status": "Violation Identified",
-        "bottom_line": "SAN AUGUSTINE, San Augustine County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
+        "status": "No Violation Identified",
+        "bottom_line": "SAN AUGUSTINE, San Augustine County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
         "coordinates": [
             -94.1892,
             31.571509
@@ -5181,9 +5192,31 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110064779351"
     },
     {
-        "facility": "CITY OF WELLS WWTP",
+        "facility": "BATTON LOOP WELL WATER PLANT",
         "status": "Violation Identified",
-        "bottom_line": "WELLS, Cherokee County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
+        "bottom_line": "JACKSONVILLE, Cherokee County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
+        "coordinates": [
+            -95.39226,
+            31.867806
+        ],
+        "severity": 1,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110072249830"
+    },
+    {
+        "facility": "CITY OF ALTO WWTP",
+        "status": "No Violation Identified",
+        "bottom_line": "ALTO, Cherokee County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
+        "coordinates": [
+            -95.059111,
+            31.64625
+        ],
+        "severity": 1,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009781110"
+    },
+    {
+        "facility": "CITY OF WELLS WWTP",
+        "status": "No Violation Identified",
+        "bottom_line": "WELLS, Cherokee County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
         "coordinates": [
             -94.94025,
             31.48845
@@ -5192,9 +5225,20 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009778231"
     },
     {
-        "facility": "7-ELEVEN STORE 41032",
+        "facility": "US 175 0198-04-029",
         "status": "Violation Identified",
-        "bottom_line": "MOUNT ENTERPRISE, Rusk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
+        "bottom_line": "CUNEY, Cherokee County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
+        "coordinates": [
+            -95.426758,
+            32.035947
+        ],
+        "severity": 1,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071658696"
+    },
+    {
+        "facility": "7-ELEVEN STORE 41032",
+        "status": "Violation",
+        "bottom_line": "MOUNT ENTERPRISE, Rusk County. EPA status: Violation. Quarters out of compliance (last 3 yrs): 1.",
         "coordinates": [
             -94.681361,
             31.917813
@@ -5223,17 +5267,6 @@
         ],
         "severity": 1,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071656401"
-    },
-    {
-        "facility": "HENDERSON WASTEWATER TREATMENT PLANT",
-        "status": "No Violation Identified",
-        "bottom_line": "HENDERSON, Rusk County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
-        "coordinates": [
-            -94.809763,
-            32.115571
-        ],
-        "severity": 1,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110002348889"
     },
     {
         "facility": "SOUTH HALLSVILLE 1 MINE RUSK AREA",
@@ -5379,6 +5412,17 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013217599"
     },
     {
+        "facility": "ONALASKA WWTP",
+        "status": "Violation Identified",
+        "bottom_line": "ONALASKA, Polk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
+        "coordinates": [
+            -95.111548,
+            30.80569
+        ],
+        "severity": 1,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110006800426"
+    },
+    {
         "facility": "TEMP WSC WATER WELL NO 8",
         "status": "Violation Identified",
         "bottom_line": "LIVINGSTON, Polk County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
@@ -5412,17 +5456,6 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110052978131"
     },
     {
-        "facility": "BROOKELAND ISD WWTP",
-        "status": "No Violation Identified",
-        "bottom_line": "BROOKELAND, Sabine County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
-        "coordinates": [
-            -93.993362,
-            31.149115
-        ],
-        "severity": 1,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110009775127"
-    },
-    {
         "facility": "SOUTH SABINE WSC-PLANT",
         "status": "No Violation Identified",
         "bottom_line": "HEMPHILL, Sabine County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
@@ -5434,20 +5467,9 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110013213744"
     },
     {
-        "facility": "BLAIRE LAKE ADDITION",
-        "status": "Violation Identified",
-        "bottom_line": "TYLER, Smith County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
-        "coordinates": [
-            -95.37717,
-            32.36425
-        ],
-        "severity": 1,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071662252"
-    },
-    {
         "facility": "EAST TEXAS MUD OF SMITH COUNTY WWTF",
-        "status": "Violation Identified",
-        "bottom_line": "TYLER, Smith County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
+        "status": "No Violation Identified",
+        "bottom_line": "TYLER, Smith County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
         "coordinates": [
             -95.19539,
             32.43653
@@ -5511,28 +5533,6 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071157154"
     },
     {
-        "facility": "JUDS C-STORE",
-        "status": "Violation Identified",
-        "bottom_line": "ATHENS, Henderson County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
-        "coordinates": [
-            -95.878047,
-            32.22212
-        ],
-        "severity": 1,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071865779"
-    },
-    {
-        "facility": "LAPOYNER ISD WWTF",
-        "status": "Violation Identified",
-        "bottom_line": "LARUE, Henderson County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
-        "coordinates": [
-            -95.63866,
-            32.095815
-        ],
-        "severity": 1,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110010131080"
-    },
-    {
         "facility": "NORTH WASTEWATER TREATMENT PLANT",
         "status": "No Violation Identified",
         "bottom_line": "ATHENS, Henderson County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
@@ -5553,17 +5553,6 @@
         ],
         "severity": 1,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110000458558"
-    },
-    {
-        "facility": "TEXAS FRESHWATER FISHERIES CENTER",
-        "status": "No Violation Identified",
-        "bottom_line": "ATHENS, Henderson County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
-        "coordinates": [
-            -95.76286,
-            32.21837
-        ],
-        "severity": 1,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110025184896"
     },
     {
         "facility": "THE MEADOWS",
@@ -5589,8 +5578,8 @@
     },
     {
         "facility": "TXI - ATHENS READY MIX PLANT 259",
-        "status": "Violation Identified",
-        "bottom_line": "ATHENS, Henderson County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
+        "status": "No Violation Identified",
+        "bottom_line": "ATHENS, Henderson County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
         "coordinates": [
             -95.874172,
             32.208754
@@ -5655,8 +5644,8 @@
     },
     {
         "facility": "GENPAK-CARTHAGE",
-        "status": "Violation Identified",
-        "bottom_line": "CARTHAGE, Panola County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
+        "status": "No Violation Identified",
+        "bottom_line": "CARTHAGE, Panola County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
         "coordinates": [
             -94.33174,
             32.15435
@@ -5720,6 +5709,28 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110008060187"
     },
     {
+        "facility": "ARCOSA AGGREGATES - LITTLE RIVER PLANT 1",
+        "status": "No Violation Identified",
+        "bottom_line": "CAMERON, Milam County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
+        "coordinates": [
+            -96.860486,
+            30.88554
+        ],
+        "severity": 1,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110070367776"
+    },
+    {
+        "facility": "ARCOSA AGGREGATES LITTLE RIVER PLANT 2",
+        "status": "No Violation Identified",
+        "bottom_line": "MAYSFIELD, Milam County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
+        "coordinates": [
+            -96.845639,
+            30.877883
+        ],
+        "severity": 1,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110070865101"
+    },
+    {
         "facility": "CHEMICAL RECLAMATION SERVICES - AVALON FACILITY",
         "status": "No Violation Identified",
         "bottom_line": "ITALY, Ellis County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
@@ -5731,26 +5742,37 @@
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110000619475"
     },
     {
-        "facility": "CITY OF ENNIS WATER TREATMENT PLANT",
-        "status": "Violation Identified",
-        "bottom_line": "ENNIS, Ellis County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
-        "coordinates": [
-            -96.641944,
-            32.271944
-        ],
-        "severity": 1,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110000502073"
-    },
-    {
         "facility": "CITY OF FERRIS MS4",
-        "status": "Violation Identified",
-        "bottom_line": "CITY OF FERRIS, Ellis County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
+        "status": "No Violation Identified",
+        "bottom_line": "CITY OF FERRIS, Ellis County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
         "coordinates": [
             -96.66491,
             32.53419
         ],
         "severity": 1,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110067236226"
+    },
+    {
+        "facility": "CITY OF PALMER WWTP",
+        "status": "No Violation Identified",
+        "bottom_line": "PALMER, Ellis County. EPA status: No Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
+        "coordinates": [
+            -96.661083,
+            32.428472
+        ],
+        "severity": 1,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110029526724"
+    },
+    {
+        "facility": "CONCRETE BATCH PLANT 2",
+        "status": "Violation Identified",
+        "bottom_line": "WAXAHACHIE, Ellis County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
+        "coordinates": [
+            -96.768382,
+            32.35038
+        ],
+        "severity": 1,
+        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110072254119"
     },
     {
         "facility": "ENNIS ASPHALT STORAGE FACILITY",
@@ -5773,27 +5795,5 @@
         ],
         "severity": 1,
         "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110000824458"
-    },
-    {
-        "facility": "MINERALTECH DEWEYVILLE PLANT",
-        "status": "Violation Identified",
-        "bottom_line": "DEWEYVILLE, Newton County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
-        "coordinates": [
-            -93.75979,
-            30.3159
-        ],
-        "severity": 1,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110071363087"
-    },
-    {
-        "facility": "TOLEDO BEND DAM",
-        "status": "Violation Identified",
-        "bottom_line": "BURKEVILLE, Newton County. EPA status: Violation Identified. Quarters out of compliance (last 3 yrs): 1.",
-        "coordinates": [
-            -93.5655,
-            31.173472
-        ],
-        "severity": 1,
-        "source_url": "https://echo.epa.gov/detailed-facility-report?fid=110033175481"
     }
 ]
