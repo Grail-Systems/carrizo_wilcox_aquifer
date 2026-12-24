@@ -1,5 +1,5 @@
 {
-  "computed": "2026-12-23",
+  "computed": "2026-12-24",
   "note": "Deadlines are estimates. They skip weekends, Texas state holidays and closures an agency posts on its own site; other local holidays may differ.",
   "requests": [
     {
@@ -291,7 +291,8 @@
       "type": "legal",
       "due": "2026-12-23",
       "start": "2026-12-09",
-      "text": "Response due Wed., Dec. 23: 10 business days after receipt on Dec. 9 (emailed Dec. 8 after business hours)."
+      "text": "Response was due Wed., Dec. 23 (10 business days after receipt on Dec. 9 (emailed Dec. 8 after business hours)). Past due by 0 business days.",
+      "overdue_bd": 0
     },
     {
       "key": "City of Lufkin|2026-12-15|CRR-2026-447",
