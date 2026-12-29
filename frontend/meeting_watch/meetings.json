@@ -70,6 +70,22 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1672?meeting=775905"
   },
+  "03eb97a568cb": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-29T12:18",
+    "meeting_date": "2026-11-25",
+    "meeting_date_in_file_name": "2026-11-25"
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_11252026-60"
+  },
   "044e9718734d": {
    "body": "Martinsville ISD Board of Trustees",
    "facts": {
@@ -1645,6 +1661,26 @@
    },
    "url": "https://www.cityoflufkin.com/pz/PZ-Agenda_2026-03-23.pdf"
   },
+  "2bb5d24c0d75": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-29T12:18",
+    "meeting_date": "2026-11-19",
+    "meeting_date_in_file_name": "2026-11-19",
+    "meeting_read": {
+     "date": "2026-09-10",
+     "note": true
+    }
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_11192026-58"
+  },
   "2c4229e20984": {
    "body": "Pineywoods Community Academy Board",
    "facts": {
@@ -1816,6 +1852,27 @@
     "website_file_date": "2026-11-10T13:46-06:00"
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN111626.pdf"
+  },
+  "314858060ee7": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-29T12:19",
+    "meeting_date": "2026-11-02",
+    "meeting_date_in_file_name": "2026-11-02",
+    "meeting_read": {
+     "date": "2026-12-11",
+     "note": true,
+     "time": "10:30"
+    }
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_11022026-53"
   },
   "316b9f7cbdff": {
    "body": "Angelina County Commissioners Court",
@@ -2619,6 +2676,27 @@
     "session": "special"
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2252?meeting=738452"
+  },
+  "3fcc6b63ed8c": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-29T12:19",
+    "meeting_date": "2026-08-19",
+    "meeting_date_in_file_name": "2026-08-19",
+    "meeting_read": {
+     "date": "2026-09-16",
+     "note": true,
+     "time": "14:00"
+    }
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_08192026-15"
   },
   "408240d78c0d": {
    "body": "Nacogdoches ISD Board of Trustees",
@@ -3991,6 +4069,26 @@
    },
    "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_11242026-59"
   },
+  "6802dd54bebb": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-29T12:18",
+    "meeting_date": "2026-11-30",
+    "meeting_date_in_file_name": "2026-11-30",
+    "meeting_read": {
+     "date": "2026-12-01",
+     "note": true
+    }
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_11302026-61"
+  },
   "68bcdf805075": {
    "body": "Nacogdoches ISD Board of Trustees",
    "facts": {
@@ -4138,6 +4236,29 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2252?meeting=763057"
   },
+  "6c0f70b73c2b": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-29T12:19",
+    "flags": [
+     "Tax abatement",
+     "Ch. 380/381 deal",
+     "Water, wells or wastewater",
+     "Zoning or land use",
+     "New debt"
+    ],
+    "meeting_date": "2026-09-14",
+    "meeting_date_in_file_name": "2026-09-14"
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_09142026-6"
+  },
   "6c54b5aaabe3": {
    "body": "Hudson City Council",
    "facts": {
@@ -4273,6 +4394,22 @@
    },
    "url": "https://www.pgcd.org/uploads/media/Agenda-8-05-2024a.pdf"
   },
+  "6f4232db63c0": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-29T12:19",
+    "meeting_date": "2026-09-15",
+    "meeting_date_in_file_name": "2026-09-15"
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_09152026-17"
+  },
   "6f97b9440d4f": {
    "body": "Nacogdoches ISD Board of Trustees",
    "facts": {
@@ -4369,6 +4506,26 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2291?meeting=757010"
   },
+  "70ce9d7a8039": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-29T12:19",
+    "meeting_date": "2026-09-11",
+    "meeting_date_in_file_name": "2026-09-11",
+    "meeting_read": {
+     "date": "2026-09-11",
+     "time": "10:00"
+    }
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_09112026-16"
+  },
   "714a07bc8f4c": {
    "body": "Lufkin City Council",
    "facts": {
@@ -4416,6 +4573,22 @@
     "website_file_date": "2026-06-10T17:01-05:00"
    },
    "url": "https://www.cityoflufkin.com/gov/Council-Agenda_2026-01-20.pdf"
+  },
+  "71e25c279025": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-29T12:19",
+    "meeting_date": "2026-10-07",
+    "meeting_date_in_file_name": "2026-10-07"
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_10072026-22"
   },
   "71f449a53867": {
    "body": "Hudson City Council",
@@ -4611,6 +4784,25 @@
     "website_file_date": "2025-12-08T14:43-06:00"
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN121225.pdf"
+  },
+  "754e6b3fe632": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-29T12:18",
+    "meeting_date": "2026-12-15",
+    "meeting_date_in_file_name": "2026-12-15",
+    "meeting_read": {
+     "date": "2026-12-15"
+    }
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_12152026-63"
   },
   "76595b1f772b": {
    "body": "Hudson City Council",
@@ -6098,6 +6290,33 @@
    },
    "url": "https://www.pgcd.org/uploads/media/2026-04-28-GMA-11-Agenda.pdf"
   },
+  "9c6c7aa4e3ce": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-29T12:19",
+    "flags": [
+     "Tax abatement",
+     "Ch. 380/381 deal",
+     "Water, wells or wastewater",
+     "Zoning or land use",
+     "New debt"
+    ],
+    "meeting_date": "2026-09-15",
+    "meeting_date_in_file_name": "2026-09-15",
+    "meeting_read": {
+     "date": "2026-10-01",
+     "note": true
+    }
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_09152026-4"
+  },
   "9caff84da92a": {
    "body": "Pineywoods Community Academy Board",
    "facts": {
@@ -7055,6 +7274,26 @@
     "session": "regular"
    },
    "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_10272026-48"
+  },
+  "b00ccb3fb7af": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-29T12:19",
+    "flags": [
+     "Tax abatement",
+     "New debt"
+    ],
+    "meeting_date": "2026-08-13",
+    "meeting_date_in_file_name": "2026-08-13"
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_08132026-20"
   },
   "b0e94031948f": {
    "body": "Hudson City Council",
@@ -8111,6 +8350,26 @@
    },
    "url": "https://hudsontx.com/documents/45/04-18-2024_SPECIAL_CALLED_MEETING.pdf"
   },
+  "ce2a02f67079": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 2,
+      "counted": [
+       "2026-12-30",
+       "2026-12-31"
+      ],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-29T12:18",
+    "meeting_date": "2027-01-01",
+    "meeting_date_in_file_name": "2027-01-01",
+    "session": "special"
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_01012027-66"
+  },
   "ceb45800eb5c": {
    "body": "Pineywoods Groundwater Conservation District",
    "facts": {
@@ -8593,6 +8852,25 @@
     }
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2055?meeting=729722"
+  },
+  "dc37fbbb83c1": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-29T12:19",
+    "meeting_date": "2026-08-14",
+    "meeting_date_in_file_name": "2026-08-14",
+    "meeting_read": {
+     "date": "2026-08-14"
+    }
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_08142026-18"
   },
   "dc407ea1f1ea": {
    "body": "Hudson City Council",
@@ -9613,6 +9891,25 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/786?meeting=763442"
   },
+  "f6068e8fc7d2": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 0,
+      "counted": [],
+      "holidays_skipped": {}
+     }
+    },
+    "first_seen": "2026-12-29T12:19",
+    "meeting_date": "2026-09-15",
+    "meeting_date_in_file_name": "2026-09-15",
+    "meeting_read": {
+     "date": "2026-09-15"
+    }
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_09152026-19"
+  },
   "f6998ec5c804": {
    "body": "Garrison ISD Board of Trustees",
    "facts": {
@@ -9974,5 +10271,5 @@
    "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-12-29T08:15:14"
+ "updated": "2026-12-29T12:14:49"
 }
