@@ -823,6 +823,48 @@
    },
    "url": "https://www.cityoflufkin.com/Government/Agenda 12.15.2026.pdf"
   },
+  "111e22c2f010": {
+   "body": "Nacogdoches City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 3,
+      "counted": [
+       "2026-12-30",
+       "2026-12-31",
+       "2027-01-04"
+      ],
+      "holidays_skipped": {
+       "2027-01-01": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-12-30",
+       "2026-12-31",
+       "2027-01-04"
+      ],
+      "holidays_skipped": {
+       "2027-01-01": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     }
+    },
+    "first_seen": "2026-12-29T17:39",
+    "meeting_date": "2027-01-05",
+    "meeting_listed": {
+     "time": "17:30"
+    },
+    "meeting_read": {
+     "date": "2027-01-05"
+    },
+    "posting_certified": {
+     "date": "2026-12-29"
+    },
+    "session": "regular"
+   },
+   "url": "https://nacogdochestx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1701,plainText=false)"
+  },
   "11a8b1b4894a": {
    "body": "Martinsville ISD Board of Trustees",
    "facts": {
@@ -10373,5 +10415,5 @@
    "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-12-29T15:15:08"
+ "updated": "2026-12-29T17:35:19"
 }
