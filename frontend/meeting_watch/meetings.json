@@ -2665,6 +2665,33 @@
    },
    "url": "https://www.angelinacounty.net/files/pdf/agendas/COM-AGEN110226.pdf"
   },
+  "3eafe0763c56": {
+   "body": "Nacogdoches County Commissioners Court",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 3,
+      "counted": [
+       "2026-12-30",
+       "2026-12-31",
+       "2027-01-04"
+      ],
+      "holidays_skipped": {
+       "2027-01-01": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     }
+    },
+    "first_seen": "2026-12-29T15:19",
+    "meeting_date": "2027-01-05",
+    "meeting_date_in_file_name": "2027-01-05",
+    "meeting_read": {
+     "date": "2026-12-22",
+     "note": true
+    },
+    "session": "regular"
+   },
+   "url": "https://www.nacogdochesco.gov/AgendaCenter/ViewFile/Agenda/_01052027-67"
+  },
   "3fb4debc3d27": {
    "body": "Douglass ISD Board of Trustees",
    "facts": {
@@ -8980,6 +9007,81 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1672?meeting=722024"
   },
+  "de3e40af4745": {
+   "body": "Lufkin City Council",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 3,
+      "counted": [
+       "2026-12-30",
+       "2026-12-31",
+       "2027-01-04"
+      ],
+      "holidays_skipped": {
+       "2027-01-01": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     },
+     "from_link_timestamp": {
+      "count": 3,
+      "counted": [
+       "2026-12-30",
+       "2026-12-31",
+       "2027-01-04"
+      ],
+      "holidays_skipped": {
+       "2027-01-01": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2026-12-30",
+       "2026-12-31",
+       "2027-01-04"
+      ],
+      "holidays_skipped": {
+       "2027-01-01": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     },
+     "from_website_file_date": {
+      "count": 3,
+      "counted": [
+       "2026-12-30",
+       "2026-12-31",
+       "2027-01-04"
+      ],
+      "holidays_skipped": {
+       "2027-01-01": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     }
+    },
+    "first_seen": "2026-12-29T15:15",
+    "flags": [
+     "Data centers or crypto mining",
+     "Tax abatement",
+     "Water, wells or wastewater",
+     "Zoning or land use"
+    ],
+    "link_timestamp": "2026-12-29 15:58:11",
+    "meeting_date": "2027-01-05",
+    "meeting_date_in_file_name": "2027-01-05",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2027-01-05",
+     "time": "17:00"
+    },
+    "posting_certified": {
+     "date": "2026-12-29",
+     "time": "17:00"
+    },
+    "session": "regular",
+    "website_file_date": "2026-12-29T14:58-06:00"
+   },
+   "url": "https://www.cityoflufkin.com/Government/Agendas/2027/Agenda 01.05.2027.pdf"
+  },
   "de640a0a3e25": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -10271,5 +10373,5 @@
    "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-12-29T12:14:49"
+ "updated": "2026-12-29T15:15:08"
 }
