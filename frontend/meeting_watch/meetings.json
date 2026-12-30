@@ -7606,6 +7606,37 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/1280?meeting=740817"
   },
+  "b5891bf2b312": {
+   "body": "Lufkin ISD Board of Trustees",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 6,
+      "counted": [
+       "2026-12-29",
+       "2026-12-30",
+       "2026-12-31",
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-06"
+      ],
+      "holidays_skipped": {
+       "2027-01-01": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     }
+    },
+    "first_seen": "2026-12-28T17:40",
+    "meeting_date": "2027-01-07",
+    "meeting_listed": {
+     "time": "17:15"
+    },
+    "meeting_read": {
+     "date": "2027-01-07"
+    },
+    "session": "special"
+   },
+   "url": "https://lufkinisd.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=354"
+  },
   "b609c49e0a34": {
    "body": "Angelina County Commissioners Court",
    "facts": {
@@ -8077,34 +8108,6 @@
     "website_file_date": "2026-05-15T10:08-05:00"
    },
    "url": "https://www.cityofdiboll.com/vertical/sites/%7B1944FF6B-535F-46A1-911D-F35358C2ECA6%7D/uploads/Agenda_Packet_09-19-2006__SPECIAL_CALLED_MEETING.pdf"
-  },
-  "c082b1914697": {
-   "body": "Lufkin ISD Board of Trustees",
-   "facts": {
-    "business_days_before_meeting": {
-     "from_first_seen_by_us": {
-      "count": 3,
-      "counted": [
-       "2026-12-29",
-       "2026-12-30",
-       "2026-12-31"
-      ],
-      "holidays_skipped": {
-       "2027-01-01": "Texas state holiday (state offices closed); this body's own closure list not yet"
-      }
-     }
-    },
-    "first_seen": "2026-12-28T17:40",
-    "meeting_date": "2027-01-04",
-    "meeting_listed": {
-     "time": "17:15"
-    },
-    "meeting_read": {
-     "date": "2027-01-04"
-    },
-    "session": "special"
-   },
-   "url": "https://lufkinisd.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=354"
   },
   "c085573fdaec": {
    "body": "Martinsville ISD Board of Trustees",
@@ -10415,5 +10418,5 @@
    "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-12-29T17:35:19"
+ "updated": "2026-12-30T08:15:05"
 }
