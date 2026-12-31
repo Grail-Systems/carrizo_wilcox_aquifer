@@ -8481,6 +8481,49 @@
    },
    "url": "https://meetings.boardbook.org/Public/Agenda/2252?meeting=766943"
   },
+  "d038a47b2470": {
+   "body": "City of Nacogdoches Development Corporation (Type B)",
+   "facts": {
+    "business_days_before_meeting": {
+     "from_first_seen_by_us": {
+      "count": 3,
+      "counted": [
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-06"
+      ],
+      "holidays_skipped": {
+       "2027-01-01": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     },
+     "from_posting_certified": {
+      "count": 3,
+      "counted": [
+       "2027-01-04",
+       "2027-01-05",
+       "2027-01-06"
+      ],
+      "holidays_skipped": {
+       "2027-01-01": "Texas state holiday (state offices closed); this body's own closure list not yet"
+      }
+     }
+    },
+    "first_seen": "2026-12-31T15:19",
+    "meeting_date": "2027-01-07",
+    "meeting_listed": {
+     "time": "17:00"
+    },
+    "meeting_read": {
+     "date": "2027-01-07"
+    },
+    "posting_certified": {
+     "date": "2026-12-31",
+     "time": "17:00"
+    },
+    "session": "regular"
+   },
+   "url": "https://nacogdochestx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1703,plainText=false)"
+  },
   "d08d76f55a60": {
    "body": "Douglass ISD Board of Trustees",
    "facts": {
@@ -10418,5 +10461,5 @@
    "url": "https://www.cityofzavalla.com/post/july-13-2026-city-council-meeting"
   }
  },
- "updated": "2026-12-31T12:14:34"
+ "updated": "2026-12-31T15:14:33"
 }
