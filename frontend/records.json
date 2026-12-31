@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-31",
   "requests": [
     {
       "agency": "City of Lufkin",
@@ -36,8 +36,8 @@
       "agency": "City of Lufkin",
       "number": "CRR-2026-315",
       "filed": "2026-09-25",
-      "status": "At the Attorney General; first records released",
-      "state": "ag",
+      "status": "Attorney General ruled Dec. 17; waiting on the City's release",
+      "state": "waiting",
       "asked": "The industrial development ordinance adopted in August 2026; city limits and ETJ maps for both sites; water, sewer and utility agreements with the companies; records of the City's wells on the former Southland Paper Mill property; the documents behind the 500-gallons-a-day figure in the City's Data Center FAQ; communications with the companies; and records of the Nov. 7, 2025 meeting and any letters of support signed by City officials.",
       "events": [
         {
@@ -97,9 +97,21 @@
         {
           "date": "2026-11-15",
           "text": "The City said its written statements of staff time were included in the Oct. 13 cost estimate invoices."
+        },
+        {
+          "date": "2026-12-17",
+          "text": "The Attorney General issued Open Records Letter No. OR2026-058997. It says the City may withhold only the information the ruling marks under Sec. 552.131(b), must follow an earlier ruling for some items, and must release the rest."
+        },
+        {
+          "date": "2026-12-21",
+          "text": "ETLC asked the City to release the records. The City answered that it had not yet received the ruling and would release once it did. ETLC sent the City photos of its copy of the ruling."
+        },
+        {
+          "date": "2026-12-28",
+          "text": "ETLC asked the City again when the records will be ready."
         }
       ],
-      "waiting": "The Attorney General's ruling on the withheld records, and the rest of the City's release.",
+      "waiting": "The records the Attorney General said to release. None had been released as of Dec. 31.",
       "clock": {
         "ag_requested": "2026-10-09"
       },
@@ -203,8 +215,8 @@
       "agency": "Lufkin Economic Development Corporation",
       "number": "CRR-2026-319",
       "filed": "2026-09-25",
-      "status": "Overlapping items at the Attorney General with CRR-2026-315",
-      "state": "ag",
+      "status": "Attorney General ruled Dec. 17; waiting on the release",
+      "state": "waiting",
       "asked": "Incentive offers, letters of intent and nondisclosure agreements with the companies; site marketing materials for the former Southland mill and Northern Chip Mill sites; records of the Nov. 7, 2025 meeting; letters of support; board agendas and minutes mentioning data centers; and correspondence about the project.",
       "events": [
         {
@@ -222,9 +234,13 @@
         {
           "date": "2026-10-30",
           "text": "ETLC filed comments with the Attorney General on this request and CRR-2026-315, and sent the City a copy."
+        },
+        {
+          "date": "2026-12-17",
+          "text": "The Attorney General issued Open Records Letter No. OR2026-058997. It says the City may withhold only the information the ruling marks under Sec. 552.131(b), must follow an earlier ruling for some items, and must release the rest."
         }
       ],
-      "waiting": "The Attorney General's ruling on the overlapping items.",
+      "waiting": "The records the Attorney General said to release. None had been released as of Dec. 31.",
       "found": [
         "The EDC says it has no site marketing materials for the mill sites and no board agendas or minutes mentioning data centers.",
         "Everything else we asked for is under review with CRR-2026-315."
@@ -1129,7 +1145,7 @@
       "number": "CRR-2026-435",
       "filed": "2026-12-06",
       "state": "waiting",
-      "status": "Open: answer asked by Dec. 21",
+      "status": "Open: records ready when a $26.64 fee is paid (due Jan. 7)",
       "asked": "Records about electric service and operations at the former Southland paper mill site.",
       "events": [
         {
@@ -1139,9 +1155,17 @@
         {
           "date": "2026-12-10",
           "text": "The City logged it as CRR-2026-435. It counts the request date as Dec. 7."
+        },
+        {
+          "date": "2026-12-21",
+          "text": "The City sent a payment notice. It says the records are ready for release on payment of $26.64, due no later than Jan. 7, 2027."
+        },
+        {
+          "date": "2026-12-22",
+          "text": "The City confirmed that the payment notice stands."
         }
       ],
-      "waiting": "The records.",
+      "waiting": "The records, once the fee is paid.",
       "found": [],
       "clock": {
         "start": "2026-12-07",
@@ -1308,8 +1332,8 @@
       "agency": "City of Lufkin",
       "number": "CRR-2026-450",
       "filed": "2026-12-16",
-      "state": "waiting",
-      "status": "Open: waiting for records",
+      "state": "done",
+      "status": "Completed by the City Dec. 21",
       "asked": "The approved minutes of the Jan. 6, Feb. 17 and March 3, 2026 City Council meetings, or the agenda packets that hold them.",
       "events": [
         {
@@ -1319,9 +1343,13 @@
         {
           "date": "2026-12-16",
           "text": "The City logged the request as CRR-2026-450."
+        },
+        {
+          "date": "2026-12-21",
+          "text": "The City marked the request completed."
         }
       ],
-      "waiting": "The three sets of minutes.",
+      "waiting": "",
       "found": [],
       "clock": {
         "start": "2026-12-16",
@@ -1373,6 +1401,240 @@
       ],
       "waiting": "The records, or a written answer that none exist.",
       "found": []
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-443",
+      "filed": "2026-12-16",
+      "state": "done",
+      "status": "Completed by the City Dec. 21",
+      "asked": "When Ordinance No. 5176, the City's limits on staff time for records requests, was published; the newspaper notice or publisher's affidavit; and the date the City began counting staff time under it.",
+      "events": [
+        {
+          "date": "2026-12-16",
+          "text": "The City logged the request as CRR-2026-443."
+        },
+        {
+          "date": "2026-12-21",
+          "text": "The City marked the request completed and released records."
+        },
+        {
+          "date": "2026-12-21",
+          "text": "ETLC asked the City a follow-up question about the ordinance's effective date."
+        }
+      ],
+      "waiting": "The City's answer to the follow-up question.",
+      "found": [],
+      "clock": {
+        "start": "2026-12-16",
+        "kind": "legal",
+        "start_note": "the day the City logged the request"
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-444",
+      "filed": "2026-12-16",
+      "state": "waiting",
+      "status": "Open: waiting for records",
+      "asked": "The City's payment register (its check or accounts-payable disbursement report) for all funds from Oct. 1, 2024 to date, as a spreadsheet, plus Lufkin Economic Development Corporation payments if those are kept separately.",
+      "events": [
+        {
+          "date": "2026-12-15",
+          "text": "Request emailed to the City Secretary after business hours."
+        },
+        {
+          "date": "2026-12-16",
+          "text": "The City logged it as CRR-2026-444."
+        }
+      ],
+      "waiting": "The payment register.",
+      "found": [],
+      "clock": {
+        "start": "2026-12-16",
+        "kind": "legal",
+        "start_note": "the day the City logged the request"
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-445",
+      "filed": "2026-12-16",
+      "state": "waiting",
+      "status": "Open: waiting for records",
+      "asked": "The City's purchasing card transaction log from Oct. 1, 2024 to date, as a spreadsheet.",
+      "events": [
+        {
+          "date": "2026-12-15",
+          "text": "Request emailed to the City Secretary after business hours."
+        },
+        {
+          "date": "2026-12-16",
+          "text": "The City logged it as CRR-2026-445."
+        }
+      ],
+      "waiting": "The transaction log.",
+      "found": [],
+      "clock": {
+        "start": "2026-12-16",
+        "kind": "legal",
+        "start_note": "the day the City logged the request"
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-446",
+      "filed": "2026-12-16",
+      "state": "waiting",
+      "status": "Open: waiting for records",
+      "asked": "Records of the 2026 Chamber Days trip to Austin, Jan. 1 to March 31, 2026: the Feb. 9 “Talking Points” email and replies, the schedule, handouts, travel records and the attendee list.",
+      "events": [
+        {
+          "date": "2026-12-16",
+          "text": "The City logged the request as CRR-2026-446."
+        }
+      ],
+      "waiting": "The records.",
+      "found": [],
+      "clock": {
+        "start": "2026-12-16",
+        "kind": "legal",
+        "start_note": "the day the City logged the request"
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-448",
+      "filed": "2026-12-16",
+      "state": "closed",
+      "status": "Closed by the City Dec. 21: no responsive information",
+      "asked": "How written comments sent to the City Council get into the meeting record, and what happened to ETLC's written comment on a Dec. 15 agenda item.",
+      "events": [
+        {
+          "date": "2026-12-16",
+          "text": "The City logged ETLC's questions as CRR-2026-448."
+        },
+        {
+          "date": "2026-12-21",
+          "text": "The City closed the request with a notice of no responsive information."
+        },
+        {
+          "date": "2026-12-21",
+          "text": "ETLC sent the City a reworded follow-up, written as a request for records."
+        }
+      ],
+      "waiting": "An answer to the reworded follow-up.",
+      "found": []
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-449",
+      "filed": "2026-12-16",
+      "state": "partial",
+      "status": "Records released Dec. 21; one follow-up question open",
+      "asked": "The City Council's rules and practices on public comment and the meeting record.",
+      "events": [
+        {
+          "date": "2026-12-16",
+          "text": "The City logged ETLC's questions as CRR-2026-449."
+        },
+        {
+          "date": "2026-12-21",
+          "text": "The City marked the request completed and released records, including a 2019 memo on how public comment works at Council meetings."
+        },
+        {
+          "date": "2026-12-21",
+          "text": "ETLC asked the City about one answer that does not line up with that memo."
+        }
+      ],
+      "waiting": "The City's answer on that item.",
+      "found": [
+        "The release includes a 2019 memo that describes how public comment works at City Council meetings."
+      ],
+      "clock": {
+        "start": "2026-12-16",
+        "kind": "legal",
+        "start_note": "the day the City logged the request"
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-458",
+      "filed": "2026-12-18",
+      "state": "done",
+      "status": "Completed by the City Dec. 21",
+      "asked": "Every change to the City Manager's pay since Aug. 2, 2022, and the 2024 addendum to his employment agreement.",
+      "events": [
+        {
+          "date": "2026-11-19",
+          "text": "Request first emailed to the City."
+        },
+        {
+          "date": "2026-12-18",
+          "text": "ETLC resent it, and the City logged it as CRR-2026-458."
+        },
+        {
+          "date": "2026-12-21",
+          "text": "The City marked the request completed and released records."
+        }
+      ],
+      "waiting": "",
+      "found": [],
+      "clock": {
+        "start": "2026-12-18",
+        "kind": "legal",
+        "start_note": "the day the City logged the request"
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-459",
+      "filed": "2026-12-18",
+      "state": "done",
+      "status": "Completed by the City Dec. 18",
+      "asked": "An Oct. 13, 2026 transmittal from the Pineywoods Groundwater Conservation District to a City employee, with its attachments.",
+      "events": [
+        {
+          "date": "2026-11-19",
+          "text": "Request first emailed to the City."
+        },
+        {
+          "date": "2026-12-18",
+          "text": "ETLC resent it. The City logged it as CRR-2026-459 and marked it completed the same afternoon."
+        },
+        {
+          "date": "2026-12-21",
+          "text": "The City said all responsive records were in the release. ETLC asked it to confirm in writing that it holds nothing further."
+        }
+      ],
+      "waiting": "The City's written confirmation.",
+      "found": [],
+      "clock": {
+        "start": "2026-12-18",
+        "kind": "legal",
+        "start_note": "the day the City logged the request"
+      }
+    },
+    {
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-481",
+      "filed": "2026-12-31",
+      "state": "waiting",
+      "status": "Open: logged Dec. 31",
+      "asked": "Records behind the two boundary items on the Jan. 5, 2027 City Council agenda, including the requests or petitions behind them and the proposed ordinances.",
+      "events": [
+        {
+          "date": "2026-12-31",
+          "text": "Request emailed to the City Secretary. The City logged it as CRR-2026-481."
+        }
+      ],
+      "waiting": "The records.",
+      "found": [],
+      "clock": {
+        "start": "2026-12-31",
+        "kind": "legal",
+        "start_note": "the day the City logged the request"
+      }
     }
   ]
 }
