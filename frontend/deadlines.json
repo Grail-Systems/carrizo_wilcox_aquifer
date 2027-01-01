@@ -1,5 +1,5 @@
 {
-  "computed": "2026-12-31",
+  "computed": "2027-01-01",
   "note": "Deadlines are estimates. They skip weekends, Texas state holidays and closures an agency posts on its own site; other local holidays may differ.",
   "requests": [
     {
@@ -304,17 +304,14 @@
       "type": "legal",
       "due": "2026-12-31",
       "start": "2026-12-15",
-      "text": "Response due Thu., Dec. 31: 10 business days after ETLC emailed the question during business hours."
+      "text": "Response was due Thu., Dec. 31 (10 business days after ETLC emailed the question during business hours). Past due by 0 business days.",
+      "overdue_bd": 0
     },
     {
       "key": "City of Lufkin|2026-12-16|CRR-2026-450",
       "agency": "City of Lufkin",
       "number": "CRR-2026-450",
-      "filed": "2026-12-16",
-      "type": "legal",
-      "due": "2027-01-04",
-      "start": "2026-12-16",
-      "text": "Response due Mon., Jan. 4: 10 business days after ETLC emailed the request during business hours."
+      "filed": "2026-12-16"
     },
     {
       "key": "Texas Attorney General|2026-12-14|R035719-121426",
@@ -332,6 +329,80 @@
       "agency": "USDA Food Safety and Inspection Service",
       "number": "2027-FSIS-01768-F",
       "filed": "2026-12-04"
+    },
+    {
+      "key": "City of Lufkin|2026-12-16|CRR-2026-443",
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-443",
+      "filed": "2026-12-16"
+    },
+    {
+      "key": "City of Lufkin|2026-12-16|CRR-2026-444",
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-444",
+      "filed": "2026-12-16",
+      "type": "legal",
+      "due": "2027-01-04",
+      "start": "2026-12-16",
+      "text": "Response due Mon., Jan. 4: 10 business days after the day the City logged the request."
+    },
+    {
+      "key": "City of Lufkin|2026-12-16|CRR-2026-445",
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-445",
+      "filed": "2026-12-16",
+      "type": "legal",
+      "due": "2027-01-04",
+      "start": "2026-12-16",
+      "text": "Response due Mon., Jan. 4: 10 business days after the day the City logged the request."
+    },
+    {
+      "key": "City of Lufkin|2026-12-16|CRR-2026-446",
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-446",
+      "filed": "2026-12-16",
+      "type": "legal",
+      "due": "2027-01-04",
+      "start": "2026-12-16",
+      "text": "Response due Mon., Jan. 4: 10 business days after the day the City logged the request."
+    },
+    {
+      "key": "City of Lufkin|2026-12-16|CRR-2026-448",
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-448",
+      "filed": "2026-12-16"
+    },
+    {
+      "key": "City of Lufkin|2026-12-16|CRR-2026-449",
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-449",
+      "filed": "2026-12-16",
+      "type": "legal",
+      "due": "2027-01-04",
+      "start": "2026-12-16",
+      "text": "Response due Mon., Jan. 4: 10 business days after the day the City logged the request."
+    },
+    {
+      "key": "City of Lufkin|2026-12-18|CRR-2026-458",
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-458",
+      "filed": "2026-12-18"
+    },
+    {
+      "key": "City of Lufkin|2026-12-18|CRR-2026-459",
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-459",
+      "filed": "2026-12-18"
+    },
+    {
+      "key": "City of Lufkin|2026-12-31|CRR-2026-481",
+      "agency": "City of Lufkin",
+      "number": "CRR-2026-481",
+      "filed": "2026-12-31",
+      "type": "legal",
+      "due": "2027-01-15",
+      "start": "2026-12-31",
+      "text": "Response due Fri., Jan. 15: 10 business days after the day the City logged the request."
     }
   ]
 }

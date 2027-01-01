@@ -249,9 +249,9 @@
     {
         "title": "TWDB WELL 3813106 (Anderson County)",
         "applicant": "Texas Water Development Board",
-        "bottom_line": "Carrizo-Wilcox well, unused. Latest depth to water: <span style='color:#ffaa00; font-weight:bold;'>244 ft</span> (measured 2026-11-30). Water level has dropped 99 ft since 1965. 2033 measurements on record.",
-        "raw_volume": 18282,
-        "drop_ft": 98.8,
+        "bottom_line": "Carrizo-Wilcox well, unused. Latest depth to water: <span style='color:#ffaa00; font-weight:bold;'>243 ft</span> (measured 2026-12-29). Water level has dropped 98 ft since 1965. 2062 measurements on record.",
+        "raw_volume": 18255,
+        "drop_ft": 98.4,
         "coordinates": [
             -95.4963889,
             31.8658333
@@ -405,9 +405,9 @@
     {
         "title": "TWDB WELL 3430907 (Smith County)",
         "applicant": "Texas Water Development Board",
-        "bottom_line": "Carrizo-Wilcox well, unused. Latest depth to water: <span style='color:#ffaa00; font-weight:bold;'>369 ft</span> (measured 2026-11-30). Water level has dropped 69 ft since 1977. 3760 measurements on record.",
-        "raw_volume": 27695,
-        "drop_ft": 69.3,
+        "bottom_line": "Carrizo-Wilcox well, unused. Latest depth to water: <span style='color:#ffaa00; font-weight:bold;'>369 ft</span> (measured 2026-12-29). Water level has dropped 69 ft since 1977. 3789 measurements on record.",
+        "raw_volume": 27708,
+        "drop_ft": 69.4,
         "coordinates": [
             -95.2627778,
             32.5316667
@@ -2184,19 +2184,6 @@
         "state_well_number": "3824806"
     },
     {
-        "title": "TWDB WELL 3558405 (Rusk County)",
-        "applicant": "Texas Water Development Board",
-        "bottom_line": "Carrizo-Wilcox well, unused. Latest depth to water: <span style='color:#ffaa00; font-weight:bold;'>140 ft</span> (measured 2026-11-30). Water level has dropped 6 ft since 2011. 2397 measurements on record.",
-        "raw_volume": 10523,
-        "drop_ft": 5.5,
-        "coordinates": [
-            -94.8741667,
-            32.0786111
-        ],
-        "source_url": "https://www3.twdb.texas.gov/apps/reports/GWDB/WaterLevelsByWell",
-        "state_well_number": "3558405"
-    },
-    {
         "title": "TWDB WELL 5832203 (Milam County)",
         "applicant": "Texas Water Development Board",
         "bottom_line": "Carrizo-Wilcox well, domestic. Latest depth to water: <span style='color:#ffaa00; font-weight:bold;'>108 ft</span> (measured 2026-04-07). Water level has dropped 6 ft since 2024. 3 measurements on record.",
@@ -2208,6 +2195,19 @@
         ],
         "source_url": "https://www3.twdb.texas.gov/apps/reports/GWDB/WaterLevelsByWell",
         "state_well_number": "5832203"
+    },
+    {
+        "title": "TWDB WELL 3558405 (Rusk County)",
+        "applicant": "Texas Water Development Board",
+        "bottom_line": "Carrizo-Wilcox well, unused. Latest depth to water: <span style='color:#ffaa00; font-weight:bold;'>140 ft</span> (measured 2026-12-29). Water level has dropped 5 ft since 2011. 2425 measurements on record.",
+        "raw_volume": 10516,
+        "drop_ft": 5.4,
+        "coordinates": [
+            -94.8741667,
+            32.0786111
+        ],
+        "source_url": "https://www3.twdb.texas.gov/apps/reports/GWDB/WaterLevelsByWell",
+        "state_well_number": "3558405"
     },
     {
         "title": "TWDB WELL 3557512 (Rusk County)",
@@ -2602,9 +2602,9 @@
     {
         "title": "TWDB WELL 3702905 (Rusk County)",
         "applicant": "Texas Water Development Board",
-        "bottom_line": "Carrizo-Wilcox well, unused. Latest depth to water: <span style='color:#ffaa00; font-weight:bold;'>121 ft</span> (measured 2026-11-30). Water level has dropped 3 ft since 2009. 2620 measurements on record.",
-        "raw_volume": 9107,
-        "drop_ft": 2.5,
+        "bottom_line": "Carrizo-Wilcox well, unused. Latest depth to water: <span style='color:#ffaa00; font-weight:bold;'>122 ft</span> (measured 2026-12-29). Water level has dropped 3 ft since 2009. 2648 measurements on record.",
+        "raw_volume": 9121,
+        "drop_ft": 2.7,
         "coordinates": [
             -94.7702778,
             31.8938889
@@ -2845,19 +2845,6 @@
         ],
         "source_url": "https://www3.twdb.texas.gov/apps/reports/GWDB/WaterLevelsByWell",
         "state_well_number": "3552701"
-    },
-    {
-        "title": "TWDB WELL 3742102 (Angelina County)",
-        "applicant": "Texas Water Development Board",
-        "bottom_line": "Carrizo-Wilcox well, test well. Latest depth to water: <span style='color:#ffaa00; font-weight:bold;'>241 ft</span> (measured 2026-11-30). Water level has dropped 2 ft since 2025. 655 measurements on record.",
-        "raw_volume": 18078,
-        "drop_ft": 1.6,
-        "coordinates": [
-            -94.8677111,
-            31.3727694
-        ],
-        "source_url": "https://www3.twdb.texas.gov/apps/reports/GWDB/WaterLevelsByWell",
-        "state_well_number": "3742102"
     },
     {
         "title": "TWDB WELL 3724601 (Shelby County)",
@@ -3172,19 +3159,6 @@
         "state_well_number": "5902501"
     },
     {
-        "title": "TWDB WELL 3552602 (Panola County)",
-        "applicant": "Texas Water Development Board",
-        "bottom_line": "Carrizo-Wilcox well, rig supply. Latest depth to water: <span style='color:#ffaa00; font-weight:bold;'>52 ft</span> (measured 2026-11-30). Water level roughly unchanged since 2022. 1472 measurements on record.",
-        "raw_volume": 3916,
-        "drop_ft": 0.4,
-        "coordinates": [
-            -94.5208333,
-            32.1668944
-        ],
-        "source_url": "https://www3.twdb.texas.gov/apps/reports/GWDB/WaterLevelsByWell",
-        "state_well_number": "3552602"
-    },
-    {
         "title": "TWDB WELL 5909606 (Milam County)",
         "applicant": "Texas Water Development Board",
         "bottom_line": "Carrizo-Wilcox well, monitor. Latest depth to water: <span style='color:#ffaa00; font-weight:bold;'>64 ft</span> (measured 2026-03-05). Water level roughly unchanged since 2024. 4 measurements on record.",
@@ -3222,6 +3196,19 @@
         ],
         "source_url": "https://www3.twdb.texas.gov/apps/reports/GWDB/WaterLevelsByWell",
         "state_well_number": "3543703"
+    },
+    {
+        "title": "TWDB WELL 3552602 (Panola County)",
+        "applicant": "Texas Water Development Board",
+        "bottom_line": "Carrizo-Wilcox well, rig supply. Latest depth to water: <span style='color:#ffaa00; font-weight:bold;'>52 ft</span> (measured 2026-12-29). Water level roughly unchanged since 2022. 1501 measurements on record.",
+        "raw_volume": 3904,
+        "drop_ft": 0.2,
+        "coordinates": [
+            -94.5208333,
+            32.1668944
+        ],
+        "source_url": "https://www3.twdb.texas.gov/apps/reports/GWDB/WaterLevelsByWell",
+        "state_well_number": "3552602"
     },
     {
         "title": "TWDB WELL 5917106 (Milam County)",
@@ -3601,19 +3588,6 @@
         "state_well_number": "3563601"
     },
     {
-        "title": "TWDB WELL 3710905 (Nacogdoches County)",
-        "applicant": "Texas Water Development Board",
-        "bottom_line": "Carrizo-Wilcox well, public supply. Latest depth to water: <span style='color:#ffaa00; font-weight:bold;'>192 ft</span> (measured 2026-11-30). Water level roughly unchanged since 2024. 998 measurements on record.",
-        "raw_volume": 14415,
-        "drop_ft": -0.5,
-        "coordinates": [
-            -94.7654694,
-            31.7795444
-        ],
-        "source_url": "https://www3.twdb.texas.gov/apps/reports/GWDB/WaterLevelsByWell",
-        "state_well_number": "3710905"
-    },
-    {
         "title": "TWDB WELL 3558406 (Rusk County)",
         "applicant": "Texas Water Development Board",
         "bottom_line": "Carrizo-Wilcox well, plugged or destroyed. Latest depth to water: <span style='color:#ffaa00; font-weight:bold;'>192 ft</span> (measured 2018-03-12). Water level has risen 1 ft since 2017. 5 measurements on record.",
@@ -3625,6 +3599,19 @@
         ],
         "source_url": "https://www3.twdb.texas.gov/apps/reports/GWDB/WaterLevelsByWell",
         "state_well_number": "3558406"
+    },
+    {
+        "title": "TWDB WELL 3742102 (Angelina County)",
+        "applicant": "Texas Water Development Board",
+        "bottom_line": "Carrizo-Wilcox well, test well. Latest depth to water: <span style='color:#ffaa00; font-weight:bold;'>239 ft</span> (measured 2026-12-29). Water level has risen 1 ft since 2025. 684 measurements on record.",
+        "raw_volume": 17913,
+        "drop_ft": -0.6,
+        "coordinates": [
+            -94.8677111,
+            31.3727694
+        ],
+        "source_url": "https://www3.twdb.texas.gov/apps/reports/GWDB/WaterLevelsByWell",
+        "state_well_number": "3742102"
     },
     {
         "title": "TWDB WELL 3564103 (Panola County)",
@@ -3651,6 +3638,19 @@
         ],
         "source_url": "https://www3.twdb.texas.gov/apps/reports/GWDB/WaterLevelsByWell",
         "state_well_number": "3549406"
+    },
+    {
+        "title": "TWDB WELL 3710905 (Nacogdoches County)",
+        "applicant": "Texas Water Development Board",
+        "bottom_line": "Carrizo-Wilcox well, public supply. Latest depth to water: <span style='color:#ffaa00; font-weight:bold;'>192 ft</span> (measured 2026-12-29). Water level has risen 1 ft since 2024. 1027 measurements on record.",
+        "raw_volume": 14391,
+        "drop_ft": -0.8,
+        "coordinates": [
+            -94.7654694,
+            31.7795444
+        ],
+        "source_url": "https://www3.twdb.texas.gov/apps/reports/GWDB/WaterLevelsByWell",
+        "state_well_number": "3710905"
     },
     {
         "title": "TWDB WELL 5911907 (Milam County)",
@@ -4277,6 +4277,19 @@
         "state_well_number": "3550406"
     },
     {
+        "title": "TWDB WELL 3543906 (Rusk County)",
+        "applicant": "Texas Water Development Board",
+        "bottom_line": "Carrizo-Wilcox well, unused. Latest depth to water: <span style='color:#ffaa00; font-weight:bold;'>155 ft</span> (measured 2026-12-29). Water level has risen 5 ft since 2009. 2215 measurements on record.",
+        "raw_volume": 11603,
+        "drop_ft": -5.5,
+        "coordinates": [
+            -94.6469444,
+            32.2711111
+        ],
+        "source_url": "https://www3.twdb.texas.gov/apps/reports/GWDB/WaterLevelsByWell",
+        "state_well_number": "3543906"
+    },
+    {
         "title": "TWDB WELL 3545701 (Panola County)",
         "applicant": "Texas Water Development Board",
         "bottom_line": "Carrizo-Wilcox well, domestic. Latest depth to water: <span style='color:#ffaa00; font-weight:bold;'>53 ft</span> (measured 2025-12-01). Water level has risen 6 ft since 1972. 180 measurements on record.",
@@ -4288,19 +4301,6 @@
         ],
         "source_url": "https://www3.twdb.texas.gov/apps/reports/GWDB/WaterLevelsByWell",
         "state_well_number": "3545701"
-    },
-    {
-        "title": "TWDB WELL 3543906 (Rusk County)",
-        "applicant": "Texas Water Development Board",
-        "bottom_line": "Carrizo-Wilcox well, unused. Latest depth to water: <span style='color:#ffaa00; font-weight:bold;'>155 ft</span> (measured 2026-11-26). Water level has risen 6 ft since 2009. 2207 measurements on record.",
-        "raw_volume": 11589,
-        "drop_ft": -5.7,
-        "coordinates": [
-            -94.6469444,
-            32.2711111
-        ],
-        "source_url": "https://www3.twdb.texas.gov/apps/reports/GWDB/WaterLevelsByWell",
-        "state_well_number": "3543906"
     },
     {
         "title": "TWDB WELL 3728605 (Nacogdoches County)",
